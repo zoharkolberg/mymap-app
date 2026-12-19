@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "004",
-  "title": "Israeli topographic legend pilot",
+  "experiment": "005",
+  "title": "Named points and classified water sources",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -18914,7 +18914,95 @@
             18,
             5
           ],
-          "pointLabelMinzoom": 13
+          "pointLabelMinzoom": 13,
+          "pointFilter": [
+            "any",
+            [
+              "in",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "subtype"
+                ],
+                ""
+              ],
+              [
+                "literal",
+                [
+                  "spring",
+                  "hot_spring",
+                  "water_well"
+                ]
+              ]
+            ],
+            [
+              "in",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                3
+              ],
+              [
+                "literal",
+                [
+                  "בור",
+                  "באר"
+                ]
+              ]
+            ],
+            [
+              "==",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                3
+              ],
+              "עין"
+            ],
+            [
+              "==",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                5
+              ],
+              "מעיין"
+            ]
+          ]
         },
         "drinking-water": {
           "color": "#1765b5",
@@ -18952,7 +19040,95 @@
             18,
             5
           ],
-          "pointLabelMinzoom": 14
+          "pointLabelMinzoom": 14,
+          "pointFilter": [
+            "any",
+            [
+              "in",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "subtype"
+                ],
+                ""
+              ],
+              [
+                "literal",
+                [
+                  "spring",
+                  "hot_spring",
+                  "water_well"
+                ]
+              ]
+            ],
+            [
+              "in",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                3
+              ],
+              [
+                "literal",
+                [
+                  "בור",
+                  "באר"
+                ]
+              ]
+            ],
+            [
+              "==",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                3
+              ],
+              "עין"
+            ],
+            [
+              "==",
+              [
+                "slice",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ],
+                0,
+                5
+              ],
+              "מעיין"
+            ]
+          ]
         },
         "vehicle": {
           "color": "#465d90",
@@ -19371,6 +19547,21 @@
               "geometry-type"
             ],
             "Point"
+          ],
+          [
+            "!=",
+            [
+              "to-string",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ]
+            ],
+            ""
           ]
         ],
         "pointIcon": {
@@ -22120,29 +22311,40 @@
                   ]
                 ],
                 [
-                  "in",
+                  "any",
                   [
-                    "slice",
+                    "in",
                     [
-                      "to-string",
+                      "slice",
                       [
-                        "coalesce",
+                        "to-string",
                         [
-                          "get",
-                          "name"
-                        ],
-                        ""
-                      ]
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      0,
+                      3
                     ],
-                    0,
-                    3
+                    [
+                      "literal",
+                      [
+                        "בור",
+                        "באר"
+                      ]
+                    ]
                   ],
                   [
-                    "literal",
+                    "==",
                     [
-                      "בור",
-                      "באר"
-                    ]
+                      "get",
+                      "subtype"
+                    ],
+                    "water_well"
                   ]
                 ]
               ],
@@ -22169,29 +22371,40 @@
                   ]
                 ],
                 [
-                  "in",
+                  "any",
                   [
-                    "slice",
+                    "in",
                     [
-                      "to-string",
+                      "slice",
                       [
-                        "coalesce",
+                        "to-string",
                         [
-                          "get",
-                          "name"
-                        ],
-                        ""
-                      ]
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      0,
+                      3
                     ],
-                    0,
-                    3
+                    [
+                      "literal",
+                      [
+                        "בור",
+                        "באר"
+                      ]
+                    ]
                   ],
                   [
-                    "literal",
+                    "==",
                     [
-                      "בור",
-                      "באר"
-                    ]
+                      "get",
+                      "subtype"
+                    ],
+                    "water_well"
                   ]
                 ]
               ],
