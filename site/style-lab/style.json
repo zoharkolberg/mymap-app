@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "009",
-  "title": "Poor dirt road legend default",
+  "experiment": "010",
+  "title": "Double dashed dirt road with secondary road gap",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -3594,6 +3594,27 @@
             "line-dasharray": [
               3,
               2
+            ],
+            "line-gap-width": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              11,
+              1,
+              14,
+              4,
+              16,
+              6,
+              18,
+              28,
+              19,
+              64,
+              20,
+              130
             ]
           },
           "minzoom": 13,
@@ -7223,6 +7244,27 @@
             "line-dasharray": [
               3,
               2
+            ],
+            "line-gap-width": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              11,
+              1,
+              14,
+              4,
+              16,
+              6,
+              18,
+              28,
+              19,
+              64,
+              20,
+              130
             ]
           },
           "minzoom": 13,
@@ -12158,6 +12200,27 @@
             "line-dasharray": [
               3,
               2
+            ],
+            "line-gap-width": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              11,
+              1,
+              14,
+              4,
+              16,
+              6,
+              18,
+              28,
+              19,
+              64,
+              20,
+              130
             ]
           },
           "minzoom": 13,
