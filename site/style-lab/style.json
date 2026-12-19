@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "011",
-  "title": "Narrow double dirt road matched to local road",
+  "experiment": "012",
+  "title": "Black double dirt roads on white background",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -1830,7 +1830,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(212,210,208)",
+            "line-color": "#ffffff",
             "line-width": [
               "interpolate",
               [
@@ -1839,41 +1839,20 @@
               [
                 "zoom"
               ],
-              11,
-              0.5,
               12,
-              1,
+              2.2,
               14,
-              1,
+              2.9,
               16,
-              1,
+              5,
               18,
-              1,
+              18.299999999999997,
               19,
-              2,
+              43.5,
               20,
-              4
+              85.5
             ],
-            "line-opacity": 0,
-            "line-gap-width": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              14,
-              1,
-              16,
-              3,
-              18,
-              16,
-              19,
-              44,
-              20,
-              88
-            ]
+            "line-opacity": 1
           },
           "minzoom": 13,
           "source": "versatiles-shortbread"
@@ -3560,7 +3539,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "#858585",
+            "line-color": "#000000",
             "line-width": [
               "interpolate",
               [
@@ -5697,7 +5676,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(187,187,187)",
+            "line-color": "#ffffff",
             "line-width": [
               "interpolate",
               [
@@ -5706,18 +5685,20 @@
               [
                 "zoom"
               ],
+              12,
+              2.2,
               14,
-              2,
+              2.9,
               16,
-              4,
+              5,
               18,
-              18,
+              18.299999999999997,
               19,
-              48,
+              43.5,
               20,
-              96
+              85.5
             ],
-            "line-opacity": 0
+            "line-opacity": 1
           },
           "minzoom": 13,
           "source": "versatiles-shortbread"
@@ -7210,7 +7191,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "#858585",
+            "line-color": "#000000",
             "line-width": [
               "interpolate",
               [
@@ -10805,7 +10786,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(217,217,217)",
+            "line-color": "#ffffff",
             "line-width": [
               "interpolate",
               [
@@ -10814,18 +10795,20 @@
               [
                 "zoom"
               ],
+              12,
+              2.2,
               14,
-              2,
+              2.9,
               16,
-              4,
+              5,
               18,
-              18,
+              18.299999999999997,
               19,
-              48,
+              43.5,
               20,
-              96
+              85.5
             ],
-            "line-opacity": 0
+            "line-opacity": 1
           },
           "minzoom": 13,
           "source": "versatiles-shortbread"
@@ -12166,7 +12149,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "#858585",
+            "line-color": "#000000",
             "line-width": [
               "interpolate",
               [
