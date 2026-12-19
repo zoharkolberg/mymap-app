@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "001",
-  "title": "Blue water-source dots",
+  "experiment": "002",
+  "title": "Hollow blue circles for named wells and cisterns",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -19333,9 +19333,103 @@
         "pointCircle": {
           "type": "circle",
           "paint": {
-            "circle-color": "$color",
+            "circle-color": [
+              "case",
+              [
+                "all",
+                [
+                  "in",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  [
+                    "literal",
+                    [
+                      "springs",
+                      "other-water"
+                    ]
+                  ]
+                ],
+                [
+                  "in",
+                  [
+                    "slice",
+                    [
+                      "to-string",
+                      [
+                        "coalesce",
+                        [
+                          "get",
+                          "name"
+                        ],
+                        ""
+                      ]
+                    ],
+                    0,
+                    3
+                  ],
+                  [
+                    "literal",
+                    [
+                      "בור",
+                      "באר"
+                    ]
+                  ]
+                ]
+              ],
+              "rgba(0,0,0,0)",
+              "$color"
+            ],
             "circle-radius": "$pointRadius",
-            "circle-stroke-color": "#fffdf7",
+            "circle-stroke-color": [
+              "case",
+              [
+                "all",
+                [
+                  "in",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  [
+                    "literal",
+                    [
+                      "springs",
+                      "other-water"
+                    ]
+                  ]
+                ],
+                [
+                  "in",
+                  [
+                    "slice",
+                    [
+                      "to-string",
+                      [
+                        "coalesce",
+                        [
+                          "get",
+                          "name"
+                        ],
+                        ""
+                      ]
+                    ],
+                    0,
+                    3
+                  ],
+                  [
+                    "literal",
+                    [
+                      "בור",
+                      "באר"
+                    ]
+                  ]
+                ]
+              ],
+              "#1765b5",
+              "#fffdf7"
+            ],
             "circle-stroke-width": 1.25
           }
         },
