@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "002",
-  "title": "Hollow blue circles for named wells and cisterns",
+  "experiment": "003",
+  "title": "Named terrain landmarks and area labels",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -23,7 +23,7 @@
         "contours": 44,
         "routes": 199.5,
         "roadDetails": 199.8,
-        "points": 242
+        "points": 243
       },
       "layers": [
         null,
@@ -17114,6 +17114,67 @@
           "minzoom": 2,
           "maxzoom": 9,
           "source": "versatiles-shortbread"
+        },
+        {
+          "minzoom": 11,
+          "id": "label-land-area-names",
+          "type": "symbol",
+          "source-layer": "land",
+          "filter": [
+            "all",
+            [
+              "!=",
+              [
+                "get",
+                "kind"
+              ],
+              "nature_reserve"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "symbol-placement": "point",
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ],
+              ""
+            ],
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ],
+            "text-size": 11,
+            "text-max-width": 9,
+            "text-padding": 3
+          },
+          "paint": {
+            "text-color": "#536650",
+            "text-halo-color": "#faf7ed",
+            "text-halo-width": 1.25
+          },
+          "source": "versatiles-shortbread"
         }
       ]
     }
@@ -19151,7 +19212,22 @@
             18,
             5
           ],
-          "pointLabelMinzoom": 12
+          "pointLabelMinzoom": 12,
+          "pointFilter": [
+            "!=",
+            [
+              "to-string",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ]
+            ],
+            ""
+          ]
         },
         "cycling": {
           "color": "#177b6c",
@@ -19300,17 +19376,266 @@
         "pointIcon": {
           "type": "symbol",
           "layout": {
-            "icon-size": 0.9,
+            "icon-size": [
+              "case",
+              [
+                "all",
+                [
+                  "==",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  "landmarks"
+                ],
+                [
+                  "any",
+                  [
+                    "any",
+                    [
+                      "==",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      "הר"
+                    ],
+                    [
+                      "==",
+                      [
+                        "slice",
+                        [
+                          "to-string",
+                          [
+                            "coalesce",
+                            [
+                              "get",
+                              "name"
+                            ],
+                            ""
+                          ]
+                        ],
+                        0,
+                        3
+                      ],
+                      "הר "
+                    ]
+                  ],
+                  [
+                    "any",
+                    [
+                      "in",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      [
+                        "literal",
+                        [
+                          "מערה",
+                          "מערת"
+                        ]
+                      ]
+                    ],
+                    [
+                      "in",
+                      [
+                        "slice",
+                        [
+                          "to-string",
+                          [
+                            "coalesce",
+                            [
+                              "get",
+                              "name"
+                            ],
+                            ""
+                          ]
+                        ],
+                        0,
+                        5
+                      ],
+                      [
+                        "literal",
+                        [
+                          "מערה ",
+                          "מערת "
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              0,
+              0.9
+            ],
             "icon-padding": 2,
             "icon-optional": false,
             "icon-image": "$poiImage",
             "text-field": [
-              "coalesce",
+              "case",
               [
-                "get",
-                "name"
+                "all",
+                [
+                  "==",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  "landmarks"
+                ],
+                [
+                  "any",
+                  [
+                    "==",
+                    [
+                      "to-string",
+                      [
+                        "coalesce",
+                        [
+                          "get",
+                          "name"
+                        ],
+                        ""
+                      ]
+                    ],
+                    "הר"
+                  ],
+                  [
+                    "==",
+                    [
+                      "slice",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      0,
+                      3
+                    ],
+                    "הר "
+                  ]
+                ]
               ],
-              "$fallbackLabel"
+              [
+                "concat",
+                "●\n",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "all",
+                [
+                  "==",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  "landmarks"
+                ],
+                [
+                  "any",
+                  [
+                    "in",
+                    [
+                      "to-string",
+                      [
+                        "coalesce",
+                        [
+                          "get",
+                          "name"
+                        ],
+                        ""
+                      ]
+                    ],
+                    [
+                      "literal",
+                      [
+                        "מערה",
+                        "מערת"
+                      ]
+                    ]
+                  ],
+                  [
+                    "in",
+                    [
+                      "slice",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      0,
+                      5
+                    ],
+                    [
+                      "literal",
+                      [
+                        "מערה ",
+                        "מערת "
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "concat",
+                "∩\n",
+                [
+                  "to-string",
+                  [
+                    "coalesce",
+                    [
+                      "get",
+                      "name"
+                    ],
+                    ""
+                  ]
+                ]
+              ],
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name"
+                ],
+                "$fallbackLabel"
+              ]
             ],
             "text-font": [
               "Arial",
@@ -19325,7 +19650,113 @@
             "text-padding": 2
           },
           "paint": {
-            "text-color": "$color",
+            "text-color": [
+              "case",
+              [
+                "all",
+                [
+                  "==",
+                  [
+                    "get",
+                    "kind"
+                  ],
+                  "landmarks"
+                ],
+                [
+                  "any",
+                  [
+                    "any",
+                    [
+                      "==",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      "הר"
+                    ],
+                    [
+                      "==",
+                      [
+                        "slice",
+                        [
+                          "to-string",
+                          [
+                            "coalesce",
+                            [
+                              "get",
+                              "name"
+                            ],
+                            ""
+                          ]
+                        ],
+                        0,
+                        3
+                      ],
+                      "הר "
+                    ]
+                  ],
+                  [
+                    "any",
+                    [
+                      "in",
+                      [
+                        "to-string",
+                        [
+                          "coalesce",
+                          [
+                            "get",
+                            "name"
+                          ],
+                          ""
+                        ]
+                      ],
+                      [
+                        "literal",
+                        [
+                          "מערה",
+                          "מערת"
+                        ]
+                      ]
+                    ],
+                    [
+                      "in",
+                      [
+                        "slice",
+                        [
+                          "to-string",
+                          [
+                            "coalesce",
+                            [
+                              "get",
+                              "name"
+                            ],
+                            ""
+                          ]
+                        ],
+                        0,
+                        5
+                      ],
+                      [
+                        "literal",
+                        [
+                          "מערה ",
+                          "מערת "
+                        ]
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              "#000000",
+              "$color"
+            ],
             "text-halo-color": "#fffdf7",
             "text-halo-width": 1.3
           }
