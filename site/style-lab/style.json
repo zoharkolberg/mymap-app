@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "007",
-  "title": "Black fallback for named topographic landmarks",
+  "experiment": "008",
+  "title": "Topographic road and path hierarchy pilot",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -1854,19 +1854,7 @@
               20,
               4
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ],
+            "line-opacity": 0,
             "line-gap-width": [
               "interpolate",
               [
@@ -2006,7 +1994,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(223,222,219)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2094,7 +2082,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(212,210,208)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2190,7 +2178,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(212,210,208)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2382,19 +2370,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(187,187,187)",
-              12,
-              "rgb(212,210,208)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2498,19 +2474,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(160,107,0)",
-              12,
-              "rgb(197,166,105)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2604,19 +2568,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(160,107,0)",
-              12,
-              "rgb(197,166,105)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2720,19 +2672,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(220,42,103)",
-              12,
-              "rgb(230,131,162)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2836,19 +2776,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(187,187,187)",
-              12,
-              "rgb(212,210,208)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -2946,19 +2874,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(112,125,5)",
-              12,
-              "rgb(171,176,108)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -3056,19 +2972,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(160,107,0)",
-              12,
-              "rgb(197,166,105)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -3176,19 +3080,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(160,107,0)",
-              12,
-              "rgb(197,166,105)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -3296,19 +3188,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(220,42,103)",
-              12,
-              "rgb(230,131,162)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -3404,9 +3284,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(212,211,213)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -3417,16 +3297,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -3542,9 +3420,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(212,211,213)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -3555,16 +3433,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -3684,7 +3560,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(249,248,245)",
+            "line-color": "#65523d",
             "line-width": [
               "interpolate",
               [
@@ -3693,16 +3569,14 @@
               [
                 "zoom"
               ],
-              14,
+              12,
               1,
-              16,
-              3,
+              15,
+              1.5,
               18,
-              16,
-              19,
-              44,
+              2.5,
               20,
-              88
+              4
             ],
             "line-opacity": [
               "interpolate",
@@ -3716,6 +3590,10 @@
               0,
               14,
               0.4
+            ],
+            "line-dasharray": [
+              5,
+              2
             ]
           },
           "minzoom": 13,
@@ -3814,7 +3692,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(245,244,241)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -3879,7 +3757,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(249,248,245)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -3952,7 +3830,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(249,248,245)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -4253,19 +4131,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(255,255,255)",
-              12,
-              "rgb(249,248,245)"
-            ],
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -4348,19 +4214,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(252,214,164)",
-              12,
-              "rgb(248,225,195)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -4437,19 +4291,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(252,214,164)",
-              12,
-              "rgb(248,225,195)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -4530,19 +4372,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(232,146,162)",
-              12,
-              "rgb(237,188,194)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -4623,19 +4453,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(255,255,255)",
-              12,
-              "rgb(249,248,245)"
-            ],
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -4712,19 +4530,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(247,250,191)",
-              12,
-              "rgb(245,245,210)"
-            ],
+            "line-color": "#f8df85",
             "line-width": [
               "interpolate",
               [
@@ -4803,19 +4609,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(252,214,164)",
-              12,
-              "rgb(248,225,195)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -4898,19 +4692,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(252,214,164)",
-              12,
-              "rgb(248,225,195)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -4993,19 +4775,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(232,146,162)",
-              12,
-              "rgb(237,188,194)"
-            ],
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -5926,19 +5696,7 @@
               20,
               96
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 0
           },
           "minzoom": 13,
           "source": "versatiles-shortbread"
@@ -6052,7 +5810,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(207,207,207)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6125,7 +5883,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(187,187,187)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6206,7 +5964,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(187,187,187)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6368,7 +6126,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(187,187,187)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6457,7 +6215,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6538,7 +6296,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6623,7 +6381,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(220,42,103)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6708,7 +6466,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(187,187,187)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6791,7 +6549,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(112,125,5)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6874,7 +6632,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -6961,7 +6719,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -7048,7 +6806,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(220,42,103)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -7123,9 +6881,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(188,188,197)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -7136,16 +6894,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -7277,9 +7033,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(188,188,197)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -7290,16 +7046,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -7435,7 +7189,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#65523d",
             "line-width": [
               "interpolate",
               [
@@ -7444,16 +7198,14 @@
               [
                 "zoom"
               ],
-              14,
+              12,
               1,
-              16,
-              3,
+              15,
+              1.5,
               18,
-              16,
-              19,
-              44,
+              2.5,
               20,
-              88
+              4
             ],
             "line-opacity": [
               "interpolate",
@@ -7467,6 +7219,10 @@
               0,
               14,
               1
+            ],
+            "line-dasharray": [
+              5,
+              2
             ]
           },
           "minzoom": 13,
@@ -7581,7 +7337,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(247,247,247)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -7654,7 +7410,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -7735,7 +7491,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -8068,7 +7824,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -8157,7 +7913,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -8238,7 +7994,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -8323,7 +8079,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(232,146,162)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -8408,7 +8164,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -8491,7 +8247,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(247,250,191)",
+            "line-color": "#f8df85",
             "line-width": [
               "interpolate",
               [
@@ -8574,7 +8330,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -8661,7 +8417,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -8748,7 +8504,7 @@
             "line-cap": "round"
           },
           "paint": {
-            "line-color": "rgb(232,146,162)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -11027,19 +10783,7 @@
               20,
               96
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 0
           },
           "minzoom": 13,
           "source": "versatiles-shortbread"
@@ -11137,7 +10881,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(207,207,207)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11202,7 +10946,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(217,217,217)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11275,7 +11019,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(217,217,217)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11421,19 +11165,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(187,187,187)",
-              12,
-              "rgb(217,217,217)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11514,7 +11246,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11587,7 +11319,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11664,7 +11396,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(220,42,103)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11741,19 +11473,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              11,
-              "rgb(187,187,187)",
-              12,
-              "rgb(217,217,217)"
-            ],
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11828,7 +11548,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(112,125,5)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11903,7 +11623,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -11982,7 +11702,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(160,107,0)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -12061,7 +11781,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(220,42,103)",
+            "line-color": "#746657",
             "line-width": [
               "interpolate",
               [
@@ -12128,9 +11848,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(188,188,197)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -12141,16 +11861,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -12266,9 +11984,9 @@
             ]
           ],
           "paint": {
-            "line-color": "rgb(188,188,197)",
+            "line-color": "#292722",
             "line-dasharray": [
-              1,
+              2,
               3
             ],
             "line-width": [
@@ -12279,16 +11997,14 @@
               [
                 "zoom"
               ],
-              13,
-              1,
-              14,
-              1,
+              12,
+              0.8,
               15,
-              1,
+              1.2,
               18,
-              4,
+              1.8,
               20,
-              6
+              2.5
             ],
             "line-opacity": [
               "interpolate",
@@ -12408,7 +12124,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#65523d",
             "line-width": [
               "interpolate",
               [
@@ -12417,16 +12133,14 @@
               [
                 "zoom"
               ],
-              14,
+              12,
               1,
-              16,
-              3,
+              15,
+              1.5,
               18,
-              16,
-              19,
-              44,
+              2.5,
               20,
-              88
+              4
             ],
             "line-opacity": [
               "interpolate",
@@ -12440,6 +12154,10 @@
               0,
               14,
               1
+            ],
+            "line-dasharray": [
+              5,
+              2
             ]
           },
           "minzoom": 13,
@@ -12538,7 +12256,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(247,247,247)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -12603,7 +12321,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -12676,7 +12394,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -12977,7 +12695,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -13058,7 +12776,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -13131,7 +12849,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -13208,7 +12926,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(232,146,162)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -13285,7 +13003,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(255,255,255)",
+            "line-color": "#fffdf7",
             "line-width": [
               "interpolate",
               [
@@ -13360,7 +13078,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(247,250,191)",
+            "line-color": "#f8df85",
             "line-width": [
               "interpolate",
               [
@@ -13435,7 +13153,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -13514,7 +13232,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(252,214,164)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
@@ -13593,7 +13311,7 @@
             "line-cap": "butt"
           },
           "paint": {
-            "line-color": "rgb(232,146,162)",
+            "line-color": "#ef9b55",
             "line-width": [
               "interpolate",
               [
