@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "experiment": "000",
-  "title": "MyMap complete visual style baseline",
+  "experiment": "001",
+  "title": "Blue water-source dots",
   "basemap": {
     "classic": {
       "schemaVersion": 1,
@@ -18837,9 +18837,8 @@
     "overlays": {
       "items": {
         "springs": {
-          "color": "#137194",
+          "color": "#1765b5",
           "minzoom": 12,
-          "icon": "springs",
           "fallbackLabel": "Spring",
           "pointRadius": [
             "interpolate",
@@ -18877,9 +18876,8 @@
           "pointLabelMinzoom": 13
         },
         "other-water": {
-          "color": "#427e94",
+          "color": "#1765b5",
           "minzoom": 13,
-          "icon": "other-water",
           "pointRadius": [
             "interpolate",
             [
