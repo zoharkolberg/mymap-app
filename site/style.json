@@ -18780,2283 +18780,7 @@
         "pointIcon": {
           "type": "symbol",
           "layout": {
-            "icon-size": [
-              "case",
-              [
-                "in",
-                [
-                  "get",
-                  "kind"
-                ],
-                [
-                  "literal",
-                  [
-                    "landmarks",
-                    "culture",
-                    "leisure",
-                    "accommodation"
-                  ]
-                ]
-              ],
-              0,
-              [
-                "case",
-                [
-                  "any",
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "landmarks"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "peak"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "הר"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              3
-                            ],
-                            "הר "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "פסגה"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "פסגה "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "mount"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "mount "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -6
-                            ],
-                            " mount"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "mt."
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              4
-                            ],
-                            "mt. "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -4
-                            ],
-                            " mt."
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "mt"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              3
-                            ],
-                            "mt "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -3
-                            ],
-                            " mt"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "mountain"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              9
-                            ],
-                            "mountain "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -9
-                            ],
-                            " mountain"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "peak"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "peak "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -5
-                            ],
-                            " peak"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "summit"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              7
-                            ],
-                            "summit "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -7
-                            ],
-                            " summit"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "landmarks"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "cave_entrance"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "מערה"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "מערה "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "מערת"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "מערת "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "cave"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "cave "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -5
-                            ],
-                            " cave"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "grotto"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              7
-                            ],
-                            "grotto "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -7
-                            ],
-                            " grotto"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "culture"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "ruins",
-                            "archaeological_site"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "חורבה"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "חורבה "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "חורבת"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "חורבת "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "חרבת"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "חרבת "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "עתיקות"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              7
-                            ],
-                            "עתיקות "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "ruins"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "ruins "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -6
-                            ],
-                            " ruins"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "ruin"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              5
-                            ],
-                            "ruin "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -5
-                            ],
-                            " ruin"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "archaeological site"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              20
-                            ],
-                            "archaeological site "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -20
-                            ],
-                            " archaeological site"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "culture"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "memorial",
-                            "monument"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "אנדרטה"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              7
-                            ],
-                            "אנדרטה "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "memorial"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              9
-                            ],
-                            "memorial "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -9
-                            ],
-                            " memorial"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "monument"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              9
-                            ],
-                            "monument "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -9
-                            ],
-                            " monument"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "leisure"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "viewpoint"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "מצפור"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "מצפור "
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "תצפית"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              6
-                            ],
-                            "תצפית "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "viewpoint"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              10
-                            ],
-                            "viewpoint "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -10
-                            ],
-                            " viewpoint"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "lookout"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              8
-                            ],
-                            "lookout "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -8
-                            ],
-                            " lookout"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "observation point"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              18
-                            ],
-                            "observation point "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -18
-                            ],
-                            " observation point"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "leisure"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "picnic_site",
-                            "picnic_table"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "פיקניק"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              7
-                            ],
-                            "פיקניק "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "picnic site"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              12
-                            ],
-                            "picnic site "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -12
-                            ],
-                            " picnic site"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "picnic area"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              12
-                            ],
-                            "picnic area "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -12
-                            ],
-                            " picnic area"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "accommodation"
-                    ],
-                    [
-                      "any",
-                      [
-                        "in",
-                        [
-                          "coalesce",
-                          [
-                            "get",
-                            "subtype"
-                          ],
-                          ""
-                        ],
-                        [
-                          "literal",
-                          [
-                            "camp_site",
-                            "caravan_site"
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            "חניון לילה"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ],
-                              0,
-                              11
-                            ],
-                            "חניון לילה "
-                          ]
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "campground"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              11
-                            ],
-                            "campground "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -11
-                            ],
-                            " campground"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "camp site"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              10
-                            ],
-                            "camp site "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -10
-                            ],
-                            " camp site"
-                          ]
-                        ],
-                        [
-                          "any",
-                          [
-                            "==",
-                            [
-                              "downcase",
-                              [
-                                "to-string",
-                                [
-                                  "coalesce",
-                                  [
-                                    "get",
-                                    "name"
-                                  ],
-                                  ""
-                                ]
-                              ]
-                            ],
-                            "campsite"
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              0,
-                              9
-                            ],
-                            "campsite "
-                          ],
-                          [
-                            "==",
-                            [
-                              "slice",
-                              [
-                                "downcase",
-                                [
-                                  "to-string",
-                                  [
-                                    "coalesce",
-                                    [
-                                      "get",
-                                      "name"
-                                    ],
-                                    ""
-                                  ]
-                                ]
-                              ],
-                              -9
-                            ],
-                            " campsite"
-                          ]
-                        ]
-                      ]
-                    ]
-                  ]
-                ],
-                0,
-                [
-                  "case",
-                  [
-                    "all",
-                    [
-                      "==",
-                      [
-                        "get",
-                        "kind"
-                      ],
-                      "landmarks"
-                    ],
-                    [
-                      "any",
-                      [
-                        "any",
-                        [
-                          "==",
-                          [
-                            "to-string",
-                            [
-                              "coalesce",
-                              [
-                                "get",
-                                "name"
-                              ],
-                              ""
-                            ]
-                          ],
-                          "הר"
-                        ],
-                        [
-                          "==",
-                          [
-                            "slice",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            0,
-                            3
-                          ],
-                          "הר "
-                        ]
-                      ],
-                      [
-                        "any",
-                        [
-                          "in",
-                          [
-                            "to-string",
-                            [
-                              "coalesce",
-                              [
-                                "get",
-                                "name"
-                              ],
-                              ""
-                            ]
-                          ],
-                          [
-                            "literal",
-                            [
-                              "מערה",
-                              "מערת"
-                            ]
-                          ]
-                        ],
-                        [
-                          "in",
-                          [
-                            "slice",
-                            [
-                              "to-string",
-                              [
-                                "coalesce",
-                                [
-                                  "get",
-                                  "name"
-                                ],
-                                ""
-                              ]
-                            ],
-                            0,
-                            5
-                          ],
-                          [
-                            "literal",
-                            [
-                              "מערה ",
-                              "מערת "
-                            ]
-                          ]
-                        ]
-                      ]
-                    ]
-                  ],
-                  0,
-                  0.9
-                ]
-              ]
-            ],
+            "icon-size": 0.9,
             "icon-padding": 2,
             "icon-optional": false,
             "icon-image": "$poiImage",
@@ -26411,7 +24135,651 @@
         "hiking": "<circle cx=\"13\" cy=\"5\" r=\"2\"/><path d=\"m6 20 4-5 2-6 3 3h3m-8 3 5 2 1 4m3-11v11M8 10l4-1\"/>",
         "mtb": "<path d=\"m3 9 5-5 4 5m1-1 3-3 5 5\"/><circle cx=\"5\" cy=\"17\" r=\"3\"/><circle cx=\"19\" cy=\"17\" r=\"3\"/><path d=\"m5 17 4-6 4 6H5m8 0 4-5m2 5-2-6\"/>",
         "contours": "<path d=\"M3 15c0-4 3-8 8-8 4 0 4 2 7 2 2 0 3 2 3 4 0 4-3 6-7 6-2 0-2-2-4-2s-3 1-5 1c-1 0-2-1-2-3Z\"/><path d=\"M7 14c0-2 2-4 4-4 2 0 3 2 5 2 1 0 2 0 2 2 0 1-1 2-3 2s-2-2-5-2c-1 0-3 1-3 0Z\"/>",
-        "water-towers": "<path d=\"M5 20h14M7 20V9h10v11M9 9V5h6v4M5 5h14M12 3v2\"/><path d=\"M9 13h6\"/>"
+        "water-towers": "<path d=\"M5 20h14M7 20V9h10v11M9 9V5h6v4M5 5h14M12 3v2\"/><path d=\"M9 13h6\"/>",
+        "settings": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2\"/><circle cx=\"12\" cy=\"12\" r=\"7\"/>"
+      },
+      "carto": {
+        "size": 0.78,
+        "rules": {
+          "springs": {
+            "natural=spring": {
+              "symbol": "natural/spring",
+              "color": "#1765b5"
+            },
+            "natural=hot_spring": {
+              "symbol": "natural/spring",
+              "color": "#1765b5"
+            }
+          },
+          "other-water": {
+            "amenity=fountain": {
+              "symbol": "amenity/fountain",
+              "color": "#1765b5"
+            }
+          },
+          "drinking-water": {
+            "amenity=drinking_water": {
+              "symbol": "amenity/drinking_water",
+              "color": "#1765b5"
+            },
+            "man_made=water_tap": {
+              "symbol": "amenity/drinking_water",
+              "color": "#1765b5"
+            }
+          },
+          "water-towers": {
+            "man_made=water_tower": {
+              "symbol": "man_made/water_tower",
+              "color": "#666666"
+            }
+          },
+          "vehicle": {
+            "amenity=parking": {
+              "symbol": "amenity/parking",
+              "color": "#0066cc"
+            },
+            "amenity=motorcycle_parking": {
+              "symbol": "amenity/motorcycle_parking",
+              "color": "#0066cc"
+            },
+            "amenity=bicycle_parking": {
+              "symbol": "amenity/bicycle_parking",
+              "color": "#0066cc"
+            },
+            "amenity=fuel": {
+              "symbol": "amenity/fuel",
+              "color": "#734a08"
+            },
+            "amenity=charging_station": {
+              "symbol": "amenity/charging_station",
+              "color": "#734a08"
+            },
+            "amenity=bicycle_repair_station": {
+              "symbol": "amenity/bicycle_repair_station",
+              "color": "#734a08"
+            },
+            "amenity=car_wash": {
+              "symbol": "amenity/car_wash",
+              "color": "#734a08"
+            },
+            "amenity=car_rental": {
+              "symbol": "amenity/rental_car",
+              "color": "#734a08"
+            }
+          },
+          "road-details": {
+            "highway=ford": {
+              "symbol": "highway/ford",
+              "color": "#555555"
+            },
+            "highway=traffic_signals": {
+              "symbol": "highway/traffic_light",
+              "color": "#555555"
+            },
+            "barrier=gate": {
+              "symbol": "barrier/gate",
+              "color": "#555555"
+            },
+            "barrier=lift_gate": {
+              "symbol": "barrier/lift_gate",
+              "color": "#555555"
+            },
+            "barrier=stile": {
+              "symbol": "barrier/stile",
+              "color": "#555555"
+            },
+            "barrier=cycle_barrier": {
+              "symbol": "barrier/cycle_barrier",
+              "color": "#555555"
+            }
+          },
+          "public-facilities": {
+            "amenity=toilets": {
+              "symbol": "amenity/toilets",
+              "color": "#734a08"
+            },
+            "amenity=shower": {
+              "symbol": "amenity/shower",
+              "color": "#734a08"
+            },
+            "amenity=library": {
+              "symbol": "amenity/library",
+              "color": "#734a08"
+            },
+            "amenity=post_office": {
+              "symbol": "amenity/post_office",
+              "color": "#734a08"
+            },
+            "amenity=townhall": {
+              "symbol": "amenity/town_hall",
+              "color": "#734a08"
+            },
+            "amenity=community_centre": {
+              "symbol": "amenity/community_centre",
+              "color": "#734a08"
+            },
+            "amenity=courthouse": {
+              "symbol": "amenity/courthouse",
+              "color": "#734a08"
+            }
+          },
+          "health": {
+            "amenity=hospital": {
+              "symbol": "amenity/hospital",
+              "color": "#da0092"
+            },
+            "amenity=doctors": {
+              "symbol": "amenity/doctors",
+              "color": "#da0092"
+            },
+            "amenity=dentist": {
+              "symbol": "amenity/dentist",
+              "color": "#da0092"
+            },
+            "amenity=pharmacy": {
+              "symbol": "amenity/pharmacy",
+              "color": "#da0092"
+            },
+            "amenity=veterinary": {
+              "symbol": "amenity/veterinary",
+              "color": "#da0092"
+            },
+            "amenity=clinic": {
+              "symbol": "amenity/doctors",
+              "color": "#da0092"
+            },
+            "healthcare=hospital": {
+              "symbol": "amenity/hospital",
+              "color": "#da0092"
+            },
+            "healthcare=doctor": {
+              "symbol": "amenity/doctors",
+              "color": "#da0092"
+            },
+            "healthcare=dentist": {
+              "symbol": "amenity/dentist",
+              "color": "#da0092"
+            },
+            "healthcare=pharmacy": {
+              "symbol": "amenity/pharmacy",
+              "color": "#da0092"
+            },
+            "healthcare=clinic": {
+              "symbol": "amenity/doctors",
+              "color": "#da0092"
+            },
+            "amenity=police": {
+              "symbol": "amenity/police",
+              "color": "#734a08"
+            },
+            "amenity=fire_station": {
+              "symbol": "amenity/firestation",
+              "color": "#734a08"
+            },
+            "emergency=phone": {
+              "symbol": "amenity/emergency_phone",
+              "color": "#da0092"
+            }
+          },
+          "retail": {
+            "amenity=restaurant": {
+              "symbol": "amenity/restaurant",
+              "color": "#734a08"
+            },
+            "amenity=cafe": {
+              "symbol": "amenity/cafe",
+              "color": "#734a08"
+            },
+            "amenity=fast_food": {
+              "symbol": "amenity/fast_food",
+              "color": "#734a08"
+            },
+            "amenity=ice_cream": {
+              "symbol": "amenity/ice_cream",
+              "color": "#734a08"
+            },
+            "amenity=bar": {
+              "symbol": "amenity/bar",
+              "color": "#734a08"
+            },
+            "amenity=pub": {
+              "symbol": "amenity/pub",
+              "color": "#734a08"
+            },
+            "amenity=marketplace": {
+              "symbol": "shop/marketplace",
+              "color": "#734a08"
+            },
+            "shop=alcohol": {
+              "symbol": "shop/alcohol",
+              "color": "#ac39ac"
+            },
+            "shop=art": {
+              "symbol": "shop/art",
+              "color": "#ac39ac"
+            },
+            "shop=bag": {
+              "symbol": "shop/bag",
+              "color": "#ac39ac"
+            },
+            "shop=bakery": {
+              "symbol": "shop/bakery",
+              "color": "#ac39ac"
+            },
+            "shop=beauty": {
+              "symbol": "shop/beauty",
+              "color": "#ac39ac"
+            },
+            "shop=bed": {
+              "symbol": "shop/bed",
+              "color": "#ac39ac"
+            },
+            "shop=beverages": {
+              "symbol": "shop/beverages",
+              "color": "#ac39ac"
+            },
+            "shop=bicycle": {
+              "symbol": "shop/bicycle",
+              "color": "#ac39ac"
+            },
+            "shop=bookmaker": {
+              "symbol": "shop/bookmaker",
+              "color": "#ac39ac"
+            },
+            "shop=butcher": {
+              "symbol": "shop/butcher",
+              "color": "#ac39ac"
+            },
+            "shop=car": {
+              "symbol": "shop/car",
+              "color": "#ac39ac"
+            },
+            "shop=car_parts": {
+              "symbol": "shop/car_parts",
+              "color": "#ac39ac"
+            },
+            "shop=car_repair": {
+              "symbol": "shop/car_repair",
+              "color": "#ac39ac"
+            },
+            "shop=carpet": {
+              "symbol": "shop/carpet",
+              "color": "#ac39ac"
+            },
+            "shop=charity": {
+              "symbol": "shop/charity",
+              "color": "#ac39ac"
+            },
+            "shop=chemist": {
+              "symbol": "shop/chemist",
+              "color": "#ac39ac"
+            },
+            "shop=clothes": {
+              "symbol": "shop/clothes",
+              "color": "#ac39ac"
+            },
+            "shop=coffee": {
+              "symbol": "shop/coffee",
+              "color": "#ac39ac"
+            },
+            "shop=computer": {
+              "symbol": "shop/computer",
+              "color": "#ac39ac"
+            },
+            "shop=confectionery": {
+              "symbol": "shop/confectionery",
+              "color": "#ac39ac"
+            },
+            "shop=convenience": {
+              "symbol": "shop/convenience",
+              "color": "#ac39ac"
+            },
+            "shop=copyshop": {
+              "symbol": "shop/copyshop",
+              "color": "#ac39ac"
+            },
+            "shop=dairy": {
+              "symbol": "shop/dairy",
+              "color": "#ac39ac"
+            },
+            "shop=deli": {
+              "symbol": "shop/deli",
+              "color": "#ac39ac"
+            },
+            "shop=department_store": {
+              "symbol": "shop/department_store",
+              "color": "#ac39ac"
+            },
+            "shop=electronics": {
+              "symbol": "shop/electronics",
+              "color": "#ac39ac"
+            },
+            "shop=fabric": {
+              "symbol": "shop/fabric",
+              "color": "#ac39ac"
+            },
+            "shop=florist": {
+              "symbol": "shop/florist",
+              "color": "#ac39ac"
+            },
+            "shop=furniture": {
+              "symbol": "shop/furniture",
+              "color": "#ac39ac"
+            },
+            "shop=garden_centre": {
+              "symbol": "shop/garden_centre",
+              "color": "#ac39ac"
+            },
+            "shop=gift": {
+              "symbol": "shop/gift",
+              "color": "#ac39ac"
+            },
+            "shop=greengrocer": {
+              "symbol": "shop/greengrocer",
+              "color": "#ac39ac"
+            },
+            "shop=hairdresser": {
+              "symbol": "shop/hairdresser",
+              "color": "#ac39ac"
+            },
+            "shop=hearing_aids": {
+              "symbol": "shop/hearing_aids",
+              "color": "#ac39ac"
+            },
+            "shop=houseware": {
+              "symbol": "shop/houseware",
+              "color": "#ac39ac"
+            },
+            "shop=interior_decoration": {
+              "symbol": "shop/interior_decoration",
+              "color": "#ac39ac"
+            },
+            "shop=jewelry": {
+              "symbol": "shop/jewelry",
+              "color": "#ac39ac"
+            },
+            "shop=laundry": {
+              "symbol": "shop/laundry",
+              "color": "#ac39ac"
+            },
+            "shop=massage": {
+              "symbol": "shop/massage",
+              "color": "#ac39ac"
+            },
+            "shop=medical_supply": {
+              "symbol": "shop/medical_supply",
+              "color": "#ac39ac"
+            },
+            "shop=mobile_phone": {
+              "symbol": "shop/mobile_phone",
+              "color": "#ac39ac"
+            },
+            "shop=motorcycle": {
+              "symbol": "shop/motorcycle",
+              "color": "#ac39ac"
+            },
+            "shop=motorcycle_repair": {
+              "symbol": "shop/motorcycle_repair",
+              "color": "#ac39ac"
+            },
+            "shop=music": {
+              "symbol": "shop/music",
+              "color": "#ac39ac"
+            },
+            "shop=musical_instrument": {
+              "symbol": "shop/musical_instrument",
+              "color": "#ac39ac"
+            },
+            "shop=newsagent": {
+              "symbol": "shop/newsagent",
+              "color": "#ac39ac"
+            },
+            "shop=optician": {
+              "symbol": "shop/optician",
+              "color": "#ac39ac"
+            },
+            "shop=outdoor": {
+              "symbol": "shop/outdoor",
+              "color": "#ac39ac"
+            },
+            "shop=paint": {
+              "symbol": "shop/paint",
+              "color": "#ac39ac"
+            },
+            "shop=perfumery": {
+              "symbol": "shop/perfumery",
+              "color": "#ac39ac"
+            },
+            "shop=pet": {
+              "symbol": "shop/pet",
+              "color": "#ac39ac"
+            },
+            "shop=photo": {
+              "symbol": "shop/photo",
+              "color": "#ac39ac"
+            },
+            "shop=seafood": {
+              "symbol": "shop/seafood",
+              "color": "#ac39ac"
+            },
+            "shop=second_hand": {
+              "symbol": "shop/second_hand",
+              "color": "#ac39ac"
+            },
+            "shop=shoes": {
+              "symbol": "shop/shoes",
+              "color": "#ac39ac"
+            },
+            "shop=sports": {
+              "symbol": "shop/sports",
+              "color": "#ac39ac"
+            },
+            "shop=stationery": {
+              "symbol": "shop/stationery",
+              "color": "#ac39ac"
+            },
+            "shop=supermarket": {
+              "symbol": "shop/supermarket",
+              "color": "#ac39ac"
+            },
+            "shop=tea": {
+              "symbol": "shop/tea",
+              "color": "#ac39ac"
+            },
+            "shop=ticket": {
+              "symbol": "shop/ticket",
+              "color": "#ac39ac"
+            },
+            "shop=tobacco": {
+              "symbol": "shop/tobacco",
+              "color": "#ac39ac"
+            },
+            "shop=toys": {
+              "symbol": "shop/toys",
+              "color": "#ac39ac"
+            },
+            "shop=trade": {
+              "symbol": "shop/trade",
+              "color": "#ac39ac"
+            },
+            "shop=travel_agency": {
+              "symbol": "shop/travel_agency",
+              "color": "#ac39ac"
+            },
+            "shop=tyres": {
+              "symbol": "shop/tyres",
+              "color": "#ac39ac"
+            },
+            "shop=variety_store": {
+              "symbol": "shop/variety_store",
+              "color": "#ac39ac"
+            },
+            "shop=video": {
+              "symbol": "shop/video",
+              "color": "#ac39ac"
+            },
+            "shop=video_games": {
+              "symbol": "shop/video_games",
+              "color": "#ac39ac"
+            },
+            "shop=doityourself": {
+              "symbol": "shop/diy",
+              "color": "#ac39ac"
+            },
+            "shop=hi_fi": {
+              "symbol": "shop/hifi",
+              "color": "#ac39ac"
+            }
+          },
+          "accommodation": {
+            "tourism=hotel": {
+              "symbol": "tourism/hotel",
+              "color": "#734a08"
+            },
+            "tourism=motel": {
+              "symbol": "tourism/motel",
+              "color": "#734a08"
+            },
+            "tourism=guest_house": {
+              "symbol": "tourism/guest_house",
+              "color": "#734a08"
+            },
+            "tourism=hostel": {
+              "symbol": "tourism/hostel",
+              "color": "#734a08"
+            },
+            "tourism=apartment": {
+              "symbol": "tourism/apartment",
+              "color": "#734a08"
+            },
+            "tourism=chalet": {
+              "symbol": "tourism/chalet",
+              "color": "#734a08"
+            },
+            "tourism=alpine_hut": {
+              "symbol": "tourism/alpinehut",
+              "color": "#734a08"
+            },
+            "tourism=wilderness_hut": {
+              "symbol": "tourism/wilderness_hut",
+              "color": "#734a08"
+            },
+            "tourism=camp_site": {
+              "symbol": "tourism/camping",
+              "color": "#734a08"
+            },
+            "tourism=caravan_site": {
+              "symbol": "tourism/caravan_park",
+              "color": "#734a08"
+            }
+          },
+          "leisure": {
+            "tourism=viewpoint": {
+              "symbol": "tourism/viewpoint",
+              "color": "#734a08"
+            },
+            "tourism=picnic_site": {
+              "symbol": "tourism/picnic",
+              "color": "#734a08"
+            },
+            "information=guidepost": {
+              "symbol": "tourism/guidepost",
+              "color": "#734a08"
+            },
+            "information=map": {
+              "symbol": "tourism/map",
+              "color": "#734a08"
+            },
+            "information=board": {
+              "symbol": "tourism/board",
+              "color": "#734a08"
+            },
+            "leisure=playground": {
+              "symbol": "leisure/playground",
+              "color": "#734a08"
+            },
+            "leisure=picnic_table": {
+              "symbol": "tourism/picnic",
+              "color": "#734a08"
+            },
+            "amenity=bbq": {
+              "symbol": "amenity/bbq",
+              "color": "#734a08"
+            },
+            "amenity=shelter": {
+              "symbol": "amenity/shelter",
+              "color": "#734a08"
+            }
+          },
+          "culture": {
+            "historic=archaeological_site": {
+              "symbol": "historic/archaeological_site",
+              "color": "#734a08"
+            },
+            "historic=castle": {
+              "symbol": "historic/castle",
+              "color": "#734a08"
+            },
+            "historic=memorial": {
+              "symbol": "historic/memorial",
+              "color": "#734a08"
+            },
+            "historic=monument": {
+              "symbol": "historic/monument",
+              "color": "#734a08"
+            },
+            "historic=city_gate": {
+              "symbol": "historic/city_gate",
+              "color": "#734a08"
+            },
+            "historic=fort": {
+              "symbol": "historic/fort",
+              "color": "#734a08"
+            },
+            "historic=manor": {
+              "symbol": "historic/manor",
+              "color": "#734a08"
+            },
+            "tourism=museum": {
+              "symbol": "tourism/museum",
+              "color": "#734a08"
+            },
+            "tourism=artwork": {
+              "symbol": "tourism/artwork",
+              "color": "#734a08"
+            },
+            "amenity=theatre": {
+              "symbol": "amenity/theatre",
+              "color": "#734a08"
+            },
+            "amenity=cinema": {
+              "symbol": "amenity/cinema",
+              "color": "#734a08"
+            },
+            "amenity=arts_centre": {
+              "symbol": "amenity/arts_centre",
+              "color": "#734a08"
+            },
+            "amenity=place_of_worship": {
+              "symbol": "amenity/place_of_worship",
+              "color": "#734a08"
+            }
+          },
+          "landmarks": {
+            "natural=peak": {
+              "symbol": "natural/peak",
+              "color": "#785938"
+            },
+            "natural=saddle": {
+              "symbol": "natural/saddle",
+              "color": "#785938"
+            },
+            "natural=cave_entrance": {
+              "symbol": "natural/cave",
+              "color": "#785938"
+            }
+          }
+        }
       }
     },
     "layerControls": {

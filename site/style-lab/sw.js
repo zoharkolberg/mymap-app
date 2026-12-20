@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const prefix = `mymap:${scope}:`;
-const cacheName = prefix + ("de4d8da25dae2780");
-const files = (["assets/default-style-BR8kXABt.js","assets/dist-DTgBqpd4.js","assets/index-1QLaomXq.js","assets/index-BvIDYrOh.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-CZu0-JpI.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-lt9YUiMb.js","assets/trails.worker-BqyEl4UX.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
+const cacheName = prefix + ("c4bfd4b803aebe10");
+const files = (["assets/default-style-BFICDkrY.js","assets/dist-DTgBqpd4.js","assets/index-CA8ET9WB.js","assets/index-DC5SRM8U.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-RjhosTCg.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-lt9YUiMb.js","assets/trails.worker-Cazt2ShA.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
 const shell = new URL('index.html', scope).href;
 
 self.addEventListener('install', (event) => {
@@ -15,8 +15,11 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil((async () => {
     const names = await caches.keys();
+    // A tab loaded before skipWaiting still imports the previous hashed
+    // workers on demand. Retain one generation of application assets.
+    const previous = names.filter(name => name.startsWith(prefix) && name !== cacheName).at(-1);
     await Promise.all(names
-      .filter((name) => name.startsWith(prefix) && name !== cacheName)
+      .filter((name) => name.startsWith(prefix) && name !== cacheName && name !== previous)
       .map((name) => caches.delete(name)));
     await self.clients.claim();
   })());
@@ -29,7 +32,16 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   const navigation = request.mode === 'navigate'
     && (url.pathname === new URL(scope).pathname || url.pathname === new URL(shell).pathname);
-  const replaceableStyle = url.pathname.endsWith('/style.json');
+  const replaceableStyle = url.origin === new URL(scope).origin &&
+    url.pathname === new URL('style.json', scope).pathname;
+  if (request.url.startsWith(new URL('assets/', scope).href) && !files.includes(request.url)) {
+    event.respondWith((async () => {
+      const names = await caches.keys();
+      const previous = names.filter(name => name.startsWith(prefix) && name !== cacheName).at(-1);
+      return (previous && await caches.match(request, {cacheName: previous})) || fetch(request);
+    })());
+    return;
+  }
   if (!navigation && !replaceableStyle && !files.includes(request.url)) return;
 
   event.respondWith((async () => {
@@ -50,6 +62,10 @@ self.addEventListener('fetch', (event) => {
               display.overlays?.items && display.overlays?.templates &&
               Object.values(display.overlays.items).every(item => typeof item.color === 'string' && Number.isFinite(item.minzoom)) &&
               Number.isFinite(display.overlays.sourceMaxZoom) && icons?.paths && icons.poi && icons.control &&
+              Number.isFinite(icons.carto?.size) && icons.carto.size > 0 && icons.carto.size <= 4 &&
+              Object.keys(icons.carto.rules).length > 0 &&
+              Object.values(icons.carto.rules).every(group => Object.values(group).every(rule =>
+                /^[a-z_]+\/[a-z0-9_-]+$/.test(rule.symbol) && /^#[0-9a-f]{6}$/i.test(rule.color))) &&
               Object.values(icons.paths).every(path => typeof path === 'string') && display.coverage;
             if (valid) await cache.put(new URL('style.json', scope), fresh.clone());
           } catch {
