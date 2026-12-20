@@ -1827,7 +1827,7 @@
           ],
           "layout": {
             "line-join": "round",
-            "line-cap": "round"
+            "line-cap": "butt"
           },
           "paint": {
             "line-color": "#ffffff",
@@ -3538,7 +3538,7 @@
           ],
           "layout": {
             "line-join": "round",
-            "line-cap": "round"
+            "line-cap": "butt"
           },
           "paint": {
             "line-color": "#000000",
@@ -5677,7 +5677,7 @@
           ],
           "layout": {
             "line-join": "round",
-            "line-cap": "round"
+            "line-cap": "butt"
           },
           "paint": {
             "line-color": "#ffffff",
@@ -7194,7 +7194,7 @@
           ],
           "layout": {
             "line-join": "round",
-            "line-cap": "round"
+            "line-cap": "butt"
           },
           "paint": {
             "line-color": "#000000",
