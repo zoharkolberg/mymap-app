@@ -19293,7 +19293,7 @@
                 "paint": {
                   "line-width": 10,
                   "line-offset": 5,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.08
                 }
               },
@@ -19315,7 +19315,7 @@
                 "paint": {
                   "line-width": 8,
                   "line-offset": 4,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.15
                 }
               },
@@ -19337,7 +19337,7 @@
                 "paint": {
                   "line-width": 6,
                   "line-offset": 3,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.23
                 }
               },
@@ -19359,7 +19359,7 @@
                 "paint": {
                   "line-width": 4,
                   "line-offset": 2,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.36
                 }
               },
@@ -19381,7 +19381,7 @@
                 "paint": {
                   "line-width": 2,
                   "line-offset": 1,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 1
                 }
               }
@@ -25770,4 +25770,3 @@
     }
   }
 }
-
