@@ -18529,7 +18529,7 @@
                 },
                 "paint": {
                   "line-width": 10,
-                  "line-offset": 5.0,
+                  "line-offset": 5,
                   "line-color": "$color",
                   "line-opacity": 0.08
                 }
@@ -18551,7 +18551,7 @@
                 },
                 "paint": {
                   "line-width": 8,
-                  "line-offset": 4.0,
+                  "line-offset": 4,
                   "line-color": "$color",
                   "line-opacity": 0.15
                 }
@@ -18573,7 +18573,7 @@
                 },
                 "paint": {
                   "line-width": 6,
-                  "line-offset": 3.0,
+                  "line-offset": 3,
                   "line-color": "$color",
                   "line-opacity": 0.23
                 }
@@ -18595,7 +18595,7 @@
                 },
                 "paint": {
                   "line-width": 4,
-                  "line-offset": 2.0,
+                  "line-offset": 2,
                   "line-color": "$color",
                   "line-opacity": 0.36
                 }
@@ -18617,7 +18617,7 @@
                 },
                 "paint": {
                   "line-width": 2,
-                  "line-offset": 1.0,
+                  "line-offset": 1,
                   "line-color": "$color",
                   "line-opacity": 1
                 }
@@ -18873,7 +18873,7 @@
                 },
                 "paint": {
                   "line-width": 10,
-                  "line-offset": 5.0,
+                  "line-offset": 5,
                   "line-color": "$color",
                   "line-opacity": 0.08
                 }
@@ -18895,7 +18895,7 @@
                 },
                 "paint": {
                   "line-width": 8,
-                  "line-offset": 4.0,
+                  "line-offset": 4,
                   "line-color": "$color",
                   "line-opacity": 0.15
                 }
@@ -18917,7 +18917,7 @@
                 },
                 "paint": {
                   "line-width": 6,
-                  "line-offset": 3.0,
+                  "line-offset": 3,
                   "line-color": "$color",
                   "line-opacity": 0.23
                 }
@@ -18939,7 +18939,7 @@
                 },
                 "paint": {
                   "line-width": 4,
-                  "line-offset": 2.0,
+                  "line-offset": 2,
                   "line-color": "$color",
                   "line-opacity": 0.36
                 }
@@ -18961,7 +18961,7 @@
                 },
                 "paint": {
                   "line-width": 2,
-                  "line-offset": 1.0,
+                  "line-offset": 1,
                   "line-color": "$color",
                   "line-opacity": 1
                 }
@@ -18979,7 +18979,7 @@
         },
         "area-names": {
           "color": "#536650",
-          "minzoom": 9,
+          "minzoom": 8,
           "areaStyle": {
             "baseLabelLayers": [
               "label-land-area-names"
@@ -19003,18 +19003,9 @@
                       "get",
                       "area_m2"
                     ],
-                    12000000
-                  ],
-                  11,
-                  [
-                    ">=",
-                    [
-                      "get",
-                      "area_m2"
-                    ],
                     1000000
                   ],
-                  13,
+                  10,
                   [
                     ">=",
                     [
@@ -19023,7 +19014,16 @@
                     ],
                     100000
                   ],
-                  15,
+                  12,
+                  [
+                    ">=",
+                    [
+                      "get",
+                      "area_m2"
+                    ],
+                    10000
+                  ],
+                  13,
                   true
                 ],
                 "layout": {
