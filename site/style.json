@@ -14747,7 +14747,7 @@
           "source": "versatiles-shortbread"
         },
         {
-          "id": "label-street-name-path",
+          "id": "label-way-path",
           "type": "symbol",
           "source-layer": "street_labels",
           "filter": [
@@ -14808,7 +14808,7 @@
           "source": "versatiles-shortbread"
         },
         {
-          "id": "label-street-name-footway",
+          "id": "label-way-footway",
           "type": "symbol",
           "source-layer": "street_labels",
           "filter": [
@@ -14869,7 +14869,7 @@
           "source": "versatiles-shortbread"
         },
         {
-          "id": "label-street-name-cycleway",
+          "id": "label-way-cycleway",
           "type": "symbol",
           "source-layer": "street_labels",
           "filter": [
@@ -14930,18 +14930,27 @@
           "source": "versatiles-shortbread"
         },
         {
-          "id": "label-street-name-bridleway",
+          "id": "label-street-name-links",
           "type": "symbol",
           "source-layer": "street_labels",
           "filter": [
             "all",
             [
-              "==",
+              "in",
               [
                 "get",
                 "kind"
               ],
-              "bridleway"
+              [
+                "literal",
+                [
+                  "motorway_link",
+                  "trunk_link",
+                  "primary_link",
+                  "secondary_link",
+                  "tertiary_link"
+                ]
+              ]
             ],
             [
               "!=",
@@ -14987,11 +14996,11 @@
             "text-halo-width": 1,
             "text-halo-blur": 0
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
-          "id": "label-street-name-steps",
+          "id": "label-way-steps",
           "type": "symbol",
           "source-layer": "street_labels",
           "filter": [
@@ -15109,7 +15118,7 @@
             "text-halo-width": 1,
             "text-halo-blur": 0
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -15231,7 +15240,7 @@
             "text-halo-width": 1,
             "text-halo-blur": 0
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -15292,7 +15301,7 @@
             "text-halo-width": 1,
             "text-halo-blur": 0
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -19171,6 +19180,11 @@
               14,
               10
             ]
+          },
+          "routeLabel": true,
+          "routeIcon": {
+            "symbol": "shop/bicycle",
+            "size": 14
           }
         },
         "hiking": {
@@ -19239,7 +19253,8 @@
                 ]
               }
             }
-          }
+          },
+          "routeLabel": true
         },
         "mtb": {
           "color": "#7030a0",
@@ -19277,6 +19292,11 @@
               14,
               10
             ]
+          },
+          "routeLabel": true,
+          "routeIcon": {
+            "symbol": "shop/bicycle",
+            "size": 14
           }
         },
         "water-towers": {
@@ -24978,6 +24998,127 @@
           "paint": {
             "fill-color": "$color",
             "fill-opacity": 0.2
+          }
+        },
+        "routeLabel": {
+          "type": "symbol",
+          "order": 241,
+          "minzoom": 12,
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "$kind"
+            ],
+            [
+              "==",
+              [
+                "geometry-type"
+              ],
+              "LineString"
+            ],
+            [
+              "has",
+              "route_name"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "route_name"
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "symbol-placement": "line",
+            "symbol-spacing": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              12,
+              600,
+              16,
+              350
+            ],
+            "text-field": [
+              "get",
+              "route_name"
+            ],
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ],
+            "text-size": 11,
+            "text-keep-upright": true,
+            "text-rotation-alignment": "map",
+            "text-max-angle": 30,
+            "text-padding": 5,
+            "text-allow-overlap": false,
+            "text-ignore-placement": false
+          },
+          "paint": {
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-opacity": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              12,
+              0.55,
+              14,
+              1
+            ]
+          }
+        },
+        "routeIcon": {
+          "type": "symbol",
+          "order": 240.9,
+          "minzoom": 12,
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "$kind"
+            ],
+            [
+              "==",
+              [
+                "geometry-type"
+              ],
+              "LineString"
+            ]
+          ],
+          "layout": {
+            "symbol-placement": "line",
+            "symbol-spacing": 200,
+            "icon-rotation-alignment": "viewport",
+            "icon-pitch-alignment": "viewport",
+            "icon-anchor": "bottom",
+            "icon-offset": [
+              0,
+              -8
+            ],
+            "icon-padding": 3,
+            "icon-allow-overlap": false,
+            "icon-ignore-placement": false
           }
         }
       },

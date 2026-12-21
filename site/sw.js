@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const prefix = `mymap:${scope}:`;
-const cacheName = prefix + ("d0a77346b3488750");
-const files = (["assets/default-style-BkEvoaFj.js","assets/dist-DTgBqpd4.js","assets/index-D03OsjOF.js","assets/index-DC5SRM8U.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-RjhosTCg.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-lt9YUiMb.js","assets/trails.worker-DdWEvOLD.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
+const cacheName = prefix + ("910a0f84fbdb4508");
+const files = (["assets/default-style-D11C30SY.js","assets/dist-DTgBqpd4.js","assets/index-BnNhne50.js","assets/index-__VL6fJ8.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-RjhosTCg.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-lt9YUiMb.js","assets/trails.worker-D0MXphJI.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
 const shell = new URL('index.html', scope).href;
 
 self.addEventListener('install', (event) => {
@@ -59,7 +59,9 @@ self.addEventListener('fetch', (event) => {
             const valid = config?.schemaVersion === 2 && typeof config.experiment === 'string' &&
               config.basemap?.classic?.schemaVersion === 1 && display?.view &&
               display.contours.vector?.line && display.contours.vector?.label &&
-              display.overlays?.items && display.overlays?.templates &&
+              display.overlays?.items?.hiking?.routeLabel &&
+              display.overlays.items.cycling?.routeIcon && display.overlays.items.mtb?.routeIcon &&
+              display.overlays.templates?.routeLabel && display.overlays.templates.routeIcon &&
               Object.values(display.overlays.items).every(item => typeof item.color === 'string' && Number.isFinite(item.minzoom)) &&
               Number.isFinite(display.overlays.sourceMaxZoom) && icons?.paths && icons.poi && icons.control &&
               Number.isFinite(icons.carto?.size) && icons.carto.size > 0 && icons.carto.size <= 4 &&
