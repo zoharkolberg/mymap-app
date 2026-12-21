@@ -18508,7 +18508,7 @@
                 ],
                 "paint": {
                   "fill-pattern": "$hatchImage",
-                  "fill-opacity": 1,
+                  "fill-opacity": 0,
                   "fill-antialias": false
                 }
               },
@@ -18852,7 +18852,7 @@
                 ],
                 "paint": {
                   "fill-pattern": "$hatchImage",
-                  "fill-opacity": 1,
+                  "fill-opacity": 0,
                   "fill-antialias": false
                 }
               },
@@ -18971,7 +18971,7 @@
               "id": "site-dangerarea",
               "paint": {
                 "fill-pattern": "$hatchImage",
-                "fill-opacity": 1,
+                "fill-opacity": 0,
                 "fill-antialias": false
               }
             }
