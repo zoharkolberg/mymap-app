@@ -18720,36 +18720,69 @@
         "hiking": {
           "color": "#b04727",
           "minzoom": 6,
-          "lineWidth": [
-            "interpolate",
+          "background": "#ffffff",
+          "routeColor": [
+            "to-color",
             [
-              "linear"
+              "get",
+              "color"
             ],
-            [
-              "zoom"
-            ],
-            6,
-            1.215,
-            14,
-            2.7
+            "$color"
           ],
-          "linePaint": {},
-          "outlinePaint": {
-            "line-color": "#3b3029",
-            "line-width": [
-              "interpolate",
+          "layout": {
+            "line-sort-key": [
+              "number",
               [
-                "linear"
+                "get",
+                "route_id"
               ],
-              [
-                "zoom"
-              ],
-              6,
-              2.215,
-              14,
-              4.2
-            ],
-            "line-opacity": 0.65
+              0
+            ]
+          },
+          "segments": {
+            "track": {
+              "base": "street-track",
+              "extraWidth": 0.45,
+              "padding": 0.45,
+              "backgroundOrder": 0,
+              "order": 0.1
+            },
+            "path": {
+              "base": "way-path",
+              "extraWidth": 0.85,
+              "padding": 0.45,
+              "backgroundOrder": 0,
+              "order": 0.1
+            },
+            "fallback": {
+              "extraWidth": 0,
+              "padding": 0.45,
+              "backgroundOrder": 0,
+              "order": 0.1,
+              "layout": {
+                "line-cap": "butt",
+                "line-join": "round"
+              },
+              "paint": {
+                "line-width": [
+                  "interpolate",
+                  [
+                    "linear"
+                  ],
+                  [
+                    "zoom"
+                  ],
+                  6,
+                  1.215,
+                  14,
+                  2.7
+                ],
+                "line-dasharray": [
+                  4,
+                  2
+                ]
+              }
+            }
           }
         },
         "mtb": {
