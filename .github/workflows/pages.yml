@@ -2,7 +2,7 @@ name: Publish MyMap
 on:
   push:
     branches: [main]
-    paths: ['site/**']
+    paths: ['site/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -26,5 +26,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      - name: Wait for Pages artifact metadata
+        run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
