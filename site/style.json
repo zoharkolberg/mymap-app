@@ -14747,6 +14747,555 @@
           "source": "versatiles-shortbread"
         },
         {
+          "id": "label-street-name-path",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "path"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-footway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "footway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-cycleway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "cycleway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-bridleway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "bridleway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-steps",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "steps"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-service",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "service"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-motorway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "motorway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 12,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-busway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "busway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
+          "id": "label-street-name-bus_guideway",
+          "type": "symbol",
+          "source-layer": "street_labels",
+          "filter": [
+            "all",
+            [
+              "==",
+              [
+                "get",
+                "kind"
+              ],
+              "bus_guideway"
+            ],
+            [
+              "!=",
+              [
+                "coalesce",
+                [
+                  "get",
+                  "name_en"
+                ],
+                [
+                  "get",
+                  "name"
+                ],
+                ""
+              ],
+              ""
+            ]
+          ],
+          "layout": {
+            "text-field": [
+              "coalesce",
+              [
+                "get",
+                "name_en"
+              ],
+              [
+                "get",
+                "name"
+              ]
+            ],
+            "symbol-placement": "line",
+            "text-anchor": "center",
+            "text-size": 11,
+            "text-font": [
+              "Arial",
+              "sans-serif"
+            ]
+          },
+          "paint": {
+            "icon-color": "rgb(34,34,34)",
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
+          },
+          "minzoom": 14,
+          "source": "versatiles-shortbread"
+        },
+        {
           "id": "label-street-track",
           "type": "symbol",
           "source-layer": "street_labels",
@@ -14772,19 +15321,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -14792,10 +15329,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -14826,19 +15363,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -14846,10 +15371,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -14880,19 +15405,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -14900,10 +15413,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -14934,19 +15447,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -14954,10 +15455,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -14988,19 +15489,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -15008,10 +15497,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -15042,19 +15531,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -15062,10 +15539,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -15096,19 +15573,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -15116,10 +15581,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -15150,19 +15615,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -15170,10 +15623,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
@@ -15204,19 +15657,7 @@
             ],
             "symbol-placement": "line",
             "text-anchor": "center",
-            "text-size": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              12,
-              10,
-              15,
-              13
-            ],
+            "text-size": 11,
             "text-font": [
               "Arial",
               "sans-serif"
@@ -15224,10 +15665,10 @@
           },
           "paint": {
             "icon-color": "rgb(34,34,34)",
-            "text-color": "rgb(34,34,34)",
-            "text-halo-color": "rgba(255,255,255,0.6)",
-            "text-halo-width": 2,
-            "text-halo-blur": 1
+            "text-color": "#000000",
+            "text-halo-color": "#ffffff",
+            "text-halo-width": 1,
+            "text-halo-blur": 0
           },
           "minzoom": 12,
           "source": "versatiles-shortbread"
