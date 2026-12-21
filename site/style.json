@@ -18695,7 +18695,7 @@
           ]
         },
         "cycling": {
-          "color": "#177b6c",
+          "color": "#7030a0",
           "minzoom": 7,
           "lineWidth": [
             "interpolate",
@@ -18706,14 +18706,29 @@
               "zoom"
             ],
             6,
-            1.395,
+            0.8,
             14,
-            3.1
+            1.8
           ],
           "linePaint": {
-            "line-dasharray": [
+            "line-color": "#7030a0",
+            "line-opacity": 1
+          },
+          "outlinePaint": {
+            "line-color": "#f5d000",
+            "line-opacity": 0.5,
+            "line-width": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              6,
               4,
-              1.5
+              14,
+              10
             ]
           }
         },
@@ -18786,7 +18801,7 @@
           }
         },
         "mtb": {
-          "color": "#5a38a6",
+          "color": "#7030a0",
           "minzoom": 7,
           "lineWidth": [
             "interpolate",
@@ -18797,14 +18812,29 @@
               "zoom"
             ],
             6,
-            1.8,
+            0.8,
             14,
-            4
+            1.8
           ],
           "linePaint": {
-            "line-dasharray": [
-              2,
-              1.2
+            "line-color": "#7030a0",
+            "line-opacity": 1
+          },
+          "outlinePaint": {
+            "line-color": "#f5d000",
+            "line-opacity": 0.5,
+            "line-width": [
+              "interpolate",
+              [
+                "linear"
+              ],
+              [
+                "zoom"
+              ],
+              6,
+              4,
+              14,
+              10
             ]
           }
         },
