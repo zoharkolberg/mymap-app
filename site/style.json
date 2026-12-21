@@ -3279,33 +3279,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              0.4
-            ]
+            "line-opacity": 0.4
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -3415,33 +3403,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              0.4
-            ]
+            "line-opacity": 0.4
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -6903,33 +6879,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -7055,33 +7019,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -11899,33 +11851,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -12035,33 +11975,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
