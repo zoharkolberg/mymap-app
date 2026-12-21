@@ -18482,25 +18482,167 @@
           "pointLabelMinzoom": 13
         },
         "protected": {
-          "color": "#51793c",
+          "color": "#328044",
           "minzoom": 8,
-          "lineWidth": [
-            "interpolate",
-            [
-              "linear"
-            ],
-            [
-              "zoom"
-            ],
-            6,
-            1.08,
-            14,
-            2.4
-          ],
-          "linePaint": {
-            "line-dasharray": [
-              4,
-              2
+          "areaStyle": {
+            "variables": {
+              "width": 0.9
+            },
+            "hatch": {
+              "color": "$color",
+              "width": "$width",
+              "angle": 45,
+              "spacing": 10
+            },
+            "layers": [
+              {
+                "id": "hatch",
+                "type": "fill",
+                "order": 44.31,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "paint": {
+                  "fill-pattern": "$hatchImage",
+                  "fill-opacity": 1,
+                  "fill-antialias": false
+                }
+              },
+              {
+                "id": "boundary-10",
+                "type": "line",
+                "order": 44.32,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 10,
+                  "line-offset": 5.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.08
+                }
+              },
+              {
+                "id": "boundary-8",
+                "type": "line",
+                "order": 44.322,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 8,
+                  "line-offset": 4.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.15
+                }
+              },
+              {
+                "id": "boundary-6",
+                "type": "line",
+                "order": 44.324,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 6,
+                  "line-offset": 3.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.23
+                }
+              },
+              {
+                "id": "boundary-4",
+                "type": "line",
+                "order": 44.326,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 4,
+                  "line-offset": 2.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.36
+                }
+              },
+              {
+                "id": "boundary-2",
+                "type": "line",
+                "order": 44.328,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 2,
+                  "line-offset": 1.0,
+                  "line-color": "$color",
+                  "line-opacity": 1
+                }
+              },
+              {
+                "id": "boundary-legacy",
+                "type": "line",
+                "order": 44.329,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "LineString"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "round"
+                },
+                "paint": {
+                  "line-width": 2,
+                  "line-color": "$color",
+                  "line-opacity": 1
+                }
+              }
             ]
           }
         },
@@ -18648,6 +18790,262 @@
             "fill-color": "#89877d",
             "fill-opacity": 0.2,
             "fill-outline-color": "#77756b"
+          }
+        },
+        "training-area": {
+          "color": "#E88120",
+          "minzoom": 8,
+          "areaStyle": {
+            "variables": {
+              "width": 0.9
+            },
+            "hatch": {
+              "color": "$color",
+              "width": "$width",
+              "angle": -45,
+              "spacing": 10
+            },
+            "layers": [
+              {
+                "id": "hatch",
+                "type": "fill",
+                "order": 44.31,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "paint": {
+                  "fill-pattern": "$hatchImage",
+                  "fill-opacity": 1,
+                  "fill-antialias": false
+                }
+              },
+              {
+                "id": "boundary-10",
+                "type": "line",
+                "order": 44.32,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 10,
+                  "line-offset": 5.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.08
+                }
+              },
+              {
+                "id": "boundary-8",
+                "type": "line",
+                "order": 44.322,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 8,
+                  "line-offset": 4.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.15
+                }
+              },
+              {
+                "id": "boundary-6",
+                "type": "line",
+                "order": 44.324,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 6,
+                  "line-offset": 3.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.23
+                }
+              },
+              {
+                "id": "boundary-4",
+                "type": "line",
+                "order": 44.326,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 4,
+                  "line-offset": 2.0,
+                  "line-color": "$color",
+                  "line-opacity": 0.36
+                }
+              },
+              {
+                "id": "boundary-2",
+                "type": "line",
+                "order": 44.328,
+                "filter": [
+                  "==",
+                  [
+                    "geometry-type"
+                  ],
+                  "Polygon"
+                ],
+                "layout": {
+                  "line-cap": "butt",
+                  "line-join": "miter"
+                },
+                "paint": {
+                  "line-width": 2,
+                  "line-offset": 1.0,
+                  "line-color": "$color",
+                  "line-opacity": 1
+                }
+              }
+            ],
+            "basemap": {
+              "id": "site-dangerarea",
+              "paint": {
+                "fill-pattern": "$hatchImage",
+                "fill-opacity": 1,
+                "fill-antialias": false
+              }
+            }
+          }
+        },
+        "area-names": {
+          "color": "#536650",
+          "minzoom": 9,
+          "areaStyle": {
+            "baseLabelLayers": [
+              "label-land-area-names"
+            ],
+            "overlayLabelKinds": [
+              "leisure"
+            ],
+            "layers": [
+              {
+                "id": "label",
+                "type": "symbol",
+                "order": 240.5,
+                "filter": [
+                  "step",
+                  [
+                    "zoom"
+                  ],
+                  [
+                    ">=",
+                    [
+                      "get",
+                      "area_m2"
+                    ],
+                    12000000
+                  ],
+                  11,
+                  [
+                    ">=",
+                    [
+                      "get",
+                      "area_m2"
+                    ],
+                    1000000
+                  ],
+                  13,
+                  [
+                    ">=",
+                    [
+                      "get",
+                      "area_m2"
+                    ],
+                    100000
+                  ],
+                  15,
+                  true
+                ],
+                "layout": {
+                  "symbol-placement": "point",
+                  "symbol-sort-key": [
+                    "-",
+                    0,
+                    [
+                      "get",
+                      "area_m2"
+                    ]
+                  ],
+                  "text-field": [
+                    "coalesce",
+                    [
+                      "get",
+                      "name_en"
+                    ],
+                    [
+                      "get",
+                      "name"
+                    ],
+                    [
+                      "get",
+                      "name_he"
+                    ]
+                  ],
+                  "text-font": [
+                    "Arial",
+                    "sans-serif"
+                  ],
+                  "text-size": [
+                    "interpolate",
+                    [
+                      "linear"
+                    ],
+                    [
+                      "zoom"
+                    ],
+                    9,
+                    11,
+                    16,
+                    13
+                  ],
+                  "text-max-width": 9,
+                  "text-padding": 3
+                },
+                "paint": {
+                  "text-color": "$color",
+                  "text-halo-color": "#faf7ed",
+                  "text-halo-width": 1.25,
+                  "text-opacity": 1
+                }
+              }
+            ]
           }
         }
       },
