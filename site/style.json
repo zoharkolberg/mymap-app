@@ -19074,7 +19074,7 @@
         },
         "cycling": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
@@ -19117,7 +19117,7 @@
         },
         "hiking": {
           "color": "#b04727",
-          "minzoom": 6,
+          "minzoom": 10,
           "background": "#ffffff",
           "routeColor": [
             "to-color",
@@ -19150,7 +19150,8 @@
               "extraWidth": 0.85,
               "padding": 0.45,
               "backgroundOrder": 0,
-              "order": 0.1
+              "order": 0.1,
+              "background": "rgba(0,0,0,0)"
             },
             "fallback": {
               "extraWidth": 0,
@@ -19186,7 +19187,7 @@
         },
         "mtb": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
@@ -19520,6 +19521,22 @@
                 "geometry-type"
               ],
               "LineString"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "ridge"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "cliff"
             ]
           ],
           "layout": {
@@ -19625,6 +19642,22 @@
                 ]
               ]
             ]
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "ridge"
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "cliff"
           ]
         ],
         "pointIcon": {
@@ -20146,19 +20179,14 @@
                 ]
               ],
               [
-                "concat",
-                "●",
-                "\n",
+                "to-string",
                 [
-                  "to-string",
+                  "coalesce",
                   [
-                    "coalesce",
-                    [
-                      "get",
-                      "name"
-                    ],
-                    ""
-                  ]
+                    "get",
+                    "name"
+                  ],
+                  ""
                 ]
               ],
               [
