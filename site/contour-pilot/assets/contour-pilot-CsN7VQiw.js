@@ -1,0 +1,10 @@
+import{m as y}from"./il-cop30-v2-5wZyiiZN.js";function k(v,s,C,h,M){const f=Math.round(y.bytes/1e6),m=C+"-source",o=document.createElement("section");o.className="contour-pilot",o.innerHTML=`
+    <strong>Contours · Israel</strong>
+    <div role="group" aria-label="Contour source">
+      <button type="button" value="otm">OpenTopoMap</button>
+      <button type="button" value="cop" title="up to ${f} MB">Copernicus</button>
+      <button type="button" value="off">Off</button>
+    </div>
+    <p role="status"></p>
+    <button type="button" hidden>Retry</button>
+    <details><summary>Copernicus · licence</summary><p></p></details>`,o.querySelector("details p").textContent=y.notice,v.prepend(o);const a=[...o.querySelectorAll("div button")],V=o.querySelector("[role=status]"),b=o.querySelector("button[hidden]");let e="otm";try{const t=localStorage.getItem(m);a.some(r=>r.getAttribute("value")===t)&&(e=t)}catch{}let c,u=!1;const i={otm:{message:`Copernicus v2 · up to ${f} MB`},cop:{},off:{}};function l(){for(const t of a)t.setAttribute("aria-pressed",String(t.getAttribute("value")===e));V.textContent=i[e].message||"",b.hidden=!i[e].error}function n(t,r){i[t]=r,t===e&&l()}async function S(){try{const t=await h((r,d,g)=>{n("cop",{message:`${g==="verify"?"Verifying":g==="reuse"?"Copying local data":"Downloading"} · ${Math.floor(100*r/d)}% of ${Math.round(d/1e6)} MB`})});await s.openVectorContours(t,"cop"),u=!0,s.setVectorContoursVisible(e==="cop","cop"),n("cop",{message:"Copernicus v2 · saved offline · zoom 10+"})}catch(t){n("cop",{message:t.message,error:!0})}}function p(t){e=t;try{localStorage.setItem(m,e)}catch{}if(s.setVectorContoursVisible(e==="otm"),s.setVectorContoursVisible(e==="cop"&&u,"cop"),l(),e==="otm")return M();if(e==="cop"&&!u)return c||(n("cop",{message:"Checking local archive…"}),c=S().finally(()=>{c=null})),c}for(const t of a)t.onclick=()=>p(t.getAttribute("value"));return b.onclick=()=>p(e),l(),{get mode(){return e},select:p,update:n,failed(t){u=!1,n("cop",{message:t.message,error:!0})}}}export{k as createContourPilot};
