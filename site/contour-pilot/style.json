@@ -19074,7 +19074,7 @@
         },
         "cycling": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
@@ -19117,7 +19117,7 @@
         },
         "hiking": {
           "color": "#b04727",
-          "minzoom": 6,
+          "minzoom": 10,
           "background": "#ffffff",
           "routeColor": [
             "to-color",
@@ -19187,7 +19187,7 @@
         },
         "mtb": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
