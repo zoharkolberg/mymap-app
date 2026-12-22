@@ -19150,7 +19150,8 @@
               "extraWidth": 0.85,
               "padding": 0.45,
               "backgroundOrder": 0,
-              "order": 0.1
+              "order": 0.1,
+              "background": "rgba(0,0,0,0)"
             },
             "fallback": {
               "extraWidth": 0,
@@ -19520,6 +19521,14 @@
                 "geometry-type"
               ],
               "LineString"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "ridge"
             ]
           ],
           "layout": {
@@ -19625,6 +19634,14 @@
                 ]
               ]
             ]
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "ridge"
           ]
         ],
         "pointIcon": {
@@ -20146,19 +20163,14 @@
                 ]
               ],
               [
-                "concat",
-                "●",
-                "\n",
+                "to-string",
                 [
-                  "to-string",
+                  "coalesce",
                   [
-                    "coalesce",
-                    [
-                      "get",
-                      "name"
-                    ],
-                    ""
-                  ]
+                    "get",
+                    "name"
+                  ],
+                  ""
                 ]
               ],
               [
