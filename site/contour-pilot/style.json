@@ -19529,6 +19529,14 @@
                 "subtype"
               ],
               "ridge"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "cliff"
             ]
           ],
           "layout": {
@@ -19642,6 +19650,14 @@
               "subtype"
             ],
             "ridge"
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "cliff"
           ]
         ],
         "pointIcon": {
