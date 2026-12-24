@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const prefix = `mymap:${scope}:`;
-const cacheName = prefix + ("ced2bd86253c44d1");
-const files = (["assets/contour-pilot-Boc350fm.js","assets/cop30-gOpWNjMF.js","assets/cop30.worker-Dr15WWNU.js","assets/default-style-CP9Qd-yz.js","assets/dist-DTgBqpd4.js","assets/il-cop30-v2-D08PhVk6.js","assets/index-Bz3bXn1e.js","assets/index-m0xGlmWa.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-RjhosTCg.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-BNUFRECb.js","assets/trails.worker-D0MXphJI.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
+const cacheName = prefix + ("7d356303084ba32b");
+const files = (["assets/contour-pilot-Boc350fm.js","assets/cop30-gOpWNjMF.js","assets/cop30.worker-Dr15WWNU.js","assets/default-style-CP9Qd-yz.js","assets/dist-DTgBqpd4.js","assets/il-cop30-v2-D08PhVk6.js","assets/index-Cq_1RqSK.js","assets/index-Dx2Foo43.css","assets/maplibre-gl-worker-Cz3vIE41.mjs","assets/mbtiles.worker-RjhosTCg.js","assets/otm-contour-source-Cz9D1e3_.js","assets/otm-converter.worker-DD7pxPsC.js","assets/storage.worker-BNUFRECb.js","assets/trails.worker-D0MXphJI.js","assets/wa-sqlite-D2ImeIJ1.wasm","icons/mymap-180.png","icons/mymap-192.png","icons/mymap-512.png","index.html","licenses.txt","manifest.webmanifest","style.json"]).map((path) => new URL(path, scope).href);
 const shell = new URL('index.html', scope).href;
 
 self.addEventListener('install', (event) => {
