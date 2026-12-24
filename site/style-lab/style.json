@@ -3279,33 +3279,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              0.4
-            ]
+            "line-opacity": 0.4
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -3415,33 +3403,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              0.4
-            ]
+            "line-opacity": 0.4
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -6903,33 +6879,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -7055,33 +7019,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -11899,33 +11851,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -12035,33 +11975,21 @@
                 "zoom"
               ],
               12,
-              0.8,
-              15,
               1.2,
-              18,
+              15,
               1.8,
+              18,
+              2.7,
               20,
-              2.5
+              3.75
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-join": "round",
             "line-cap": "butt"
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -19146,7 +19074,7 @@
         },
         "cycling": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
@@ -19189,7 +19117,7 @@
         },
         "hiking": {
           "color": "#b04727",
-          "minzoom": 6,
+          "minzoom": 10,
           "background": "#ffffff",
           "routeColor": [
             "to-color",
@@ -19222,7 +19150,8 @@
               "extraWidth": 0.85,
               "padding": 0.45,
               "backgroundOrder": 0,
-              "order": 0.1
+              "order": 0.1,
+              "background": "rgba(0,0,0,0)"
             },
             "fallback": {
               "extraWidth": 0,
@@ -19258,7 +19187,7 @@
         },
         "mtb": {
           "color": "#7030a0",
-          "minzoom": 7,
+          "minzoom": 10,
           "lineWidth": [
             "interpolate",
             [
@@ -19365,7 +19294,7 @@
                 "paint": {
                   "line-width": 10,
                   "line-offset": 5,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.08
                 }
               },
@@ -19387,7 +19316,7 @@
                 "paint": {
                   "line-width": 8,
                   "line-offset": 4,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.15
                 }
               },
@@ -19409,7 +19338,7 @@
                 "paint": {
                   "line-width": 6,
                   "line-offset": 3,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.23
                 }
               },
@@ -19431,7 +19360,7 @@
                 "paint": {
                   "line-width": 4,
                   "line-offset": 2,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 0.36
                 }
               },
@@ -19453,7 +19382,7 @@
                 "paint": {
                   "line-width": 2,
                   "line-offset": 1,
-                  "line-color": "$color",
+                  "line-color": "#FF5030",
                   "line-opacity": 1
                 }
               }
@@ -19592,6 +19521,22 @@
                 "geometry-type"
               ],
               "LineString"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "ridge"
+            ],
+            [
+              "!=",
+              [
+                "get",
+                "subtype"
+              ],
+              "cliff"
             ]
           ],
           "layout": {
@@ -19697,6 +19642,22 @@
                 ]
               ]
             ]
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "ridge"
+          ],
+          [
+            "!=",
+            [
+              "get",
+              "subtype"
+            ],
+            "cliff"
           ]
         ],
         "pointIcon": {
@@ -20218,19 +20179,14 @@
                 ]
               ],
               [
-                "concat",
-                "●",
-                "\n",
+                "to-string",
                 [
-                  "to-string",
+                  "coalesce",
                   [
-                    "coalesce",
-                    [
-                      "get",
-                      "name"
-                    ],
-                    ""
-                  ]
+                    "get",
+                    "name"
+                  ],
+                  ""
                 ]
               ],
               [
@@ -25176,7 +25132,7 @@
         "protected": "<path d=\"M12 3 4 6v5c0 5 3 8 8 10 5-2 8-5 8-10V6l-8-3Z\"/><path d=\"m8 12 3 3 5-6\"/>",
         "cycling": "<circle cx=\"5\" cy=\"16\" r=\"3.5\"/><circle cx=\"19\" cy=\"16\" r=\"3.5\"/><path d=\"m5 16 4-8 4 8H5m8 0 4-7m2 7-3-10h3M7 8h4\"/>",
         "hiking": "<circle cx=\"13\" cy=\"5\" r=\"2\"/><path d=\"m6 20 4-5 2-6 3 3h3m-8 3 5 2 1 4m3-11v11M8 10l4-1\"/>",
-        "mtb": "<path d=\"m3 9 5-5 4 5m1-1 3-3 5 5\"/><circle cx=\"5\" cy=\"17\" r=\"3\"/><circle cx=\"19\" cy=\"17\" r=\"3\"/><path d=\"m5 17 4-6 4 6H5m8 0 4-5m2 5-2-6\"/>",
+        "mtb": "<circle cx=\"5\" cy=\"16\" r=\"3.5\"/><circle cx=\"19\" cy=\"16\" r=\"3.5\"/><path d=\"m5 16 4-8 4 8H5m8 0 4-7m2 7-3-10h3M7 8h4\"/>",
         "contours": "<path d=\"M3 15c0-4 3-8 8-8 4 0 4 2 7 2 2 0 3 2 3 4 0 4-3 6-7 6-2 0-2-2-4-2s-3 1-5 1c-1 0-2-1-2-3Z\"/><path d=\"M7 14c0-2 2-4 4-4 2 0 3 2 5 2 1 0 2 0 2 2 0 1-1 2-3 2s-2-2-5-2c-1 0-3 1-3 0Z\"/>",
         "water-towers": "<path d=\"M5 20h14M7 20V9h10v11M9 9V5h6v4M5 5h14M12 3v2\"/><path d=\"M9 13h6\"/>",
         "settings": "<circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2\"/><circle cx=\"12\" cy=\"12\" r=\"7\"/>"
