@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head><meta name="mymap-assets" content="620dd95b8d1d2ca8fd802760cf1a8596af4d66a05382b5100e4fd662f0b29bc6">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Explore local maps with elevation contours, even offline.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="apple-touch-icon" href="./icons/mymap-180.png">
+    <title>MyMap</title>
+    <script type="module" crossorigin src="./assets/index-BRq8hkog.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CUOcFc79.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  <script>// Inline in both the installed app and the cached pre-migration shell.
+(() => {
+  // The bootstrap owns registration. Only talk to the worker serving this
+  // release, never a parent registration on a first visit to Style Lab.
+  function request(type, id) {
+    const worker = navigator.serviceWorker?.controller;
+    if (worker?.scriptURL !== new URL('./sw.js', location.href).href) {
+      throw new Error('Offline access is unavailable. Reopen MyMap online.');
+    }
+    return new Promise((resolve, reject) => {
+      const channel = new MessageChannel();
+      const timer = setTimeout(() => {
+        channel.port1.close();
+        reject(new Error('No response. Close other MyMap windows and try again.'));
+      }, type === 'update' ? 180000 : 30000);
+      channel.port1.onmessage = ({data}) => {
+        clearTimeout(timer);
+        channel.port1.close();
+        resolve(data);
+      };
+      try {
+        worker.postMessage({type, id}, [channel.port2]);
+      } catch (error) {
+        clearTimeout(timer);
+        channel.port1.close();
+        reject(error);
+      }
+    });
+  }
+
+  function label({version, styleRevision}) {
+    return styleRevision ? version + ' · style ' + styleRevision : version;
+  }
+
+  function mount(connection) {
+    const settings = document.createElement('details');
+    settings.innerHTML = `
+      <summary class="text-button">App settings</summary>
+      <p role="status">Setting up offline access…</p>
+      <button type="button" class="button button-secondary">Check for updates</button>
+      <p role="status"></p>`;
+    connection.after(settings);
+    const [readiness, feedback] = settings.querySelectorAll('p');
+    const check = settings.querySelector('button');
+    const dialog = document.createElement('dialog');
+    dialog.setAttribute('aria-labelledby', 'update-title');
+    dialog.innerHTML = `
+      <div class="dialog-inner">
+        <header class="dialog-header"><h2 id="update-title">Update available</h2></header>
+        <p></p><p></p>
+        <p class="source-note">Updating reloads MyMap. Finish any map transfers first.</p>
+        <p class="source-note" role="status"></p>
+        <div class="dialog-footer">
+          <button type="button" class="button button-secondary" autofocus>Later</button>
+          <button type="button" class="button button-primary">Update now</button>
+        </div>
+      </div>`;
+    document.body.append(dialog);
+    const [installed, available] = dialog.querySelectorAll('p');
+    const progress = dialog.querySelector('[role="status"]');
+    const [later, update] = dialog.querySelectorAll('button');
+
+    function showReadiness(result) {
+      readiness.textContent = (result.installed ? 'MyMap ' + label(result.installed) + ' · ' : '') +
+        (result.ready ? 'Offline ready' : 'Not ready offline');
+      window.dispatchEvent(new CustomEvent('mymap-ready', {detail: Boolean(result.ready)}));
+    }
+
+    let candidate;
+    async function checkRelease(manual) {
+      check.disabled = true;
+      feedback.textContent = manual ? 'Checking for updates…' : '';
+      let status;
+      try {
+        status = await request('status');
+        showReadiness(status);
+        const result = await request('check');
+        if (result.error) throw new Error(result.error);
+        if (!result.available) {
+          if (manual) feedback.textContent = 'MyMap is up to date.';
+          return;
+        }
+        candidate = result.available;
+        installed.textContent = 'Installed version: ' + label(result.installed);
+        available.textContent = 'Available version: ' + label(candidate);
+        progress.textContent = feedback.textContent = '';
+        dialog.showModal();
+      } catch (error) {
+        if (!status) showReadiness({});
+        if (manual) feedback.textContent = error.message;
+      } finally {
+        check.disabled = false;
+      }
+    }
+
+    later.onclick = () => dialog.close();
+    dialog.oncancel = event => {
+      if (update.disabled) event.preventDefault();
+    };
+    update.onclick = async () => {
+      update.disabled = later.disabled = true;
+      progress.textContent = 'Downloading and verifying update…';
+      try {
+        const result = await request('update', candidate.id);
+        if (result.error) throw new Error(result.error);
+        if (!result.ready || result.installed?.id !== candidate.id) throw new Error('Check for updates again.');
+        location.reload();
+      } catch (error) {
+        progress.textContent = error.message;
+        update.disabled = later.disabled = false;
+      }
+    };
+    check.onclick = () => checkRelease(true);
+    void checkRelease(false);
+    navigator.storage?.persist?.().catch(() => {});
+  }
+
+  // The application can still be awaiting its style when DOMContentLoaded fires.
+  document.addEventListener('DOMContentLoaded', () => {
+    const observer = new MutationObserver(attach);
+    function attach() {
+      const connection = document.getElementById('connection');
+      if (!connection) return;
+      observer.disconnect();
+      mount(connection);
+    }
+    observer.observe(document.getElementById('app'), {childList: true});
+    attach();
+  }, {once: true});
+})();
+</script></body>
+</html>

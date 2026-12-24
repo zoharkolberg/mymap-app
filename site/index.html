@@ -1,17 +1,29 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="description" content="Explore local maps with elevation contours, even offline.">
-    <link rel="manifest" href="./manifest.webmanifest">
-    <link rel="apple-touch-icon" href="./icons/mymap-180.png">
-    <title>MyMap</title>
-    <script type="module" crossorigin src="./assets/index-Bpq97DUo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CUOcFc79.css">
-  </head>
-  <body>
-    <div id="app"></div>
-  </body>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MyMap</title>
+<style>body {font: 1rem system-ui; margin: 10vh auto; max-width: 30rem; padding: 1rem}</style>
+<p role="status">Preparing MyMap for offline use…</p>
+<button hidden onclick="location.reload()">Retry</button>
+<script type="module">
+try {
+  const registration = await navigator.serviceWorker.register('./sw.js', {updateViaCache: 'none'});
+  if (!registration.active) {
+    const worker = registration.installing || registration.waiting;
+    await new Promise((resolve, reject) => {
+      function check() {
+        if (worker.state === 'activated') resolve();
+        if (worker.state === 'redundant') reject();
+      }
+      worker.addEventListener('statechange', check);
+      check();
+    });
+  }
+  location.reload();
+} catch {
+  document.querySelector('p').textContent = 'MyMap could not install. Check your connection, available storage and service worker support.';
+  document.querySelector('button').hidden = false;
+}
+</script>
 </html>
