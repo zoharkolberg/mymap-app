@@ -19150,7 +19150,8 @@
               "extraWidth": 0.85,
               "padding": 0.45,
               "backgroundOrder": 0,
-              "order": 0.1
+              "order": 0.1,
+              "background": "rgba(0,0,0,0)"
             },
             "fallback": {
               "extraWidth": 0,
