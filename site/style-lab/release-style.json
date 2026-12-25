@@ -1047,25 +1047,13 @@
               20,
               6
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              14,
-              0,
-              15,
-              1
-            ]
+            "line-opacity": 1
           },
           "layout": {
             "line-cap": "round",
             "line-join": "round"
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
