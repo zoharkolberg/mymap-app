@@ -18648,6 +18648,14 @@
                 "osm_waterway"
               ],
               "waterfall"
+            ],
+            [
+              "==",
+              [
+                "get",
+                "osm_natural"
+              ],
+              "waterhole"
             ]
           ]
         },
@@ -19633,12 +19641,23 @@
                 "other-water"
               ],
               [
-                "==",
+                "any",
                 [
-                  "get",
-                  "osm_waterway"
+                  "==",
+                  [
+                    "get",
+                    "osm_waterway"
+                  ],
+                  "waterfall"
                 ],
-                "waterfall"
+                [
+                  "==",
+                  [
+                    "get",
+                    "osm_natural"
+                  ],
+                  "waterhole"
+                ]
               ]
             ]
           ],
