@@ -18640,6 +18640,14 @@
                   " ein"
                 ]
               ]
+            ],
+            [
+              "==",
+              [
+                "get",
+                "osm_waterway"
+              ],
+              "waterfall"
             ]
           ]
         },
@@ -19045,19 +19053,30 @@
           ],
           "pointLabelMinzoom": 12,
           "pointFilter": [
-            "!=",
+            "any",
             [
-              "to-string",
+              "==",
               [
-                "coalesce",
-                [
-                  "get",
-                  "name"
-                ],
-                ""
-              ]
+                "get",
+                "osm_natural"
+              ],
+              "yes"
             ],
-            ""
+            [
+              "!=",
+              [
+                "to-string",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name"
+                  ],
+                  ""
+                ]
+              ],
+              ""
+            ]
           ]
         },
         "cycling": {
@@ -19568,19 +19587,60 @@
             "Point"
           ],
           [
-            "!=",
+            "any",
             [
-              "to-string",
+              "!=",
               [
-                "coalesce",
+                "to-string",
+                [
+                  "coalesce",
+                  [
+                    "get",
+                    "name"
+                  ],
+                  ""
+                ]
+              ],
+              ""
+            ],
+            [
+              "all",
+              [
+                "==",
                 [
                   "get",
-                  "name"
+                  "kind"
                 ],
-                ""
+                "landmarks"
+              ],
+              [
+                "==",
+                [
+                  "get",
+                  "osm_natural"
+                ],
+                "yes"
               ]
             ],
-            ""
+            [
+              "all",
+              [
+                "==",
+                [
+                  "get",
+                  "kind"
+                ],
+                "other-water"
+              ],
+              [
+                "==",
+                [
+                  "get",
+                  "osm_waterway"
+                ],
+                "waterfall"
+              ]
+            ]
           ],
           [
             "!",
@@ -25139,6 +25199,10 @@
             }
           },
           "other-water": {
+            "waterway=waterfall": {
+              "symbol": "natural/waterfall",
+              "color": "#1765b5"
+            },
             "amenity=fountain": {
               "symbol": "amenity/fountain",
               "color": "#1765b5"
