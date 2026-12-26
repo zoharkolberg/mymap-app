@@ -24716,6 +24716,14 @@
                         " water well"
                       ]
                     ]
+                  ],
+                  [
+                    "==",
+                    [
+                      "get",
+                      "osm_natural"
+                    ],
+                    "waterhole"
                   ]
                 ]
               ],
@@ -24977,6 +24985,14 @@
                         " water well"
                       ]
                     ]
+                  ],
+                  [
+                    "==",
+                    [
+                      "get",
+                      "osm_natural"
+                    ],
+                    "waterhole"
                   ]
                 ]
               ],
