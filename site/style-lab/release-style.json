@@ -24467,18 +24467,12 @@
               [
                 "all",
                 [
-                  "in",
+                  "==",
                   [
                     "get",
                     "kind"
                   ],
-                  [
-                    "literal",
-                    [
-                      "springs",
-                      "other-water"
-                    ]
-                  ]
+                  "other-water"
                 ],
                 [
                   "any",
@@ -24716,6 +24710,14 @@
                         " water well"
                       ]
                     ]
+                  ],
+                  [
+                    "==",
+                    [
+                      "get",
+                      "osm_natural"
+                    ],
+                    "waterhole"
                   ]
                 ]
               ],
@@ -24728,18 +24730,12 @@
               [
                 "all",
                 [
-                  "in",
+                  "==",
                   [
                     "get",
                     "kind"
                   ],
-                  [
-                    "literal",
-                    [
-                      "springs",
-                      "other-water"
-                    ]
-                  ]
+                  "other-water"
                 ],
                 [
                   "any",
@@ -24977,6 +24973,14 @@
                         " water well"
                       ]
                     ]
+                  ],
+                  [
+                    "==",
+                    [
+                      "get",
+                      "osm_natural"
+                    ],
+                    "waterhole"
                   ]
                 ]
               ],
@@ -25207,16 +25211,6 @@
       "carto": {
         "size": 0.585,
         "rules": {
-          "springs": {
-            "natural=spring": {
-              "symbol": "natural/spring",
-              "color": "#1765b5"
-            },
-            "natural=hot_spring": {
-              "symbol": "natural/spring",
-              "color": "#1765b5"
-            }
-          },
           "other-water": {
             "waterway=waterfall": {
               "symbol": "natural/waterfall",
