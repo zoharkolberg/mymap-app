@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>MyMap · GPX sharing test</title>
+<style>
+body{margin:0;background:#f4f6ee;color:#173b30;font:17px/1.45 system-ui}
+main{max-width:26rem;margin:auto;padding:32px 20px}
+header{font-weight:700;letter-spacing:.12em;color:#456858;font-size:13px}
+h1{font-size:30px;margin:10px 0}
+button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;
+padding:18px 14px;margin:12px 0;border:none;border-radius:14px;background:#175942;color:white;
+font:bold 17px system-ui;flex-wrap:wrap}
+button:active{background:#103e30}
+code{font:13px monospace;color:#e3f4dc}
+small{display:block;color:#476358}
+output{display:block;font-weight:600;margin:16px 0}
+</style>
+<main>
+<header>MYMAP / IPHONE</header>
+<h1>GPX sharing test</h1>
+<p>Try each button. In the share sheet, swipe through the apps to <b>More</b>. Check for Bryton Active and other navigation apps, then dismiss the sheet.</p>
+<button data-type="application/gpx+xml">Share A <code>application/gpx+xml</code></button>
+<button data-type="application/octet-stream">Share B <code>application/octet-stream</code></button>
+<button>Share C <code>No MIME type</code></button>
+<output role="status"></output>
+<small>Each button uses the same sample file, MyMap-Test.gpx. No saved routes are read. No need to send the file.</small>
+</main>
+<script>
+const xml = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<gpx version=\"1.1\" creator=\"MyMap\" xmlns=\"http://www.topografix.com/GPX/1/1\">\n<trk><name>MyMap-Test</name><trkseg>\n<trkpt lat=\"32.080000\" lon=\"34.810000\"></trkpt>\n<trkpt lat=\"32.081000\" lon=\"34.812000\"></trkpt>\n<trkpt lat=\"32.083000\" lon=\"34.813000\"></trkpt>\n</trkseg></trk></gpx>";
+const statusLine = document.querySelector('output');
+for (const button of document.querySelectorAll('button')) {
+  button.onclick = async () => {
+    const label = button.firstChild.textContent.trim();
+    const show = text => { statusLine.textContent = label + ' — ' + text; };
+    try {
+      const type = button.dataset.type;
+      const file = new File([xml], 'MyMap-Test.gpx', type ? {type} : undefined);
+      const payload = {files: [file]};
+      if (!navigator.share || !navigator.canShare?.(payload)) {
+        show('File sharing unavailable for this option.');
+        return;
+      }
+      show('Opening share sheet…');
+      await navigator.share(payload);
+      show('Share request completed.');
+    } catch (error) {
+      show(error.name === 'AbortError' ? 'Share sheet closed.' : 'Sharing failed (' + error.name + ').');
+    }
+  };
+}
+</script>
+</html>
