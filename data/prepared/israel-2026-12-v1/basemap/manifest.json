@@ -1,0 +1,33 @@
+{
+  "component": "basemap",
+  "version": "israel-2026-12-v1",
+  "source": "israel-and-palestine-shortbread-1.0.mbtiles",
+  "metadata": {
+    "name": "Shortbread",
+    "version": "1.0",
+    "format": "pbf",
+    "minzoom": "0",
+    "maxzoom": "14",
+    "license": "Open Database License 1.0",
+    "bounds": "33.99994,29.4396,35.91531,33.45436"
+  },
+  "bytes": 104550400,
+  "sha256": "ce3ff05199f91bb41ed2004e966966c409e9b0c185f8176c7f52faa23d2a563b",
+  "parts": [
+    {
+      "url": "basemap.mbtiles.part00",
+      "bytes": 41943040,
+      "sha256": "f5155aa62a7d734cdbf73e23387354b6bb3e99eddf988268cf1602e91dea1216"
+    },
+    {
+      "url": "basemap.mbtiles.part01",
+      "bytes": 41943040,
+      "sha256": "9d9f9aa2ef21c6ba9702ef76bd51594bbc79afbd8d5faaddb4b5875cc0241faf"
+    },
+    {
+      "url": "basemap.mbtiles.part02",
+      "bytes": 20664320,
+      "sha256": "1a796832798ddc106cff66be18a75653d7014276f76db42339cfab02bfa70f0a"
+    }
+  ]
+}

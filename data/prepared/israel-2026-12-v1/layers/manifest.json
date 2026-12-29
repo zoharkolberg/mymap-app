@@ -1,0 +1,2646 @@
+{
+  "excluded_layers": [
+    "accessibility"
+  ],
+  "bounds": [
+    33.99994,
+    29.4396,
+    35.91531,
+    33.45436
+  ],
+  "layerAreas": [
+    {
+      "index": 0,
+      "bounds": [
+        33.99994,
+        29.4396,
+        34.638396666666665,
+        30.108726666666666
+      ],
+      "layers": [
+        "protected",
+        "area-names",
+        "landmarks"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 1,
+      "bounds": [
+        34.638396666666665,
+        29.4396,
+        35.276853333333335,
+        30.108726666666666
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 2,
+      "bounds": [
+        35.276853333333335,
+        29.4396,
+        35.91531,
+        30.108726666666666
+      ],
+      "layers": [],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 3,
+      "bounds": [
+        33.99994,
+        30.108726666666666,
+        34.638396666666665,
+        30.777853333333333
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 4,
+      "bounds": [
+        34.638396666666665,
+        30.108726666666666,
+        35.276853333333335,
+        30.777853333333333
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 5,
+      "bounds": [
+        35.276853333333335,
+        30.108726666666666,
+        35.91531,
+        30.777853333333333
+      ],
+      "layers": [
+        "road-details",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "area-names",
+        "landmarks",
+        "cycling",
+        "hiking"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 6,
+      "bounds": [
+        33.99994,
+        30.777853333333333,
+        34.638396666666665,
+        31.44698
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 7,
+      "bounds": [
+        34.638396666666665,
+        30.777853333333333,
+        35.276853333333335,
+        31.44698
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 8,
+      "bounds": [
+        35.276853333333335,
+        30.777853333333333,
+        35.91531,
+        31.44698
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 9,
+      "bounds": [
+        33.99994,
+        31.44698,
+        34.638396666666665,
+        32.11610666666667
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 10,
+      "bounds": [
+        34.638396666666665,
+        31.44698,
+        35.276853333333335,
+        32.11610666666667
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 11,
+      "bounds": [
+        35.276853333333335,
+        31.44698,
+        35.91531,
+        32.11610666666667
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 12,
+      "bounds": [
+        33.99994,
+        32.11610666666667,
+        34.638396666666665,
+        32.78523333333334
+      ],
+      "layers": [],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 13,
+      "bounds": [
+        34.638396666666665,
+        32.11610666666667,
+        35.276853333333335,
+        32.78523333333334
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 14,
+      "bounds": [
+        35.276853333333335,
+        32.11610666666667,
+        35.91531,
+        32.78523333333334
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 15,
+      "bounds": [
+        33.99994,
+        32.78523333333334,
+        34.638396666666665,
+        33.45436
+      ],
+      "layers": [],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 16,
+      "bounds": [
+        34.638396666666665,
+        32.78523333333334,
+        35.276853333333335,
+        33.45436
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    },
+    {
+      "index": 17,
+      "bounds": [
+        35.276853333333335,
+        32.78523333333334,
+        35.91531,
+        33.45436
+      ],
+      "layers": [
+        "springs",
+        "drinking-water",
+        "other-water",
+        "vehicle",
+        "road-details",
+        "public-facilities",
+        "health",
+        "retail",
+        "accommodation",
+        "leisure",
+        "culture",
+        "protected",
+        "training-area",
+        "area-names",
+        "landmarks",
+        "water-towers",
+        "cemeteries",
+        "cycling",
+        "hiking",
+        "mtb"
+      ],
+      "version": "experimental-cells-1"
+    }
+  ],
+  "files": {
+    "layers/springs/area-14.geojson": {
+      "features": 145,
+      "bytes": 84044,
+      "gzip_bytes": 12837,
+      "sha256": "eb13dc27894a334ea85679dc70c59c0ea7f751bc73099793a8234e132280e55b",
+      "gzip_sha256": "d46349ea399c240bc1da747c95f98a8f7d86039f8d3d4dc94f09603e3b26edd1"
+    },
+    "layers/springs/area-1.geojson": {
+      "features": 5,
+      "bytes": 3179,
+      "gzip_bytes": 945,
+      "sha256": "4e2ef0b21acb58f69a65f690e2b16ff7e62cf3d5512078984ad6f0e68e2d0904",
+      "gzip_sha256": "70be07f796ebe3d226ef8e2fbc3e7a027738a2222651e36be527b1f9c8eb69f3"
+    },
+    "layers/springs/area-17.geojson": {
+      "features": 195,
+      "bytes": 127697,
+      "gzip_bytes": 20261,
+      "sha256": "ae713afcdc40f135676f9feee183bf1bbca729b46942229cc7afcd2ed8f957be",
+      "gzip_sha256": "45018f28932019be1c9a602ae4ab2e12372bbccc1a8b759c1708dd5b8f43fb6d"
+    },
+    "layers/springs/area-11.geojson": {
+      "features": 65,
+      "bytes": 35550,
+      "gzip_bytes": 6326,
+      "sha256": "7f0ef5523494b590e6cfdb4155531e4b55a3e07559bf62b524c7aeb72c0de611",
+      "gzip_sha256": "b1f8d89ba20d006a031b87e2412698e2351d2025c01f52a48878513ab2886e15"
+    },
+    "layers/springs/area-13.geojson": {
+      "features": 120,
+      "bytes": 78322,
+      "gzip_bytes": 12537,
+      "sha256": "400ee6d407afcaa0a6fc3a502f6a27de5f4be43d8cf42cb81810a6ef721a10bd",
+      "gzip_sha256": "b8ef66716f5586ef9241040874312cab8840a4978ca489ddcc2ba9e89d3bf732"
+    },
+    "layers/springs/area-16.geojson": {
+      "features": 26,
+      "bytes": 22041,
+      "gzip_bytes": 4229,
+      "sha256": "51e47decc13952da9be9a4e561581545404f6b7fbb0cacabe069030d57c122bb",
+      "gzip_sha256": "7877e509aa09b5dc74c1f12e6fa1f0bbb4253d4020acafbb9cefbd58c9bb1ef6"
+    },
+    "layers/springs/area-7.geojson": {
+      "features": 25,
+      "bytes": 19941,
+      "gzip_bytes": 3720,
+      "sha256": "c156c505fa0a576bb78918c7e37da6fe39bc7fe6d31f5563c3dbccaa05a8780e",
+      "gzip_sha256": "05e23328d910ebd068d3b1b8a9647417d1d7311a386c0c03158bdd097c28c584"
+    },
+    "layers/springs/area-8.geojson": {
+      "features": 18,
+      "bytes": 14425,
+      "gzip_bytes": 2735,
+      "sha256": "bee1d510ad89218f3db31771e03dc54f1d7ffa3ff123fda9cf1c3e47420fd401",
+      "gzip_sha256": "171952b012d30fe935452100e22d786dd6ab1afb1e24d96433c91522b69b1928"
+    },
+    "layers/springs/area-4.geojson": {
+      "features": 17,
+      "bytes": 11207,
+      "gzip_bytes": 2104,
+      "sha256": "4dae52bf9931e45e8f53e3fcfc835e86d1b5d68296f807cb9bf27417a4614720",
+      "gzip_sha256": "66612856b8362b4ead9ae0c1174acb823d4b60f67113ad05a849e82a277398bf"
+    },
+    "layers/springs/area-3.geojson": {
+      "features": 2,
+      "bytes": 1757,
+      "gzip_bytes": 706,
+      "sha256": "4192a7d3ee441b734141df280de51ac007fd010f3d323643113174638166a728",
+      "gzip_sha256": "b020e027dd40fd0e9fe37b03cb99408aa68d6d82423c0bcef079e481d48bd9e4"
+    },
+    "layers/springs/area-10.geojson": {
+      "features": 223,
+      "bytes": 157400,
+      "gzip_bytes": 24546,
+      "sha256": "4a5f5afabef3c0ed35e58ab041671e52eaaff5910dc89b1e5feb8ea3ff8a246b",
+      "gzip_sha256": "28c68c1368938667d352d249c98f8f3e632b41d52cf3f154da9a8222b27f4528"
+    },
+    "layers/springs/area-6.geojson": {
+      "features": 10,
+      "bytes": 4150,
+      "gzip_bytes": 1027,
+      "sha256": "fb2c6d94667b9f0c2f4a65f192148f95987239e7223fbdd88878ebcf884d7348",
+      "gzip_sha256": "f9d861f82f2d540dfc0c582dd4ea8738141c86350a1a0e697f79316d440daeb3"
+    },
+    "layers/springs/area-9.geojson": {
+      "features": 7,
+      "bytes": 2548,
+      "gzip_bytes": 598,
+      "sha256": "bf19960336fe737fa825ca8b6228d6f643ecae7a71d2948c06dda1192e0e3ca8",
+      "gzip_sha256": "cdc6584d67a3124527a82ed3927276367c3f35417053b9bb5cdb904a9acb85e1"
+    },
+    "layers/drinking-water/area-7.geojson": {
+      "features": 73,
+      "bytes": 22611,
+      "gzip_bytes": 2774,
+      "sha256": "e06f745a59abaf90cc0a7ccc29e800db63bda6db18ad08537e524acaa127771a",
+      "gzip_sha256": "7a27a6105768ae5a4ba707dfda00796cd2f9482a23c87ea51ac846e5d89dda9b"
+    },
+    "layers/drinking-water/area-16.geojson": {
+      "features": 116,
+      "bytes": 37354,
+      "gzip_bytes": 4452,
+      "sha256": "d6e80ef8d3e10c70ed7f1de2952e0129a5abd125c8fed5ad8a3095af199b688f",
+      "gzip_sha256": "c2551bfb0726dea92280d2e02ef1faf2aad2ee737414bb0f9bc8f7c52743f3b1"
+    },
+    "layers/drinking-water/area-13.geojson": {
+      "features": 601,
+      "bytes": 176123,
+      "gzip_bytes": 15814,
+      "sha256": "f998b8449108ed5a8390885b44b3ac3f3b55c7ab60b8d554f8c0d210707bbbe4",
+      "gzip_sha256": "17a86710e3c03de8b06c308855824c35b63d965f805f21217f3983ed8f9d8a84"
+    },
+    "layers/drinking-water/area-8.geojson": {
+      "features": 19,
+      "bytes": 6920,
+      "gzip_bytes": 1239,
+      "sha256": "77ef2e9469d32980cb7e44ffe6aaf0d2bb16b5e2d1501d1d01c9092007180489",
+      "gzip_sha256": "33941575c8ab46b72fc50ea5df5314bd2aede7afe35e042608d2492fb23d54c7"
+    },
+    "layers/drinking-water/area-10.geojson": {
+      "features": 1559,
+      "bytes": 461975,
+      "gzip_bytes": 39841,
+      "sha256": "5d6188cd33e6be54eab726c052b07b35b851112a6f35eaa3bdbb7148017ab723",
+      "gzip_sha256": "2633720274eaf00a9a7283a962a9ccd40d217dd1ddda1b50528d536b825916e1"
+    },
+    "layers/drinking-water/area-17.geojson": {
+      "features": 160,
+      "bytes": 56875,
+      "gzip_bytes": 7100,
+      "sha256": "c6aa8aa79281928b71b3b237adda9d83f796732ff8bdd043596a863e166a0dcc",
+      "gzip_sha256": "7cb833673a7dfea3832567016b3d07b65cc7e3855ce6d990dbeac577cef46de7"
+    },
+    "layers/drinking-water/area-11.geojson": {
+      "features": 19,
+      "bytes": 9129,
+      "gzip_bytes": 1942,
+      "sha256": "cd4b52343311c62d2a357cd40dadd230a1269768677cd223c9fe5051f3d1e4a1",
+      "gzip_sha256": "7b33f2c51e1ae5f93171ff078788b813bf9612a7e27289deb815be62e1f9ba37"
+    },
+    "layers/drinking-water/area-9.geojson": {
+      "features": 103,
+      "bytes": 37036,
+      "gzip_bytes": 4063,
+      "sha256": "edd1cdfab79ee1055f9ea6f93d7ff76d0eac28f4a52fa0d03ef3e941029ed918",
+      "gzip_sha256": "cb4334adcb3a9b7e42cc8831dbb245d4a213c7516a1f78938e286e9a9baef6ee"
+    },
+    "layers/drinking-water/area-14.geojson": {
+      "features": 53,
+      "bytes": 17828,
+      "gzip_bytes": 2616,
+      "sha256": "9ee8a0e63851f8c23eeb20a987590a70f00525c4c469c696839071c9868449d4",
+      "gzip_sha256": "b26e469300106a515e2d3dcb8c6a7f7f6c210cffe4c4c65865804358de5a914b"
+    },
+    "layers/drinking-water/area-1.geojson": {
+      "features": 39,
+      "bytes": 15135,
+      "gzip_bytes": 2283,
+      "sha256": "5bd64421fbf6ce08254e748e3f9533a29f2ee98d506d03f4553824806fa543a9",
+      "gzip_sha256": "59b53c9482ed3e5fe4307f4d14cb38a58d0443906ee717db26486df5bdef10ec"
+    },
+    "layers/drinking-water/area-6.geojson": {
+      "features": 45,
+      "bytes": 17645,
+      "gzip_bytes": 2171,
+      "sha256": "2b94425058136c44b8ac5a3eaf1214cc799afc8f780cd95a1e58c57a60d05e31",
+      "gzip_sha256": "834f231c021926fb801d7df5f5445709a3d4600349a9c9b8464ee4d59b457a0a"
+    },
+    "layers/drinking-water/area-4.geojson": {
+      "features": 26,
+      "bytes": 7868,
+      "gzip_bytes": 1114,
+      "sha256": "6e7271bf431972ba2c497d65d79062e7604179710cad4c32813f99caeeeaba94",
+      "gzip_sha256": "3c061676a9135d0cc3a43f110dc4b4e47ef1bd039acfdb7c8f1a75ca64e7ef13"
+    },
+    "layers/drinking-water/area-3.geojson": {
+      "features": 1,
+      "bytes": 319,
+      "gzip_bytes": 210,
+      "sha256": "253db4257b6025842e014f760b286fa082c34631e4dab2f3acc09f2d1743d252",
+      "gzip_sha256": "b0fb3dd5e7b0efcb9730020d491e8c9d74db449f45377f9b76d25cf93342c17a"
+    },
+    "layers/other-water/area-11.geojson": {
+      "features": 88,
+      "bytes": 30238,
+      "gzip_bytes": 4078,
+      "sha256": "58e81ca804bd43a1d3fb19904f6de9c283f7c703739a85e14d7d94c24e72eefe",
+      "gzip_sha256": "bae876279b02b697f78be7aab11593e45c5e78e88cd9cc117d842548d2f77ce2"
+    },
+    "layers/other-water/area-7.geojson": {
+      "features": 211,
+      "bytes": 94270,
+      "gzip_bytes": 12551,
+      "sha256": "981570dd34c5c1b4fff41de49e8cb71c5585ad82c0f3ad579a15691db68a84bd",
+      "gzip_sha256": "c129106f8a42368d15508bbe23637cb5e13a4c178f80433ab9ee340544c8b24a"
+    },
+    "layers/other-water/area-17.geojson": {
+      "features": 91,
+      "bytes": 43955,
+      "gzip_bytes": 6628,
+      "sha256": "c8b8866379f29122a3f917b9761e111b95a8cd3de5e6d5ec91ee6f06bb5a5e88",
+      "gzip_sha256": "0f75900528a09dc804e2d8a0fcbb99cf1620f37909955fcbbee7f8e9f0cce70c"
+    },
+    "layers/other-water/area-4.geojson": {
+      "features": 83,
+      "bytes": 41742,
+      "gzip_bytes": 5987,
+      "sha256": "cd170bbad4bc2e92dc4c50a798963bc9c5b660d2610ba3a6cecab328293f1f83",
+      "gzip_sha256": "27743d5957239d2ea794c496b0338c9db73d9695ae52ba181efddec5d002ad15"
+    },
+    "layers/other-water/area-16.geojson": {
+      "features": 20,
+      "bytes": 7106,
+      "gzip_bytes": 1378,
+      "sha256": "bcc7672229ca97c5732fa4f20e6a12e35e66c42099f28f5f19e4b03866ea8a7d",
+      "gzip_sha256": "62d06f942c3e0ecee088e6610fe4f7c489b5622fa2fab20e32d0c87ba4f05382"
+    },
+    "layers/other-water/area-14.geojson": {
+      "features": 33,
+      "bytes": 14369,
+      "gzip_bytes": 3019,
+      "sha256": "98dcc5734f421a94207bf860260f232f4a9c83f63f2bf3cc3c13b28b0df7e0ec",
+      "gzip_sha256": "4e03ef7b225edab4a1864abc39a36551c8e2b8a5603a7af7868aaef8120c9de3"
+    },
+    "layers/other-water/area-13.geojson": {
+      "features": 123,
+      "bytes": 42606,
+      "gzip_bytes": 6282,
+      "sha256": "235215aa56e0b3b503df6f28b4ba5604c1ce6dfa8602f4cc6b21aa6fd2044fee",
+      "gzip_sha256": "b83dcb0c4517979bfdd68bd774cc04bdbdf5b1710fca201f9c9aca63777a1576"
+    },
+    "layers/other-water/area-1.geojson": {
+      "features": 44,
+      "bytes": 19259,
+      "gzip_bytes": 3191,
+      "sha256": "8c55a068f1be4b44a645ebb42d3fa047807cb165f0f7b7c86aec0e6dd0a47c25",
+      "gzip_sha256": "ef5cd1c81ed7433d9b6e77e4b00462c7e207b8f7a7367ca7f8fa86b06ff8f2dd"
+    },
+    "layers/other-water/area-6.geojson": {
+      "features": 34,
+      "bytes": 14848,
+      "gzip_bytes": 2693,
+      "sha256": "3919f6c94e0ed4b6d4ca668e4102ec48c4eb4c1037062f99481f4ee018d84cf0",
+      "gzip_sha256": "2b8fe601befd1620c042d6b312dae21ae1692b24f92b8d555692d68e288c0b46"
+    },
+    "layers/other-water/area-10.geojson": {
+      "features": 327,
+      "bytes": 111743,
+      "gzip_bytes": 15016,
+      "sha256": "2641923db70481c01014e4aeaaf607f4b1f9033f9d11ad573ea778d15669d0ab",
+      "gzip_sha256": "1aa157426c344c9e2c768104da60ffb9bd820bf229a44763a0f8d80b679d3a7e"
+    },
+    "layers/other-water/area-9.geojson": {
+      "features": 53,
+      "bytes": 15380,
+      "gzip_bytes": 2060,
+      "sha256": "a0d5a9f20cdade4d41bec673a839d2a06ed0fa1a5d7d720b40a86cf208b044b3",
+      "gzip_sha256": "30a9cc950f44d5bac371220570dd3811cd2efe256ba857c96ed740e3dbc5b99d"
+    },
+    "layers/other-water/area-8.geojson": {
+      "features": 67,
+      "bytes": 30553,
+      "gzip_bytes": 4307,
+      "sha256": "e58de5b1e53b79d4669ab01e0ccf7f637470f036bb200e3b9e585cb7f40e194f",
+      "gzip_sha256": "9c65f48e729b64ba64f71b3a93239097af61cd5e869dc93203a6b10715191579"
+    },
+    "layers/other-water/area-3.geojson": {
+      "features": 3,
+      "bytes": 1539,
+      "gzip_bytes": 529,
+      "sha256": "339810eee96957c1a83f5e1d551b3f49a5e878c8710f0d8c5f1332bbddc53477",
+      "gzip_sha256": "65275cbeed833b4971f519eef9d3da68efd6820eacbd00016f9ed68491753986"
+    },
+    "layers/vehicle/area-13.geojson": {
+      "features": 3914,
+      "bytes": 1159949,
+      "gzip_bytes": 130093,
+      "sha256": "e19ecc84dbf908c44c2777c5a3da6b7d38e0c284f16173e25084113b3d334710",
+      "gzip_sha256": "adc41122ca69bf1b094dc2330dedaf7576227337987b6c497d9693026e856917"
+    },
+    "layers/vehicle/area-16.geojson": {
+      "features": 1139,
+      "bytes": 342959,
+      "gzip_bytes": 37501,
+      "sha256": "0ffa46f517b0bc9f561f7119d78a85e8365fc534b327b94cd7e41031617ca5c1",
+      "gzip_sha256": "9a9581f9c0b13b4e75b9b5921d381d1a9c32926ca46bbbd01087c74802a36609"
+    },
+    "layers/vehicle/area-10.geojson": {
+      "features": 7838,
+      "bytes": 2382504,
+      "gzip_bytes": 256636,
+      "sha256": "723361fbc86650d31f0a493309568861f7fa00fb5332b1a6a249d9617e525eef",
+      "gzip_sha256": "371757da04802418fb2f9df60ee8b78051356a27cce80fdf05678dd51b89809e"
+    },
+    "layers/vehicle/area-14.geojson": {
+      "features": 781,
+      "bytes": 226598,
+      "gzip_bytes": 26565,
+      "sha256": "87d5cf6149940f288dd8991808fc9b4921844b8e393929efdc20ee456f280f04",
+      "gzip_sha256": "d5f17ebec144a65c97301a83a1684501d9b8a06d7082389037d2d98b7b574d23"
+    },
+    "layers/vehicle/area-17.geojson": {
+      "features": 1030,
+      "bytes": 333483,
+      "gzip_bytes": 38135,
+      "sha256": "beb738a1a20159c4ef5d0ce73f4323818f1c3433cfa1538bba6c4c529221a637",
+      "gzip_sha256": "de3eba267ef34cd065f46ce47d98cd025a66ecc5db69bc3f56a821b26bb37fa1"
+    },
+    "layers/vehicle/area-1.geojson": {
+      "features": 263,
+      "bytes": 73265,
+      "gzip_bytes": 8621,
+      "sha256": "be98b40fef271bb19d67490e03ddbca0fcb51d897a1a31a6f67dd77334424b97",
+      "gzip_sha256": "8009cf8b419115c974ef616e6958b823920f6e3970127b96de9bf2da4327f34d"
+    },
+    "layers/vehicle/area-7.geojson": {
+      "features": 920,
+      "bytes": 264578,
+      "gzip_bytes": 29448,
+      "sha256": "c82a31c6a289c98d4f6fae858fc5c9815790b411666b4dc8d45f7c67f550ed5f",
+      "gzip_sha256": "61716edeaa7ffa98bee5127f6967e85d7b2ee34aa75974ca73bd0a5c41423b25"
+    },
+    "layers/vehicle/area-6.geojson": {
+      "features": 249,
+      "bytes": 70610,
+      "gzip_bytes": 9216,
+      "sha256": "2a7d19acee017d4b26d9dd089e683946745eff1c7eb350b48646509bf4517761",
+      "gzip_sha256": "a069a0fafb9df8e4c71a6b8395458bbc99b04755fa4026278dc01a38ff0e8b4a"
+    },
+    "layers/vehicle/area-11.geojson": {
+      "features": 259,
+      "bytes": 75206,
+      "gzip_bytes": 9808,
+      "sha256": "9cc1bb5d73c3c30d7801e6db6fe8f7a97fc27221f93756b54980128b43d920b7",
+      "gzip_sha256": "4eeb4a24cbf41af815d4edcb2c45e914f50a9a8e4d832847b4c867437f8b824d"
+    },
+    "layers/vehicle/area-9.geojson": {
+      "features": 598,
+      "bytes": 180231,
+      "gzip_bytes": 22448,
+      "sha256": "f782841d7ba05d189f01a28f43265fcd51f8282f4efe7e20aa18c4bb5d143777",
+      "gzip_sha256": "c8e10426ea25924578a7fa0ff1bf1fe17e2d1ee97f979ba5b6fdb956aa2e3633"
+    },
+    "layers/vehicle/area-8.geojson": {
+      "features": 67,
+      "bytes": 19055,
+      "gzip_bytes": 2832,
+      "sha256": "3c3a688b6721f3da36f67e495ac85698edba5b28e2fe9842f114da9e41e33d28",
+      "gzip_sha256": "b96efde56cc763e8e8e213ba52b9d6a733fa9589f5ad1cd38eb0f773850c09fa"
+    },
+    "layers/vehicle/area-4.geojson": {
+      "features": 98,
+      "bytes": 28838,
+      "gzip_bytes": 3966,
+      "sha256": "124d4bcbd095557b5e6db61832b9dff09515ff3f518b28ced249997c773e8f62",
+      "gzip_sha256": "3c087872a85c8273cd9819d895180d28aeffeb367e3ecfe2ff9b094c520b23e0"
+    },
+    "layers/vehicle/area-3.geojson": {
+      "features": 5,
+      "bytes": 1369,
+      "gzip_bytes": 371,
+      "sha256": "d63446af59d5c9ee1cd4fa64183830f81e5693a00d815ab07741ece5a085f499",
+      "gzip_sha256": "6c2ab7a9204b5e4f575f8d5ab0c0cff185de7c9fe151b7058a2b843019eadd39"
+    },
+    "layers/road-details/area-10.geojson": {
+      "features": 76443,
+      "bytes": 44302104,
+      "gzip_bytes": 7344276,
+      "sha256": "81b570edd9d1c8753d225cbb4c9317e683848210467540e368eaf73a938d6ffc",
+      "gzip_sha256": "be0848c758c252d7929d7159321628be4390d56aa1d4b3613c60d69bf97cd7c9"
+    },
+    "layers/road-details/area-14.geojson": {
+      "features": 7118,
+      "bytes": 4736446,
+      "gzip_bytes": 957090,
+      "sha256": "4968ced55e194a433bc256450713162def014a9bccf6308eccef64a04dd5d43b",
+      "gzip_sha256": "5793a94b1835ad41506e11b7062d716653579e752d53658d5954d98640cb65c7"
+    },
+    "layers/road-details/area-13.geojson": {
+      "features": 33168,
+      "bytes": 19933237,
+      "gzip_bytes": 3669804,
+      "sha256": "50064b911d2123a92f35f219bbfc0a4c189bce90d64183b43b30272e367cd947",
+      "gzip_sha256": "79dd17027afe3142cc882aa1e41a205d7b019acf5410c0ac7ee8d0a099dc860a"
+    },
+    "layers/road-details/area-17.geojson": {
+      "features": 11790,
+      "bytes": 7031322,
+      "gzip_bytes": 1206444,
+      "sha256": "3d7356417c41d37f0ad109a0e4d2be79e9d4dbc924d1cc846ddaf7ab5c1cdb33",
+      "gzip_sha256": "5d4bcea7ced0ba1ece5fafadc9b303251c9b58d84e0c9e29d9cefb04f1d0411e"
+    },
+    "layers/road-details/area-7.geojson": {
+      "features": 10874,
+      "bytes": 6614011,
+      "gzip_bytes": 1181941,
+      "sha256": "af54a5d90adde46888bd33e31180e897213e84e0f6e2c0245f71387d707b4b8f",
+      "gzip_sha256": "ea11fa0afacf188d9afb5e07ee78131b64bc94627c39f410061ddff4f3289d19"
+    },
+    "layers/road-details/area-16.geojson": {
+      "features": 11131,
+      "bytes": 6372364,
+      "gzip_bytes": 1029835,
+      "sha256": "16c9b8baf7f315a961891ba2ad0ed673714bc4e161bb63420b8de5a7ea3e2807",
+      "gzip_sha256": "ce5a6c8b18d48fe856e4a28d2b83e1c6d7fcf7f6efbef0209cfc5093db1e4ecb"
+    },
+    "layers/road-details/area-9.geojson": {
+      "features": 9874,
+      "bytes": 5344812,
+      "gzip_bytes": 795336,
+      "sha256": "e10d5ddac303b0c6aca4cd814ef570a9460bb94a171a659de08c2f4cdbdec87c",
+      "gzip_sha256": "cda6bebf6e4131a2ce100e46c9d73ce9d3cd402276acf5cfb0e1c501b343b213"
+    },
+    "layers/road-details/area-11.geojson": {
+      "features": 2589,
+      "bytes": 2059231,
+      "gzip_bytes": 464373,
+      "sha256": "92065d93b447e90bd94b01dd947ae2f0d145092330976bea36bd2d7e38ee8bbc",
+      "gzip_sha256": "b90dc053570e73f1032080b19ad4d1fb603959f2d73cb1cc85fe76e06a6d6735"
+    },
+    "layers/road-details/area-8.geojson": {
+      "features": 573,
+      "bytes": 399861,
+      "gzip_bytes": 87378,
+      "sha256": "2bfc1b2fc6d5b66be885b7bab195c91c69369306daf667359af4abf3242cb517",
+      "gzip_sha256": "65a9a2f7570bb735842a9f997c08e66ef9ae64c600903e19e40fc3e4d1ac726f"
+    },
+    "layers/road-details/area-6.geojson": {
+      "features": 8563,
+      "bytes": 4832452,
+      "gzip_bytes": 801649,
+      "sha256": "275aa7f90ebb3549da50caded2e84a4291068d865325f414a0181996de7a6e8e",
+      "gzip_sha256": "3b8a3975808a1626c09043b4e11cd20125b974ed551fe7730064ad09f1c30f05"
+    },
+    "layers/road-details/area-1.geojson": {
+      "features": 2432,
+      "bytes": 1600029,
+      "gzip_bytes": 294313,
+      "sha256": "76e17653d8a058a0f5fd2c7ded76fafe6ecfa4e40ff8381c583699dd479d5333",
+      "gzip_sha256": "b986ba9bdf67be2f8c9aa799f8388284c304a24a901ac4170516213605ab17cc"
+    },
+    "layers/road-details/area-4.geojson": {
+      "features": 1232,
+      "bytes": 1030867,
+      "gzip_bytes": 244269,
+      "sha256": "d8594d9badbc56a4061f0a93df08cd17ff6feba3ca86e75819ab0515c7b63c6b",
+      "gzip_sha256": "a5979d40c5f99efe35c04ce4f9855e5a242c241045300e99c259f18c16283587"
+    },
+    "layers/road-details/area-3.geojson": {
+      "features": 215,
+      "bytes": 224247,
+      "gzip_bytes": 60931,
+      "sha256": "1a09d34e60cd48ed5eb716a10b27874ee4eccd70eb46b4bf8b560251d83fefc3",
+      "gzip_sha256": "6b398d959cc4d70030854ec957f487fd3ae5af398e288fa7a2bfaebeb3921447"
+    },
+    "layers/road-details/area-5.geojson": {
+      "features": 6,
+      "bytes": 5951,
+      "gzip_bytes": 1941,
+      "sha256": "db83e9c27b61831cb58c00b4fd12a2f81cc8d6aa33bdbe1df700a0617710782f",
+      "gzip_sha256": "32e3bc1b24b71b5c22a351e3a9db82cb9f70b61a643b70398037d58f81b8a962"
+    },
+    "layers/public-facilities/area-13.geojson": {
+      "features": 2802,
+      "bytes": 1113935,
+      "gzip_bytes": 149188,
+      "sha256": "4a642742dc7a72a97819e4b98207620639d959d9fdf3e0284145cf9b30d46b88",
+      "gzip_sha256": "66e1266f15d0687ca4876d51a56f8ef7bde5ddfd36ed6cbb846d30f74dba4b42"
+    },
+    "layers/public-facilities/area-17.geojson": {
+      "features": 457,
+      "bytes": 190652,
+      "gzip_bytes": 26954,
+      "sha256": "32ff0dd785bf69bfc978c1e8a88b0c0252c513559f7089248f109344e799cab5",
+      "gzip_sha256": "7d7aae9e0af5b29b2cf4a84c0ea70e714503cc6fbf052c5201a643f08a2332c2"
+    },
+    "layers/public-facilities/area-10.geojson": {
+      "features": 6216,
+      "bytes": 2544202,
+      "gzip_bytes": 346945,
+      "sha256": "40106f87741d5deb3e65123edf4c7e1a28aae867312d964c266813c6b7d9ce84",
+      "gzip_sha256": "f0c045d1281efbbecf0808deab742cffdbdf4b36d4d583d4d34afd2d27d614f1"
+    },
+    "layers/public-facilities/area-7.geojson": {
+      "features": 930,
+      "bytes": 354791,
+      "gzip_bytes": 43298,
+      "sha256": "021ed542239955ab16723916f504f616d9c3351f75c006e3d901b8ea9e44560e",
+      "gzip_sha256": "f484f847bd50396c3a16fc6dfe91be8c62f7b486e42a9d9f61e1938610526376"
+    },
+    "layers/public-facilities/area-11.geojson": {
+      "features": 308,
+      "bytes": 120902,
+      "gzip_bytes": 16383,
+      "sha256": "c6f21f174af5f6b2ec9e3ec8d1bddecdec434c628f3e27cea3cda74932b9602f",
+      "gzip_sha256": "1486d88288c6dc90c52ccfc9e62cac93adaa5b8598f91f69894875a7bdbaa227"
+    },
+    "layers/public-facilities/area-14.geojson": {
+      "features": 727,
+      "bytes": 274531,
+      "gzip_bytes": 36358,
+      "sha256": "c2e9a1866dccfe400e103bbe185e88e8b21e0ff993d74eee211731118843eef6",
+      "gzip_sha256": "f371cf4b2672f3bdfc6384a05ec81f8c1a2e86ed0dd8c7a330b07109e64dca93"
+    },
+    "layers/public-facilities/area-9.geojson": {
+      "features": 691,
+      "bytes": 287468,
+      "gzip_bytes": 41610,
+      "sha256": "84cfe424f191bd24efd50ecf9b7a60c22712ff170597acdda9bc802640b908bf",
+      "gzip_sha256": "b64625682e257756c101feab08865207dbd4f0ca0dd0b6a047bfb0a84eca8fb2"
+    },
+    "layers/public-facilities/area-6.geojson": {
+      "features": 270,
+      "bytes": 114301,
+      "gzip_bytes": 16332,
+      "sha256": "0667c4aa032c5e70aff2681c2865d5e0e10d83d93d0a1633e883d02bb985b5b6",
+      "gzip_sha256": "d639eb8af7924e2dd104e0667b8569128f038b091ba77fe63067ade55716f492"
+    },
+    "layers/public-facilities/area-16.geojson": {
+      "features": 529,
+      "bytes": 223306,
+      "gzip_bytes": 31927,
+      "sha256": "2653af4de58a43fcfa27cfd78b31705dd635a91301cf30ee71aeba85983aa75e",
+      "gzip_sha256": "f0f3b3d72dfbdb98fdc36cfc240ba889fc3a6dfe5c6ea166de9fbebfcb8d0e30"
+    },
+    "layers/public-facilities/area-8.geojson": {
+      "features": 28,
+      "bytes": 9278,
+      "gzip_bytes": 1550,
+      "sha256": "742f45cf3df9ac89ba64e544f99b51583f252755b0cae22a05d65a039c973ed9",
+      "gzip_sha256": "aaa26853367394bf597ff4ba44081bf733e61f94d392a25f63382e56fd01f60f"
+    },
+    "layers/public-facilities/area-1.geojson": {
+      "features": 92,
+      "bytes": 32967,
+      "gzip_bytes": 4932,
+      "sha256": "9a33e124fc89598a50adcf99c6ac8ec0b52f542ca794758f0e095039f7813a39",
+      "gzip_sha256": "b70410b98eb38ed16d298561c04a2dfafe2e57a62a1f808ef452ee7f03c2fd4e"
+    },
+    "layers/public-facilities/area-4.geojson": {
+      "features": 26,
+      "bytes": 8979,
+      "gzip_bytes": 1606,
+      "sha256": "71ffd6031bccb5b0b0d5f063701fb209248184ca1c8469209afcfb69c6aa0b8f",
+      "gzip_sha256": "55001ba24e3964ccc17ba6bf0b81b7fe7b1096a1df5cf8c8ba6e4699296553e0"
+    },
+    "layers/public-facilities/area-3.geojson": {
+      "features": 2,
+      "bytes": 674,
+      "gzip_bytes": 302,
+      "sha256": "2a1d55e2dc03f61bf51df19c9332469c160186a17bced1be5065f9c2101d878c",
+      "gzip_sha256": "5e654c32f8d7df7b379275e854e0edc3acd548480e418ead10b1ae42121d849a"
+    },
+    "layers/health/area-13.geojson": {
+      "features": 1012,
+      "bytes": 432417,
+      "gzip_bytes": 60575,
+      "sha256": "11f36635907d540e3d7bcbae8005639d5a38e714ca98f7028178bb09ba96a40b",
+      "gzip_sha256": "f78e145a14aa5ff7345ecf01a88564b9d57d9e3599f41215727d686fc2443683"
+    },
+    "layers/health/area-10.geojson": {
+      "features": 1786,
+      "bytes": 831752,
+      "gzip_bytes": 115743,
+      "sha256": "decfc2c221bcffea982098cda2478f8c5d968a6922050e3f350a1b26d44b6760",
+      "gzip_sha256": "62ca11496b40dce3f86104a0dc5f5213fe8dcc29f242af6eb1d3da583e8dc980"
+    },
+    "layers/health/area-17.geojson": {
+      "features": 120,
+      "bytes": 69758,
+      "gzip_bytes": 11164,
+      "sha256": "204e8e941f01e6536b43e09bb33b1b3de73249d8c13a9c88824fe7ef8b81c948",
+      "gzip_sha256": "3e6c24a9a1c2d44d09ca720b3cb40015326932eb3e45c89e1c3be3557a6c98d5"
+    },
+    "layers/health/area-7.geojson": {
+      "features": 111,
+      "bytes": 47767,
+      "gzip_bytes": 7048,
+      "sha256": "682e14cbf927a583bbb978df038c74aa16c97ea403160e7eabe9554b9e743f88",
+      "gzip_sha256": "9493a10fcf02d802f46e9a31ca61decfababbb5812a52c62a3b33afc7394228b"
+    },
+    "layers/health/area-11.geojson": {
+      "features": 89,
+      "bytes": 33201,
+      "gzip_bytes": 5094,
+      "sha256": "67863c9fa083e95ade13119e0a2f8dcdcd97c5633a026955af2fe21e2f12bff1",
+      "gzip_sha256": "39badef6f3e37ce12042162c77101e4b2a55fea7321acbad2e9564f2b14ec448"
+    },
+    "layers/health/area-14.geojson": {
+      "features": 236,
+      "bytes": 97931,
+      "gzip_bytes": 15350,
+      "sha256": "4cecc9b9546919f7147a519958040a694742c8c6b6ec63ad7c2cbb02d9dde8fc",
+      "gzip_sha256": "8af8163166caa218d6bf3cae148160a997f32f5a482b828913371c5a43c3fbde"
+    },
+    "layers/health/area-9.geojson": {
+      "features": 597,
+      "bytes": 275670,
+      "gzip_bytes": 35858,
+      "sha256": "356bcb8aeaf22f2a70fdb37c54fcddeb5a007b84f0626405e289326f578a8d80",
+      "gzip_sha256": "08ba0538352bdc1d33534274215d4ef611d0f9cff9e5b1618b30bfb9b56b29cd"
+    },
+    "layers/health/area-6.geojson": {
+      "features": 155,
+      "bytes": 61931,
+      "gzip_bytes": 9241,
+      "sha256": "cfb85303bc2a0c64ce594fd809381b49edda47065a3cd40b15818edcc2d2d791",
+      "gzip_sha256": "7990fff4c3b97802f4aad902e85cca03ee3c5bbb3148622ae3298ba72d88cf88"
+    },
+    "layers/health/area-16.geojson": {
+      "features": 155,
+      "bytes": 69424,
+      "gzip_bytes": 10441,
+      "sha256": "3ee35889556b932e98414fc7da5cf4a7745561f5c556df71e2117c1d2fa61c2c",
+      "gzip_sha256": "41833e07af48c7b48fb3321d976ef220f65873e35c52b70c715a3d26bbd3169e"
+    },
+    "layers/health/area-1.geojson": {
+      "features": 31,
+      "bytes": 11450,
+      "gzip_bytes": 1880,
+      "sha256": "c90095082bdb43891d961a935300dbe4b4b52ced08559531888a42663b138238",
+      "gzip_sha256": "b8e502effe748a3f95a35d7f23b95d581b7f0807ca76a556ee0aa6ba6aa3bad2"
+    },
+    "layers/health/area-8.geojson": {
+      "features": 5,
+      "bytes": 2067,
+      "gzip_bytes": 634,
+      "sha256": "47390e59994157cdbbdd816b13d488434283090f72237365e5a4e9cc1a8bf352",
+      "gzip_sha256": "f855eef395ba8b130521c78ead532218a706cf1d44e07ae8dbbe108fd14f9364"
+    },
+    "layers/health/area-4.geojson": {
+      "features": 3,
+      "bytes": 1772,
+      "gzip_bytes": 673,
+      "sha256": "1ad3c450b1961ac1cd96d620fb49f7157c938fb3d2123a9b2b4c86055f350f03",
+      "gzip_sha256": "45aa429437eadb9aca2e4babf41efbe32e1acc3c737328e55c3732f42886ea21"
+    },
+    "layers/retail/area-13.geojson": {
+      "features": 6147,
+      "bytes": 2382353,
+      "gzip_bytes": 370285,
+      "sha256": "03d69938cb826c082a6df3c95e05c02aca325d0124935a88c931bef139ed3b4e",
+      "gzip_sha256": "9f814d1eb1e1732a2f8ecc0192da58e2b8cfa5dcb1bc1e64289f1806c3e99ed8"
+    },
+    "layers/retail/area-10.geojson": {
+      "features": 12615,
+      "bytes": 5030907,
+      "gzip_bytes": 794974,
+      "sha256": "23b46902cbaab15407f9de93443aa691952ecca20713f9898bd67397bbb13114",
+      "gzip_sha256": "f79289d9746439d13182df59bfcf11de33acb5e69b7f19a24eb3e2481021e5b3"
+    },
+    "layers/retail/area-17.geojson": {
+      "features": 1057,
+      "bytes": 545098,
+      "gzip_bytes": 92398,
+      "sha256": "c0f3a5c0759908e128278f49d55c8d16c5ef5d518cd75ef003ffadd41c61c6d4",
+      "gzip_sha256": "43d1aed4c9aff98bfc5d2bfd391cee36d86f8b7f20899a7f722db24da291f26a"
+    },
+    "layers/retail/area-7.geojson": {
+      "features": 1011,
+      "bytes": 366244,
+      "gzip_bytes": 54051,
+      "sha256": "ef74dc5e5ae219969c4bab810dd1cd2c14f510824bc24d2b73fec4064b4b684b",
+      "gzip_sha256": "0afe5114c423a618178e43a7a7ec1c289d900b3ef8c4daa6407b1fc63cb335c6"
+    },
+    "layers/retail/area-16.geojson": {
+      "features": 946,
+      "bytes": 379313,
+      "gzip_bytes": 62573,
+      "sha256": "05a104176a5c92ced261344f08494fe14ca8c8e722d7c07f97dcd31b538a3b1f",
+      "gzip_sha256": "fcea0e9a642240f041e111e65400784843bec81cc768a87fa04ee4482ecadb55"
+    },
+    "layers/retail/area-11.geojson": {
+      "features": 530,
+      "bytes": 191288,
+      "gzip_bytes": 27623,
+      "sha256": "1b61eecc023f1fa900ffbc05185748f3db729826c2816efd09b104b565d51a8b",
+      "gzip_sha256": "0abce79c3924a366fd7303eb158886f8da4e9b04fef7ec5443375cdbb7a577c6"
+    },
+    "layers/retail/area-14.geojson": {
+      "features": 1626,
+      "bytes": 598387,
+      "gzip_bytes": 89017,
+      "sha256": "57cfb87e20a169666479aa4bf5ad4cee095d826be0340e0604f51c1a52eb3786",
+      "gzip_sha256": "177dc62a3fed3fc7de00e17407237c03ef0010dc7af467ccb54e3a2f3962f0b1"
+    },
+    "layers/retail/area-8.geojson": {
+      "features": 38,
+      "bytes": 13946,
+      "gzip_bytes": 2687,
+      "sha256": "1dc468df012eba1b3a52ed3be77357ba48413af0e98749af85bcf6a17b59573a",
+      "gzip_sha256": "b57df7e8fd0794a076e00f0d179ed38cd2c3c34ea4978fee015bc331939e139f"
+    },
+    "layers/retail/area-9.geojson": {
+      "features": 1577,
+      "bytes": 600357,
+      "gzip_bytes": 90266,
+      "sha256": "f92564daad91c4f4a5537d53d16134c9930dfa8ea2d3e65069dbe8debcd54c33",
+      "gzip_sha256": "3c2a1db669617fdeaf83bea809edca7d586f7cfdcead748d04f38993385e568b"
+    },
+    "layers/retail/area-6.geojson": {
+      "features": 338,
+      "bytes": 126637,
+      "gzip_bytes": 20070,
+      "sha256": "d04cd362796f2a55a65dc820d6c74d3c0f60a6c822ea94381ab12b5bc2142ff2",
+      "gzip_sha256": "f25eb53127279c032da6f976b80143e4927f2f9eeff4b1b4e9e631d60e271f66"
+    },
+    "layers/retail/area-1.geojson": {
+      "features": 292,
+      "bytes": 116445,
+      "gzip_bytes": 18434,
+      "sha256": "0eae4fd78e402635cf25812531a5e3cb62898de5668b3d967c875cee20dd92f7",
+      "gzip_sha256": "b6016f8e27335de21f55d64a6bfb76137763a0ce19c96343d4eae2f9a20bc41c"
+    },
+    "layers/retail/area-4.geojson": {
+      "features": 52,
+      "bytes": 21570,
+      "gzip_bytes": 4305,
+      "sha256": "fdc82e3d960b1169f6cc95884645caae54a6b27f9062dd2d9a14ae7cc2c030f0",
+      "gzip_sha256": "39eec56e08b68aeda657ce96837f4e0d7774ddb893e4e08e41392d663ff33b25"
+    },
+    "layers/retail/area-5.geojson": {
+      "features": 1,
+      "bytes": 591,
+      "gzip_bytes": 371,
+      "sha256": "dcf39fabf28028976fea1fd7e26e9666ab9cb4af6758671f735511ea53887273",
+      "gzip_sha256": "9df62d1dafd7328f347f3c72f5020c6a03687c89a1adcebd87829faca539990b"
+    },
+    "layers/accommodation/area-13.geojson": {
+      "features": 320,
+      "bytes": 143158,
+      "gzip_bytes": 23932,
+      "sha256": "5a1a3d7aed5b84bd8485797753d66f961caf33f0e397be15dcf16b2e54affc9f",
+      "gzip_sha256": "921a413bdb7a314dafdc7c24cb32cd5c8a203582fa4813d24450a6fcd30ddaad"
+    },
+    "layers/accommodation/area-16.geojson": {
+      "features": 100,
+      "bytes": 46630,
+      "gzip_bytes": 8160,
+      "sha256": "0efddc0069fe05a510cb2018e52236ef0c2f1500ae675650e14ef0455d6329b0",
+      "gzip_sha256": "295bb8a70d43e4514f77f0e2eb3b1fceddbbe3ee2e34f6f42fe258e56af55cff"
+    },
+    "layers/accommodation/area-10.geojson": {
+      "features": 726,
+      "bytes": 337018,
+      "gzip_bytes": 56669,
+      "sha256": "87a9de8ddf1aadee7ce6c7045bb37e937df301e7e7738e76d7c5090016cdf017",
+      "gzip_sha256": "c542198bc5e223996f72d5a3f0adf9105506de2f6d9240b05e07d79bfe307120"
+    },
+    "layers/accommodation/area-1.geojson": {
+      "features": 128,
+      "bytes": 66235,
+      "gzip_bytes": 11082,
+      "sha256": "d6165d4f865d04b9ce85fe0c339dfb5f247560e49e2bf2af44ecd21d69d50359",
+      "gzip_sha256": "6dbe731c4c30173ab4d14ffe9c47b66ba5da6d8b35bb9b0510dcaf7d01e8009e"
+    },
+    "layers/accommodation/area-11.geojson": {
+      "features": 62,
+      "bytes": 26232,
+      "gzip_bytes": 5142,
+      "sha256": "b7fbaa2c3c5b7646daf1ee1f4d6d7a2b19a0b14fdb12078c8b0ad67eb5517cad",
+      "gzip_sha256": "c150c952204f758be9a3a9762b09c145078b3abdcff6c0cbb61cc2d7e9b59470"
+    },
+    "layers/accommodation/area-8.geojson": {
+      "features": 53,
+      "bytes": 34957,
+      "gzip_bytes": 6276,
+      "sha256": "d0ef7669ee7bcddfaef7ef7211973d4d4b6448b43bdc5385bc1a84e7d406b145",
+      "gzip_sha256": "7c0ccb6cf5597f12fdd5eba7b5b06dc5d2587a24fb6af8e9821c9622ba78d341"
+    },
+    "layers/accommodation/area-9.geojson": {
+      "features": 799,
+      "bytes": 327532,
+      "gzip_bytes": 38951,
+      "sha256": "e8750c41a078fe3eb7690c8d5a0eb6c3deeebbe8aedf87b10e67ea7f70747c53",
+      "gzip_sha256": "ce686173662792d8749d25ef22ed5c6ca98df92d98441a17c85bda29762849fc"
+    },
+    "layers/accommodation/area-6.geojson": {
+      "features": 167,
+      "bytes": 65380,
+      "gzip_bytes": 9478,
+      "sha256": "7cb2300abb0758cb364bd8e985005ba5a186c105e64504f1c73677335942e312",
+      "gzip_sha256": "db37c7425ec1bb23e6b5a3a068ea470c09ba568c35a41605c8a26557b731371d"
+    },
+    "layers/accommodation/area-17.geojson": {
+      "features": 286,
+      "bytes": 140486,
+      "gzip_bytes": 23038,
+      "sha256": "d2dc6e378199f780af881c63d0a12282c8de10737251fdeebb160af71c10895b",
+      "gzip_sha256": "848cbc40d1976c7c337aadbdfde4c3ac64a99596318d42686eb178777e4abf36"
+    },
+    "layers/accommodation/area-14.geojson": {
+      "features": 174,
+      "bytes": 76714,
+      "gzip_bytes": 13297,
+      "sha256": "262116cadb9ed622d60ea8ce01d3c6c2950637232b5ad985d10f1bb4088fd552",
+      "gzip_sha256": "5acb84a303aa74583238d1c007cf15b184bbfedbde703c16278713815373f992"
+    },
+    "layers/accommodation/area-4.geojson": {
+      "features": 72,
+      "bytes": 51034,
+      "gzip_bytes": 8518,
+      "sha256": "5ca32510e37f0e8957f013317cd5bd1f01aa41b106e87fa577552c9420a25d7c",
+      "gzip_sha256": "8687ca9d404356d055fe4d4514a947984bb52e16c10fdc258e1eb9384cdc956d"
+    },
+    "layers/accommodation/area-3.geojson": {
+      "features": 10,
+      "bytes": 5599,
+      "gzip_bytes": 1203,
+      "sha256": "b50d4a159ffd5bf014c10ffdf4dc0ab32638252f4c144a0a414d077a8514e5fa",
+      "gzip_sha256": "5c58366ee1ecb8e627a19cfeedbb5dca28734179c77e581c9746d7534e32dbc5"
+    },
+    "layers/accommodation/area-7.geojson": {
+      "features": 111,
+      "bytes": 59596,
+      "gzip_bytes": 9839,
+      "sha256": "d6818babcdfe136548f45db9b6828d640edea2b8262098fca3eb41186cd156d2",
+      "gzip_sha256": "1c3a789a115bc865f2de83067c38aecf4e9ebabedebae8229d740f0de13e157a"
+    },
+    "layers/accommodation/area-5.geojson": {
+      "features": 2,
+      "bytes": 1653,
+      "gzip_bytes": 743,
+      "sha256": "07c333995332061bb9bf9954068b2ef56de0a32b5f912dcada3c5e0c0e4f3251",
+      "gzip_sha256": "6e6ff9c4ecab2f4f18a30d3565438ee5ea2650dfa7d29c09d5a2b2d0f0504473"
+    },
+    "layers/leisure/area-17.geojson": {
+      "features": 3680,
+      "bytes": 1119811,
+      "gzip_bytes": 130603,
+      "sha256": "3dc7d4ef1e6a8647df64cf663874d671c87eb72e12b30128b88c617c084c7edd",
+      "gzip_sha256": "1a465de9f3a715e568f91135df097158d46aae7784ad31668f8d23a2072334b1"
+    },
+    "layers/leisure/area-13.geojson": {
+      "features": 10479,
+      "bytes": 3029213,
+      "gzip_bytes": 354024,
+      "sha256": "f137e5020e2e64b672f20ae2e753376f6153057ed98be12b64f1c829a1fe6e15",
+      "gzip_sha256": "fc635fd28b6ad976810747e572004d1cd1b3b1ff9d37c9b332df6e803ab06245"
+    },
+    "layers/leisure/area-7.geojson": {
+      "features": 3184,
+      "bytes": 897698,
+      "gzip_bytes": 101153,
+      "sha256": "b9bfbf42a6c895e34c9a0a151c8ea682d66264594a61b0266c74fab7f2b16dcc",
+      "gzip_sha256": "e74665a33b967b9f604b2d8f3b96a89c7b468800d6548dcaf65099c949efb168"
+    },
+    "layers/leisure/area-14.geojson": {
+      "features": 2871,
+      "bytes": 797436,
+      "gzip_bytes": 91466,
+      "sha256": "b2ef055f84b91f606fc87183e03d90e79d2a52835f106da9da12041610ef665f",
+      "gzip_sha256": "1e08ffcd0c07a752d210e0e623b67a0d9472d8716cb524eda8efa8eb31f73302"
+    },
+    "layers/leisure/area-4.geojson": {
+      "features": 243,
+      "bytes": 91275,
+      "gzip_bytes": 12581,
+      "sha256": "6af7266883efa59068bc901454297fd0455e03c54abd3613f19c80c5e2601acc",
+      "gzip_sha256": "5dce7a5d9b7b64bf8359c847463cfc8eeecee5c804a0732b66fee1d6b6b6ffd1"
+    },
+    "layers/leisure/area-9.geojson": {
+      "features": 1567,
+      "bytes": 435572,
+      "gzip_bytes": 52395,
+      "sha256": "4f419eea91544defb86c76da915130ab19b5d88d9ec6b13f88e94414efb84067",
+      "gzip_sha256": "63d340835857e19816e6ad84222cfa65a002dc1c2db76241f400c377a2a25919"
+    },
+    "layers/leisure/area-1.geojson": {
+      "features": 984,
+      "bytes": 284441,
+      "gzip_bytes": 31720,
+      "sha256": "ad3cca97a300e78c22c89acddf15e2c4d21a51c65b2d03db63d28ed77fa23570",
+      "gzip_sha256": "725d77a25cc1e3807948abba6c3aced8f24dc75becb8f2fca049ee9aed92a603"
+    },
+    "layers/leisure/area-8.geojson": {
+      "features": 227,
+      "bytes": 80452,
+      "gzip_bytes": 10894,
+      "sha256": "d3945c819b24399d9092a686aaa64752e01ac6eea3837acc9b98dc63b07d6ae0",
+      "gzip_sha256": "5d52eab3639ed49277017900021768d4bfee7fd7aed8b2950bffbac520b37e0b"
+    },
+    "layers/leisure/area-10.geojson": {
+      "features": 17876,
+      "bytes": 5055680,
+      "gzip_bytes": 603057,
+      "sha256": "93bb84382c7b672786940c2c1d056ed6c609965aa3a71edd16f9e8ae6ac63de0",
+      "gzip_sha256": "ce741d18a2a4b97c5cc89dbb503635c947c68150cdc2350e6e81b8bce167b978"
+    },
+    "layers/leisure/area-16.geojson": {
+      "features": 2625,
+      "bytes": 761520,
+      "gzip_bytes": 90026,
+      "sha256": "31463e1c3e6224e58e021783f2386a436e72e5623930d97f5154942e952f96de",
+      "gzip_sha256": "f58bba55855f203cc0e6a7b5205eb60b2560a0dc4224ae9d80f5068125a53a98"
+    },
+    "layers/leisure/area-11.geojson": {
+      "features": 1257,
+      "bytes": 362140,
+      "gzip_bytes": 43560,
+      "sha256": "0f9de1475ee502cc2409275cd6cf01aff4b3ab4f4cb9a5d76807591f2c3d0165",
+      "gzip_sha256": "720dd30c1c011d1812db3cc08107abc90c02bc9ec52f2bf83cbd6648d173d391"
+    },
+    "layers/leisure/area-6.geojson": {
+      "features": 994,
+      "bytes": 272207,
+      "gzip_bytes": 31216,
+      "sha256": "91903fd90157369d8ce30abe017829b51bb7c97dae70bd2b19c018e4648c21a5",
+      "gzip_sha256": "7c5b93f4625add67b46dae6943c8e85d6283170c8ff0090aae294070ab3f4631"
+    },
+    "layers/leisure/area-3.geojson": {
+      "features": 16,
+      "bytes": 6965,
+      "gzip_bytes": 1347,
+      "sha256": "d8933af2459e518c502876b09abb9ba96d46b9e91a0e09cfac3870bc31f8225c",
+      "gzip_sha256": "d44620e6444c251a132996b28e69ccbcfa6f2295d60a7bb0c0f01a6f19a8aae8"
+    },
+    "layers/leisure/area-5.geojson": {
+      "features": 4,
+      "bytes": 1136,
+      "gzip_bytes": 362,
+      "sha256": "43e0a84d66b8c320c412783a402f4c464e4ec55d0f240118bbe6b2001e8faa2e",
+      "gzip_sha256": "4d2138ac9fd2e0e54bb447e37e5134146ec13e7513aa95776a46b6198a32b4f8"
+    },
+    "layers/culture/area-10.geojson": {
+      "features": 6105,
+      "bytes": 2890274,
+      "gzip_bytes": 451937,
+      "sha256": "6bbed1ca08eda981c46322da8cb6099ea973cfb0aa4a11ba43062e7280c56fc3",
+      "gzip_sha256": "3544a0cffc3bb2715ae0ef09899a7e19af722e95910e93c802d453cba06a87f7"
+    },
+    "layers/culture/area-13.geojson": {
+      "features": 2603,
+      "bytes": 1158696,
+      "gzip_bytes": 165603,
+      "sha256": "14f63822b6137dbc34285dbbd32872642b6e31e617f174d46d8c456289dba00d",
+      "gzip_sha256": "73ea570a262d9630d83883d3683be00e69562003ef8b5ec4935d3024fe43ecfb"
+    },
+    "layers/culture/area-14.geojson": {
+      "features": 783,
+      "bytes": 357466,
+      "gzip_bytes": 54802,
+      "sha256": "f3da895a1fb020e282f4fff9fcd3b4355c73f7f6d00b065986659604fe511573",
+      "gzip_sha256": "cb2908d1fdd76b1d1b5afc6f8297af47ffd548cb3897309ed5b0dc8cab63ac74"
+    },
+    "layers/culture/area-8.geojson": {
+      "features": 73,
+      "bytes": 40378,
+      "gzip_bytes": 7481,
+      "sha256": "bf0fdf6aac923cdcf2561f3de128164a8300b465e546b3d64a17132d773dc4eb",
+      "gzip_sha256": "dfd19231471ce25d25b82f92dfc4e1bbc2f191005b11c32241a364e9223674b9"
+    },
+    "layers/culture/area-17.geojson": {
+      "features": 1066,
+      "bytes": 543922,
+      "gzip_bytes": 88997,
+      "sha256": "54793d8b878a1fc3e348ce18e3bbe3d5bc6ced6e0d1229d7dd7c911fda206a17",
+      "gzip_sha256": "5b80f05e8d4b5e3a1181af3da18e63c2d5c4f78815ba1e02668d5c718e82ce92"
+    },
+    "layers/culture/area-16.geojson": {
+      "features": 542,
+      "bytes": 275528,
+      "gzip_bytes": 45291,
+      "sha256": "89ac5b264edac9c24d532461f81b5f7cda088a620afbcf69c7ef8757cd59c7ce",
+      "gzip_sha256": "568cb7a8c5bd87dec8da7b9cb8cab6b9ae59229c83dab74c2dcd508c19f9330f"
+    },
+    "layers/culture/area-7.geojson": {
+      "features": 665,
+      "bytes": 323157,
+      "gzip_bytes": 48176,
+      "sha256": "10b356a2b7b4292218018466f695d64f3058400c488fa17912c52bb51bf7f08d",
+      "gzip_sha256": "c636e589e7cb36d87e980d9cf6065f7c6327c2b82d640fbfb196065eba41931d"
+    },
+    "layers/culture/area-6.geojson": {
+      "features": 513,
+      "bytes": 206207,
+      "gzip_bytes": 29421,
+      "sha256": "6a8d4e3e2517c8c118dc24e853019dbbc7672b34d0fa6f5691d2d125f53a1d3e",
+      "gzip_sha256": "938be4fc1f0fe0ef06f9c5c34f77806d769823ac6966f15278265378096e9c5c"
+    },
+    "layers/culture/area-1.geojson": {
+      "features": 104,
+      "bytes": 61503,
+      "gzip_bytes": 11324,
+      "sha256": "ab8b4f64bc58830ae07a40f967fdd88a93dfa7c255f9eb483eef7846158f570a",
+      "gzip_sha256": "c30a9c7c09dbfebfde985842493cc5576d471634c10ed0f2c8702a399bef8d65"
+    },
+    "layers/culture/area-9.geojson": {
+      "features": 692,
+      "bytes": 290086,
+      "gzip_bytes": 42063,
+      "sha256": "2f29b1a3d6c8923af43ac012f26f727359fc10cad9a42792c666f5350551814c",
+      "gzip_sha256": "b9b07fd1138f9699f45b2c18abf5d5ccd1648c4e8bf0420edc8c2cb7872238b0"
+    },
+    "layers/culture/area-4.geojson": {
+      "features": 127,
+      "bytes": 82552,
+      "gzip_bytes": 13428,
+      "sha256": "d96fd14cd25d3bfc060105fae627ffe54ffd35661f863d92c5c72093da294c8c",
+      "gzip_sha256": "50f3305fdb0d53a2c5550fcfcdc7d026cbd5f9defb909cb3a545e13c40d0e2ca"
+    },
+    "layers/culture/area-11.geojson": {
+      "features": 397,
+      "bytes": 195806,
+      "gzip_bytes": 30567,
+      "sha256": "35ae404f6e9003d109eb7eea298b2b817be3b7aeb0a6cf4760c8a486e4d85993",
+      "gzip_sha256": "93b2cd813c724f7549975755b4eab98895823d5e05cb17e7a4fc78ff0d3ea7e6"
+    },
+    "layers/culture/area-3.geojson": {
+      "features": 25,
+      "bytes": 15254,
+      "gzip_bytes": 2840,
+      "sha256": "8d27ab01691f17d464d473a9b206a3cfb1c4591f9bd6c25750e4b3af9253ee40",
+      "gzip_sha256": "eac881298ae5d6c0ff800b70c3f3a8efe04b1a0df2794f7cb020fc73f36f7a4c"
+    },
+    "layers/culture/area-5.geojson": {
+      "features": 1,
+      "bytes": 291,
+      "gzip_bytes": 204,
+      "sha256": "463f41293c04cad2197a0e2b3cab42f0934bc5fadaf926d3b4c6217ac3b29e36",
+      "gzip_sha256": "9c7ef529d49e9e98177629a8d409a80e8aa66e84722830f60dabc25ba35fec85"
+    },
+    "layers/protected/area-9.geojson": {
+      "features": 9,
+      "bytes": 63787,
+      "gzip_bytes": 20453,
+      "sha256": "6cb38e24ad72fe0023dcf407dd2713d3bf18ce453a65eb1c0202512e27af8447",
+      "gzip_sha256": "eaa7c8f4253b9599eff02bd3e3f68fa26aba594ca98d99c3974f976d571befe6"
+    },
+    "layers/protected/area-10.geojson": {
+      "features": 95,
+      "bytes": 744844,
+      "gzip_bytes": 225321,
+      "sha256": "0a43d71711b683534f8a301770110ae7aee5a229f35f203abc7aa6c9bc2af8d2",
+      "gzip_sha256": "7430c27e0739ee4d2a9c811348a03c05587e54adc2f53a82af4cd8292127dd9d"
+    },
+    "layers/protected/area-1.geojson": {
+      "features": 11,
+      "bytes": 213430,
+      "gzip_bytes": 70172,
+      "sha256": "14268867fdbb4ae1d5cabf8910b8371ae5fe299d0e1c3a9273b813351d1757fe",
+      "gzip_sha256": "423471adbfd0fc508d08e16263a6286edbaf6d5127b2d6403986ab0ad472ee79"
+    },
+    "layers/protected/area-17.geojson": {
+      "features": 110,
+      "bytes": 765373,
+      "gzip_bytes": 230039,
+      "sha256": "f5a7ffcc0a9629efe8424474aa09d8e37b72e7fb4d87d2dd1395d0da6abdc65e",
+      "gzip_sha256": "3e3091d22c61119f5bce45ad8c406dd8281adeb1cdd9eb2d01b0f648e0ece58e"
+    },
+    "layers/protected/area-13.geojson": {
+      "features": 95,
+      "bytes": 559201,
+      "gzip_bytes": 167133,
+      "sha256": "4af8b5d2c113ab861b7d529f20b8ba5743a35f7d2febb35bdfd44a0f751fd0eb",
+      "gzip_sha256": "20f184b61f2e03bd572aae1ac6387dfe72816b4871e7b5929e0cf65caf7222f9"
+    },
+    "layers/protected/area-4.geojson": {
+      "features": 10,
+      "bytes": 227746,
+      "gzip_bytes": 76064,
+      "sha256": "92bbcaab0326deb5a0f0984a9fb68efdcc7f9166d181f5289596657d8264eeb2",
+      "gzip_sha256": "14dc8c5f9f592d70b30356bb775c9e5095e563b259405cad1ada238affbf0769"
+    },
+    "layers/protected/area-7.geojson": {
+      "features": 31,
+      "bytes": 390371,
+      "gzip_bytes": 128662,
+      "sha256": "84d6b3f1243de2c0259c46661d670b67d3a2c263808ccbe764ceb4518b583463",
+      "gzip_sha256": "1a1ee440216da4c727315473d9fa71f4f66405df36d7a939664aed45d91cd350"
+    },
+    "layers/protected/area-6.geojson": {
+      "features": 15,
+      "bytes": 97145,
+      "gzip_bytes": 29344,
+      "sha256": "0621b6bb8fc9a20c2a05a0385c321ad494232e9f3f251a7336bea0cd60389555",
+      "gzip_sha256": "6e99752013bba053bea09fc6c0e44a3df2d0ac8ba2f57ea81f5598a12a2e7a56"
+    },
+    "layers/protected/area-5.geojson": {
+      "features": 1,
+      "bytes": 27278,
+      "gzip_bytes": 8943,
+      "sha256": "39ce45cf1501640a3c2242985ec672662a929030f464594a7576ca0842d4f108",
+      "gzip_sha256": "78f321769354a6f213de011d0df55ba39cf6120a46b2201d92c45a361fabafe7"
+    },
+    "layers/protected/area-8.geojson": {
+      "features": 8,
+      "bytes": 163502,
+      "gzip_bytes": 53945,
+      "sha256": "f93bed7445a094abaee8387d664e5d964655d6d7e35d51f78527385aeea62306",
+      "gzip_sha256": "a33c14778d16e92fd4ac4bf98c0822986c7879d976f06978177f55f22f64657c"
+    },
+    "layers/protected/area-16.geojson": {
+      "features": 35,
+      "bytes": 238525,
+      "gzip_bytes": 70284,
+      "sha256": "b8e6008824653d9b27366635c722185b7a4034c1cab916b61ff2a6dfb0413932",
+      "gzip_sha256": "57c58c86ffb1f4c51bd2bd894b0929bad32024acbfb301473824e03449656807"
+    },
+    "layers/protected/area-14.geojson": {
+      "features": 67,
+      "bytes": 649290,
+      "gzip_bytes": 199265,
+      "sha256": "a060d8dba50736a3b0833fa94fa7a43fc7ebe207086a90561046c4bf21eaec2b",
+      "gzip_sha256": "d5f4536dd6d1b3d1fc0f0f638f91ef6d7d3baa318ea7cec8c999eed939ea07e9"
+    },
+    "layers/protected/area-11.geojson": {
+      "features": 20,
+      "bytes": 376874,
+      "gzip_bytes": 122870,
+      "sha256": "af1270df2a884e70692848f9c7b41992533967dc963e1aafa632197ce43288f6",
+      "gzip_sha256": "ef5ef3a376a2f29ab04649c726e09ebafc000b8a2d05ee97b6d3e03105096a9d"
+    },
+    "layers/protected/area-0.geojson": {
+      "features": 1,
+      "bytes": 22042,
+      "gzip_bytes": 7931,
+      "sha256": "43f4a1dcbad8402f5dc84282b1083bca5d1ac115981a85497bdfd2a4054594c7",
+      "gzip_sha256": "cdf92f81fcffeedd6785069fd9e16293349256d344df48950400ef5d34b8c521"
+    },
+    "layers/protected/area-3.geojson": {
+      "features": 1,
+      "bytes": 69772,
+      "gzip_bytes": 23830,
+      "sha256": "a8e5ce3ff0dff714d1c559aefe55ad39bf1701cc0a006a8ab2fed0ab0d64412e",
+      "gzip_sha256": "e9bf21f3d434de456320df852001f67be6c02496cbdeccdb8c5100ed5731e080"
+    },
+    "layers/training-area/area-9.geojson": {
+      "features": 5,
+      "bytes": 17452,
+      "gzip_bytes": 5858,
+      "sha256": "e25cd3841945b8561f6a47c8c4fb47600cd7a38ccb4f4f23d3020b28aaf7218d",
+      "gzip_sha256": "5f34f5e503ffb3203b89a69fde87391ed2efc2490705fecbe93872a2ce86f7b9"
+    },
+    "layers/training-area/area-1.geojson": {
+      "features": 9,
+      "bytes": 100840,
+      "gzip_bytes": 34579,
+      "sha256": "34644ece404ea44e09e697bc938ad5dd246f9a88554e81df5593f3b77d18ecb4",
+      "gzip_sha256": "e5d761b109c9d3dd65cc8d62d6ce9d2a565ada1c9bf20b78a8cff9b3c24455f1"
+    },
+    "layers/training-area/area-4.geojson": {
+      "features": 12,
+      "bytes": 129889,
+      "gzip_bytes": 44721,
+      "sha256": "865d88a21d89d9295c1a1c578b54a9ffa2ae2543307748d32e32db0438dda7bb",
+      "gzip_sha256": "48434014621b3560252e8c0ccc5574fa699a1d19032c864a1ff91b1b5f5aa1ae"
+    },
+    "layers/training-area/area-10.geojson": {
+      "features": 17,
+      "bytes": 70762,
+      "gzip_bytes": 22163,
+      "sha256": "bc0e94b83778b1643a8fcbe5c2abcf9a9f0f9ede1e96786606210e8a4e7271ab",
+      "gzip_sha256": "72de9d271cf2fcfa14d9e124540479ffeea6c3bfa074410effb1c35b8019a2af"
+    },
+    "layers/training-area/area-7.geojson": {
+      "features": 25,
+      "bytes": 122901,
+      "gzip_bytes": 40983,
+      "sha256": "6a5b84711100591e7b3fcdaface49a9a1f721a0fbb7c871539e841fc227b1143",
+      "gzip_sha256": "4bd8edc3f6f82aa788c63f704e36198150588c9182cca20e7bdc8ebd8872d28a"
+    },
+    "layers/training-area/area-14.geojson": {
+      "features": 8,
+      "bytes": 48567,
+      "gzip_bytes": 16130,
+      "sha256": "90856db670ccf25a8b9bd6f26e31d114568748c3915013323cf6d7d387008406",
+      "gzip_sha256": "b8a3c9cdbba0aa817824e316ecdb697cfdbf208c52857d433a04c0014d5c2f9c"
+    },
+    "layers/training-area/area-13.geojson": {
+      "features": 5,
+      "bytes": 26843,
+      "gzip_bytes": 8575,
+      "sha256": "12d432428aca72c9b464ea5066b0b69dcccf719f057b86f53ce763759b2e616c",
+      "gzip_sha256": "33d68e40ea091d5ec15db2177e96666b92163c11c9bcdea80310d055f3174803"
+    },
+    "layers/training-area/area-17.geojson": {
+      "features": 20,
+      "bytes": 67488,
+      "gzip_bytes": 21698,
+      "sha256": "f2b9bef62689ed0ce4374ec3a2abf997a7e0cde14e710481ea69fcb0d52cfc88",
+      "gzip_sha256": "98c0aef1dff702ed583b12c2d69ebcc6d0b49d3c004b10ed2f2bbf1a32d09f5f"
+    },
+    "layers/training-area/area-11.geojson": {
+      "features": 29,
+      "bytes": 85037,
+      "gzip_bytes": 25019,
+      "sha256": "4061810152773223976622b0558923884dbe86f93d59badde0bfe89829195e64",
+      "gzip_sha256": "f37f68b2e7b414f30539f00acd8ab2c7804a03478c97cb8c3efc718e8f91c665"
+    },
+    "layers/training-area/area-3.geojson": {
+      "features": 3,
+      "bytes": 92759,
+      "gzip_bytes": 32311,
+      "sha256": "5bdaf412585f7540e9e9b4e089086a9791187e5e0a7e55ac1f91b0d7384fb1e3",
+      "gzip_sha256": "02e1e645a932b5886ca939ae3fb3aea10685a09ef18ae99fb197a9394ea897ab"
+    },
+    "layers/training-area/area-6.geojson": {
+      "features": 7,
+      "bytes": 95835,
+      "gzip_bytes": 33391,
+      "sha256": "9de8829960fda34ae0cbbcff50e28eb77d7ef092df5bd1f6ff3761b1f6e6a733",
+      "gzip_sha256": "e21dc7e8820dacc63522cecbe54260b14ed432124dd4bc356a4ae74727371595"
+    },
+    "layers/training-area/area-16.geojson": {
+      "features": 3,
+      "bytes": 9208,
+      "gzip_bytes": 2865,
+      "sha256": "5438a9d5aa73ea075ad59bef12b7b80099a4f2eb8a69a3d1c48d188ae10f2c67",
+      "gzip_sha256": "dbeba1af3944b29d261ed4f88f6629026c1ad309790efffc3a271a1c03968fff"
+    },
+    "layers/training-area/area-8.geojson": {
+      "features": 4,
+      "bytes": 10968,
+      "gzip_bytes": 3756,
+      "sha256": "6ca9ef4058f3e75adb9359a7e9913e1adbc5cd6e3d9f4c9c0a8eb539a639b42f",
+      "gzip_sha256": "eb0c5d8875ea896f94cb0a001cd0aac8c472b3407d2f9f97046dda7f464b328f"
+    },
+    "layers/area-names/area-10.geojson": {
+      "features": 1348,
+      "bytes": 5514932,
+      "gzip_bytes": 1600226,
+      "sha256": "21ab6c5bfad60b99a72383b295e274ca7fc530af698ee1ca000270df124ae6b2",
+      "gzip_sha256": "39b369d60058d9c66a869e468eaf364eff0b3aa715cc891ffa1793ddcc6ce686"
+    },
+    "layers/area-names/area-14.geojson": {
+      "features": 146,
+      "bytes": 1788008,
+      "gzip_bytes": 546904,
+      "sha256": "fc8aaebb9d19eba2d8a9f170acc451496c8d5f0f56eea6025c011bfe34132dc2",
+      "gzip_sha256": "245ea92ab4b51915d1c61d25450bc24ca64dbb8f877bd05f4e938e4e8352f433"
+    },
+    "layers/area-names/area-17.geojson": {
+      "features": 250,
+      "bytes": 2137179,
+      "gzip_bytes": 647381,
+      "sha256": "24caec2945995d3c6970bf2b0663f5e8a06c3478c5ac91e7d248cc011048a68c",
+      "gzip_sha256": "c67b13067fdf56785ff962d71d6bb4efc9f6c4bce4f9ac85eb3681704b4a6edc"
+    },
+    "layers/area-names/area-13.geojson": {
+      "features": 761,
+      "bytes": 2554477,
+      "gzip_bytes": 750087,
+      "sha256": "a5dd71adbfd9eb6c537a57814215e956b2424fc1cdb3d6ab25b299d0d6476161",
+      "gzip_sha256": "2c94c95d4f7b5b1d113056e45a789d51f403dd3e559daa5f27c274fde7a81db6"
+    },
+    "layers/area-names/area-16.geojson": {
+      "features": 169,
+      "bytes": 1204223,
+      "gzip_bytes": 359822,
+      "sha256": "43a81f48445fde1aab0c873979940e235aaf4edb9df378e6d94b38c8a1df6206",
+      "gzip_sha256": "8fb0cbf4d26f90c671db13f0f2f0080d2037f9e7bb1faa0085d38746b341fbe8"
+    },
+    "layers/area-names/area-7.geojson": {
+      "features": 169,
+      "bytes": 2364623,
+      "gzip_bytes": 709578,
+      "sha256": "20919ce698fd57a6e971d740f76e7d29f567f650b994056c2f9b585a569882f5",
+      "gzip_sha256": "d6bdc9af1ab53faa47dcbe868ae627d22e9bb931ceca08c473162895120c72f6"
+    },
+    "layers/area-names/area-9.geojson": {
+      "features": 93,
+      "bytes": 1085335,
+      "gzip_bytes": 323377,
+      "sha256": "c9492cdd8608185b0cd86b27c536235f251e011c5d0bf11499eeb3f49964aa16",
+      "gzip_sha256": "f14abadd4e8f26101a6efba2594e96ea974d347afa409c2720a9e3d9669d10da"
+    },
+    "layers/area-names/area-6.geojson": {
+      "features": 69,
+      "bytes": 1446179,
+      "gzip_bytes": 430088,
+      "sha256": "535cc0c18bfc0fece473520a55c253a8cfa1b6f56e930ff1911760f6952b2903",
+      "gzip_sha256": "63b42051a4580e06296fda78fb28873343418f8ef6b171bf43950132dcb32a6b"
+    },
+    "layers/area-names/area-1.geojson": {
+      "features": 29,
+      "bytes": 248718,
+      "gzip_bytes": 79902,
+      "sha256": "572fb4c7d1157f14d0d3f39939caed40b1cdc85a6c015b51604316ea4566639f",
+      "gzip_sha256": "8271eb6561f427d3f875cb9a7fd4122ca30d566e809120ccedc684d815dd004f"
+    },
+    "layers/area-names/area-11.geojson": {
+      "features": 39,
+      "bytes": 451159,
+      "gzip_bytes": 143192,
+      "sha256": "f73954cdcbd108d6aaa029885950939cea4f7c62d6d80748cdc395d6c9df5d3f",
+      "gzip_sha256": "acd57fc6f24ced247bb5d095a5e33f222bb003066509c85a71130a0ee8cc8635"
+    },
+    "layers/area-names/area-4.geojson": {
+      "features": 15,
+      "bytes": 279899,
+      "gzip_bytes": 90974,
+      "sha256": "799a39a60e9ff70b48accb61c1e6e41f99a39829480ab7e9783cb7bda686e5e3",
+      "gzip_sha256": "0518a8a192d11b3918b05c571697f3fea0d4cdf911d932bac49515e4d56808ab"
+    },
+    "layers/area-names/area-5.geojson": {
+      "features": 1,
+      "bytes": 27280,
+      "gzip_bytes": 8946,
+      "sha256": "31e2862717d293b26a77bba25f87bc5a1ca7115fd6131fc839d4fea7a753cbef",
+      "gzip_sha256": "6cb3b4909339ca51b7069a89e59ece539d124f717dd9f2abe0f86308bb43538a"
+    },
+    "layers/area-names/area-8.geojson": {
+      "features": 9,
+      "bytes": 165143,
+      "gzip_bytes": 54418,
+      "sha256": "e10165f3aac9d9ca1d9a3e5d83c7160d9d8ef3a895057b9ed7e4ffe5942cab4e",
+      "gzip_sha256": "6fd9e8a3774e70f8e3752d4cae82ad7da63b4ee4fab2b3490938e2359350b81c"
+    },
+    "layers/area-names/area-0.geojson": {
+      "features": 1,
+      "bytes": 22044,
+      "gzip_bytes": 7940,
+      "sha256": "0b5316428e8e805644ae89c2683cb2f93598ee6220d5a5e7cc7fa0ca17dc4557",
+      "gzip_sha256": "e02d23a698550d08a2f534055ca9fb77f59e20df251612fedaf11e6cb2a112c6"
+    },
+    "layers/area-names/area-3.geojson": {
+      "features": 1,
+      "bytes": 69774,
+      "gzip_bytes": 23834,
+      "sha256": "1d90a83d464fef20bc48c72dfc04cc0a347ee4ec7f256fc60360acf470c83b7c",
+      "gzip_sha256": "0f001c7edaa8bf03713246976bda382cc30fa3af3581153d7047509ef31095a0"
+    },
+    "layers/landmarks/area-10.geojson": {
+      "features": 609,
+      "bytes": 286926,
+      "gzip_bytes": 48328,
+      "sha256": "dd6eac83c37f2dc83ea6da3e902c21fdce0ef7d8a1a487400e735172c21ee413",
+      "gzip_sha256": "320e6f15d8f708b31130e9face0cb07170c0062c4cf86aef13a56092cbe9b9f6"
+    },
+    "layers/landmarks/area-17.geojson": {
+      "features": 283,
+      "bytes": 155738,
+      "gzip_bytes": 27397,
+      "sha256": "5de940e78993256571908b6be428c6a5332763dfe10530656d4d35a173f51fe1",
+      "gzip_sha256": "92fc50824368972fcf49d4a56fb90074519835f44b1d1557a57df284948a1769"
+    },
+    "layers/landmarks/area-4.geojson": {
+      "features": 499,
+      "bytes": 403973,
+      "gzip_bytes": 98890,
+      "sha256": "a42f72319738d7e885402c30d039356b22e3b06c678233ad7cfb788debc9c119",
+      "gzip_sha256": "acc6b3bd4bb58d6e43173810286a866819e0d4c25f9fe23214a2cc7dc51cbf3a"
+    },
+    "layers/landmarks/area-7.geojson": {
+      "features": 331,
+      "bytes": 220925,
+      "gzip_bytes": 48856,
+      "sha256": "80f65c7ce8cb7b6a3d0fbee19af1d4939c010b45f255d97037cfd09b5a33f1a8",
+      "gzip_sha256": "6626e657d65836c504d473258f64df3aa5a74e09e090d6d3b176f1af416e84a3"
+    },
+    "layers/landmarks/area-1.geojson": {
+      "features": 124,
+      "bytes": 108276,
+      "gzip_bytes": 27301,
+      "sha256": "a681a54202be01c28feb82086ab53e7ac8f281e71a624d5c603becbdc58e9e15",
+      "gzip_sha256": "b48e13e7da0f5a96ea5873124acc0f6042824ea7e1d27cc960b961c116169c32"
+    },
+    "layers/landmarks/area-16.geojson": {
+      "features": 133,
+      "bytes": 61453,
+      "gzip_bytes": 9966,
+      "sha256": "c5831f52a9ce4a5c767aa2de7f2aef92edb5e66da7e4dea1f2623c8130a5294d",
+      "gzip_sha256": "a878f7906e61460284d5e4af6f1f7a670ecbf283013984d956f8d088aef42fdb"
+    },
+    "layers/landmarks/area-14.geojson": {
+      "features": 112,
+      "bytes": 57462,
+      "gzip_bytes": 10606,
+      "sha256": "fe39b71c32bdb733cb4f3a9b1170514d70d93a4b98e5e26d703f3de55cf82b34",
+      "gzip_sha256": "065b3b943aef31878850ca9be8e5d046097e6721bbedba18028e651d9a4da16f"
+    },
+    "layers/landmarks/area-3.geojson": {
+      "features": 57,
+      "bytes": 57094,
+      "gzip_bytes": 15702,
+      "sha256": "4452391dcbb5031321736269496f6807a048f72e2fa57a64abb82360d7ac1965",
+      "gzip_sha256": "65b74fd5e581ea1bdce07ed31bc6d02bb1f1deb389264d78b76442d2ba7e5918"
+    },
+    "layers/landmarks/area-6.geojson": {
+      "features": 36,
+      "bytes": 22458,
+      "gzip_bytes": 5217,
+      "sha256": "e119047c9970d7ff6407a5dc0e5e28aaea2127cfcc2622eb5f038a22554aafff",
+      "gzip_sha256": "48b512451db185d8473c6d415a8cef41f3a62c66124a190907475a49a242e40a"
+    },
+    "layers/landmarks/area-8.geojson": {
+      "features": 139,
+      "bytes": 113068,
+      "gzip_bytes": 28191,
+      "sha256": "c22f817ae352b68075865e895d561142b21f6fcded1c93590fc5fe479f7f7c05",
+      "gzip_sha256": "70a5d8577311b1a6bf08ea0a4fd70cf987e9608e8e9aa539ccaa558704d808e7"
+    },
+    "layers/landmarks/area-13.geojson": {
+      "features": 258,
+      "bytes": 128241,
+      "gzip_bytes": 23490,
+      "sha256": "10224d9cb84a06929cab2cd3c8770e9bc491e51059dd23a06ae409cc09240394",
+      "gzip_sha256": "7324183e36d9601c8c2a4072dc54da7d635db27d2ccc8683dc4c583968ce90d5"
+    },
+    "layers/landmarks/area-11.geojson": {
+      "features": 190,
+      "bytes": 132375,
+      "gzip_bytes": 30859,
+      "sha256": "8456dbeb1260220c9ff4adbbb5c63120d8decd2c1852ba383502401710edebb5",
+      "gzip_sha256": "ef98fa655285a09b1dfeb483aec03bd9534690aaeeb8cb1eb65188a997e370d1"
+    },
+    "layers/landmarks/area-5.geojson": {
+      "features": 1,
+      "bytes": 596,
+      "gzip_bytes": 324,
+      "sha256": "d747bfd593fac874c4e9260aea47fe1af6284a43ea21ef179d99325f489f4d9f",
+      "gzip_sha256": "98a05b4a9a4072871204e13da5ffc21734b9dd9937afcf38ca5db0d58ae9ae57"
+    },
+    "layers/landmarks/area-9.geojson": {
+      "features": 10,
+      "bytes": 3926,
+      "gzip_bytes": 1078,
+      "sha256": "7ca1d85ef7515125d45373efa0a0cc19601340e1ba0fd5461a434dfe463d1066",
+      "gzip_sha256": "cf7ad3451c1f875d298cf4a6ab8172ecd6b9b07501096b4eb53759077c069541"
+    },
+    "layers/landmarks/area-0.geojson": {
+      "features": 1,
+      "bytes": 25975,
+      "gzip_bytes": 8622,
+      "sha256": "903320a2998732e4f69b512884c4c95b284a4bd544ffc4091d6c617069226c24",
+      "gzip_sha256": "340bb5edd9239f78f17e3b5f47051f1770b67a57439bbcec925c1ee33f84bf71"
+    },
+    "layers/water-towers/area-10.geojson": {
+      "features": 97,
+      "bytes": 32759,
+      "gzip_bytes": 4653,
+      "sha256": "54ab0c757d6400dae7a4583bbdb1f7d7473aaa510e953b12e52347b0b28118a9",
+      "gzip_sha256": "fe43589003edd0b6dc2676598eba4f01a14a1d72661f4ddfa3f1ee2a77488e03"
+    },
+    "layers/water-towers/area-13.geojson": {
+      "features": 91,
+      "bytes": 29195,
+      "gzip_bytes": 4059,
+      "sha256": "2798681257040f8928e4d10b869b1ad0aba82291789bd1e95855a674223e8bea",
+      "gzip_sha256": "6f123f4f3c328d531ae5bc89b6257fdf179aab57c1765ebb086aab33c6c79682"
+    },
+    "layers/water-towers/area-14.geojson": {
+      "features": 21,
+      "bytes": 7458,
+      "gzip_bytes": 1434,
+      "sha256": "383fea1fdd350a458b7b2e062a3823494a007e34c0407110f8a96dc1839295d0",
+      "gzip_sha256": "fca688c60f7645640bafdc17b3d185d9b004808a8de13a24eb27dd4b703dde6d"
+    },
+    "layers/water-towers/area-11.geojson": {
+      "features": 5,
+      "bytes": 1597,
+      "gzip_bytes": 448,
+      "sha256": "5243e31bb7198903d5f540fa21100049808e8f447d78876c352ebe8f9d0bb3ec",
+      "gzip_sha256": "a854d795eaf944ae53bd210e245c59ae88c3bfbd8f28c3028c14e52f21db9191"
+    },
+    "layers/water-towers/area-9.geojson": {
+      "features": 9,
+      "bytes": 3413,
+      "gzip_bytes": 758,
+      "sha256": "c34bbf721e531d61056f04f7f6ae08323ec386de218221621bc4a0580860dfca",
+      "gzip_sha256": "d92e553ab97013aea9eaa774364e03da1111e6cbc8cc9cff3486384bc0861998"
+    },
+    "layers/water-towers/area-6.geojson": {
+      "features": 6,
+      "bytes": 2095,
+      "gzip_bytes": 549,
+      "sha256": "7486ed7f97044d3a9f286340743a3a763ecddd6adad6cfd0c7b4951a48ea0e9a",
+      "gzip_sha256": "abd692b87f7b563cfdc1b394f9a7f670d4f9cbdf3b167b1787e56257a1818d80"
+    },
+    "layers/water-towers/area-7.geojson": {
+      "features": 6,
+      "bytes": 2434,
+      "gzip_bytes": 733,
+      "sha256": "bd61ef042c42157baa02919574fbcf74fb5ad2652b8011e4a6b43f005c10060e",
+      "gzip_sha256": "f209fdb4f62475e15720124a0a40896a6d0c49553dcfb3c0805cc366a0344993"
+    },
+    "layers/water-towers/area-17.geojson": {
+      "features": 5,
+      "bytes": 1518,
+      "gzip_bytes": 382,
+      "sha256": "1f2c86f13ceccc3f5c5c872c29e5ba26ff8a4dc9c031069636351f6d93013bd7",
+      "gzip_sha256": "4c5dd234eb187d4b24b82883c833afd443170f7b1ac804601cc103c76c00f488"
+    },
+    "layers/water-towers/area-16.geojson": {
+      "features": 7,
+      "bytes": 3758,
+      "gzip_bytes": 907,
+      "sha256": "0f6d8d7f25db7846a0ef66ff04ee70292a131dcf444ae4a8fbde436de1bd18c8",
+      "gzip_sha256": "d5771d3fd57e93b39bc3fc84572eab5887f2904b0b17a002df82175ed9880641"
+    },
+    "layers/cemeteries/area-10.geojson": {
+      "features": 599,
+      "bytes": 394079,
+      "gzip_bytes": 76535,
+      "sha256": "bf1bd4da1e461716e48d77c6bdc773ae36618adf53f53a959b947ea5935ac04e",
+      "gzip_sha256": "e1514493694602a9db9790eccf9f8f935705488a43ec313334a65b3d77bc2502"
+    },
+    "layers/cemeteries/area-13.geojson": {
+      "features": 381,
+      "bytes": 223964,
+      "gzip_bytes": 42086,
+      "sha256": "082f700eb00767f50795b6ba08c64eb336b8d421067ab6dc2657d784dfdd9bfa",
+      "gzip_sha256": "1de97526129e0b9fb9d5ca6e0a7bd6cf980dbec77e8380ce73ad836602f661a9"
+    },
+    "layers/cemeteries/area-14.geojson": {
+      "features": 175,
+      "bytes": 100411,
+      "gzip_bytes": 18956,
+      "sha256": "08ce6a1725efa441c5e0533934f7e178db1f20f9679bed2da0c72d9d9e144189",
+      "gzip_sha256": "9092cfbfb108128d0ecaa77aa415ef5b913a6079ea64462020c185c12fca2619"
+    },
+    "layers/cemeteries/area-7.geojson": {
+      "features": 68,
+      "bytes": 41194,
+      "gzip_bytes": 8185,
+      "sha256": "158bb13f289c9e657585db696361475f3779dda09dcbf79c4231bbc20aa983a9",
+      "gzip_sha256": "b34d8b90f7a66227ad93972f1cd95a585dba7411d0ce611115f6ae6c9a14f8b9"
+    },
+    "layers/cemeteries/area-11.geojson": {
+      "features": 53,
+      "bytes": 26573,
+      "gzip_bytes": 5361,
+      "sha256": "32476dc75a45393de6319ac70550cce3e37e848e49b44493fac7a4a66633f387",
+      "gzip_sha256": "06e63a9e714592d05bbda5b38ace7396b12848511440971a2d6e51671874bcf6"
+    },
+    "layers/cemeteries/area-9.geojson": {
+      "features": 59,
+      "bytes": 37289,
+      "gzip_bytes": 8313,
+      "sha256": "156e73119290cac19911bb2453cf6771c38339904e0f7200b9cc9adb8dcc40a7",
+      "gzip_sha256": "372593692fc70666aa2757cacc80b82e177571e1a925d79d847f6265f23e0ac4"
+    },
+    "layers/cemeteries/area-16.geojson": {
+      "features": 90,
+      "bytes": 63396,
+      "gzip_bytes": 11577,
+      "sha256": "8a47e793a28e60803d97d64c80a97c1eddda59d7bebb02819f1b784e196e7f70",
+      "gzip_sha256": "08e76338ee0fdb4741c4da4b52c86820b14a9c5c2a2c70d8436408204e769ee8"
+    },
+    "layers/cemeteries/area-17.geojson": {
+      "features": 97,
+      "bytes": 57753,
+      "gzip_bytes": 11043,
+      "sha256": "30be485b0fe1579787f3cdad580ea37cb1adbcf9fcda45624ddd6e2a62d7dbb2",
+      "gzip_sha256": "700fd4c2f0704fdad75aff7bcca8989611a3f9e57d2e724eb35a65881026b623"
+    },
+    "layers/cemeteries/area-6.geojson": {
+      "features": 40,
+      "bytes": 23913,
+      "gzip_bytes": 5322,
+      "sha256": "48ac1d0d64d3cdfc5b3c276bab9ef633e82a316a50ace7dcfc0107c0080d2b52",
+      "gzip_sha256": "67959aec9beaf5e7eadaf999be8fac9ab755dd5c18b7e402ec803ef4ac1fbc0a"
+    },
+    "layers/cemeteries/area-1.geojson": {
+      "features": 4,
+      "bytes": 2858,
+      "gzip_bytes": 967,
+      "sha256": "b5b68360e0c008de0c0765dfdb42a39841e8a8c8769bc7364942bfc543119a01",
+      "gzip_sha256": "9d4ef0424707d294e36894de0e93cc9d0b044fc3e8f969b1a774518c13caf449"
+    },
+    "layers/cemeteries/area-4.geojson": {
+      "features": 4,
+      "bytes": 2159,
+      "gzip_bytes": 736,
+      "sha256": "f189b584e490abc630aa5a5d25cc8aa857c6664c5c098cc864470c661b1d0170",
+      "gzip_sha256": "40ed9c4c0b57e2bdf2fa12e30957755a91de155545d22e99d93c3539d3f58414"
+    },
+    "layers/cemeteries/area-8.geojson": {
+      "features": 1,
+      "bytes": 389,
+      "gzip_bytes": 255,
+      "sha256": "151a81ae0f70f136a9b55f63f5e40dc73110104313bbdc3be0bfa2956f6e50a1",
+      "gzip_sha256": "a1e86b6c297d401f587092cfb6747f44f81e93aa3d31175c2288355f6fdbd69e"
+    },
+    "layers/cycling/area-10.geojson": {
+      "features": 277,
+      "bytes": 451965,
+      "gzip_bytes": 47923,
+      "sha256": "b1223746f75955084f2e4d63358aa8d2240b14176171904deda2da0a9739f733",
+      "gzip_sha256": "297e6445c93ef8c1b50ba8d746b70844c160690a08d88c0b681ee6bab1af4985"
+    },
+    "layers/cycling/area-13.geojson": {
+      "features": 77,
+      "bytes": 123760,
+      "gzip_bytes": 14736,
+      "sha256": "37d9976323b1aefa9e1549812ad78403c5db37d0ed7645af94aadc68a46aec4d",
+      "gzip_sha256": "a579b1026ed6c1a9123199d1f3a1c4464d0495da68e58bcf6483b03ac6ede49b"
+    },
+    "layers/cycling/area-7.geojson": {
+      "features": 48,
+      "bytes": 82090,
+      "gzip_bytes": 13459,
+      "sha256": "1556f2eb863e10791822fc7547f0889b23948fb6de571ba966c321c5f20215fb",
+      "gzip_sha256": "9cd205edec75664f6cdbd406a0430d7a6f1da1ffdfdc5732cb7047db1b85d7c4"
+    },
+    "layers/cycling/area-11.geojson": {
+      "features": 23,
+      "bytes": 21710,
+      "gzip_bytes": 3826,
+      "sha256": "438c4f6f3b6efc5d179067b7e6cea2f6043b8d149d698756889af125ef6d1961",
+      "gzip_sha256": "538b72e8781de68ac68d36560445b54061f3bec42ad59ada32fcd3c351cca4f2"
+    },
+    "layers/cycling/area-17.geojson": {
+      "features": 43,
+      "bytes": 83628,
+      "gzip_bytes": 8715,
+      "sha256": "344b02d3f62df4c65443c87946e235f6a3c4fd0fec4333753f0bbc52ffa6a6c2",
+      "gzip_sha256": "201f412efa62d1462cbf8a2226b4fbccb4d7ac242be9b85b1c0dea9896003472"
+    },
+    "layers/cycling/area-14.geojson": {
+      "features": 31,
+      "bytes": 71294,
+      "gzip_bytes": 6723,
+      "sha256": "a2f669390bdee3da5baadafec0c84e85dc55a908abd316f0791f1a15bc7f5d96",
+      "gzip_sha256": "57beac5bc79694e8b1392dd7c9c818377e7c76587a504d39d827831f1fdd3b9a"
+    },
+    "layers/cycling/area-8.geojson": {
+      "features": 11,
+      "bytes": 18816,
+      "gzip_bytes": 4325,
+      "sha256": "d86f853d3803bebcb554246e1c5301cb82b08945952988ffd10826f65a7c0ca9",
+      "gzip_sha256": "6a94f3fb691545b05a3d3de8a5f0bcf86c46c2660bf0be646e21439fc5d76507"
+    },
+    "layers/cycling/area-5.geojson": {
+      "features": 2,
+      "bytes": 1605,
+      "gzip_bytes": 522,
+      "sha256": "9a79bea615d38e52f2e8b5b4b19fcd0c0b7d408d5b36eb38f91bc0f35488ad6b",
+      "gzip_sha256": "e8dee35632becacdb8369090645d4b271ff5188178b6c8a33cc20ba2db980758"
+    },
+    "layers/cycling/area-1.geojson": {
+      "features": 16,
+      "bytes": 33467,
+      "gzip_bytes": 4767,
+      "sha256": "9d3abbee5a9c6df55d37230fb73821a7aa9cb0fcce91e3c4b6ae2c497c316f25",
+      "gzip_sha256": "292efb5f048e6e0b1e2b040281eabc050f677ee8b2cce5f0b8d1a5eecedc3259"
+    },
+    "layers/cycling/area-4.geojson": {
+      "features": 5,
+      "bytes": 9784,
+      "gzip_bytes": 1783,
+      "sha256": "2dc94f557f7f30f2e8bacfaae133e915728d1bf208a85d4d9fe9636af0444dfe",
+      "gzip_sha256": "7d80abc1de3ed508bfcd7ffa4d1d786156c8679dd8d033bd7c8267d192448ec8"
+    },
+    "layers/cycling/area-16.geojson": {
+      "features": 7,
+      "bytes": 8702,
+      "gzip_bytes": 1211,
+      "sha256": "76eb4a2bfa98cbe1054bc82c3b20da5e8ff906f8b529de26694e24fc1475e5dc",
+      "gzip_sha256": "cb3a81594e9b1ed03a34d658a3cf78a4aa248ffb6c7e71fb8a582a9cf2034559"
+    },
+    "layers/cycling/area-6.geojson": {
+      "features": 2,
+      "bytes": 4458,
+      "gzip_bytes": 1344,
+      "sha256": "eb96242f48a4f25b7d9501d3d3f748c0dc9880073fd53341bf48fe5b93f59285",
+      "gzip_sha256": "d52eab8547857d4b4676a99d2b79a5edf874c361a99bf0be3bb897fc4da1b9f9"
+    },
+    "layers/hiking/area-10.geojson": {
+      "features": 4150,
+      "bytes": 5130718,
+      "gzip_bytes": 670805,
+      "sha256": "e580d2ea5bbf8f6ffe6d90c088cd8e1b73b2b40f2378787a76d87fc56ee68028",
+      "gzip_sha256": "89230e230a20d643be51aabbb30d8e2e78d5814c589d356ef6459bc21da8e6de"
+    },
+    "layers/hiking/area-14.geojson": {
+      "features": 1912,
+      "bytes": 2628594,
+      "gzip_bytes": 304150,
+      "sha256": "63cbf338352e886234527e1ec825d20ad8ad88f5b05c06ddce42682d721b6141",
+      "gzip_sha256": "c1ec081428f4bb068741a168f3b237ce2173ae335ae2ba70801bc39e611a69b3"
+    },
+    "layers/hiking/area-13.geojson": {
+      "features": 3841,
+      "bytes": 4612225,
+      "gzip_bytes": 562649,
+      "sha256": "e9778b84622d8f594f9726c78b88174da77cf794e9b9a742d3caa7a991b564a8",
+      "gzip_sha256": "e7515634c1163545b2af88a9606e364022249933f29643a301ecfe530ea87af6"
+    },
+    "layers/hiking/area-17.geojson": {
+      "features": 2575,
+      "bytes": 3451769,
+      "gzip_bytes": 466336,
+      "sha256": "a8d424c397cd1d8201a325299d1d6b4effe881232889516ada9de4331f014bd7",
+      "gzip_sha256": "38333d8846d4c15d6e6558a76010c2c00198ddf2ceecb74944f681d68838724d"
+    },
+    "layers/hiking/area-16.geojson": {
+      "features": 1051,
+      "bytes": 1227007,
+      "gzip_bytes": 179009,
+      "sha256": "7895e9129229d213ba06c27de93498117e405d418c240150e3f587aecf7e3a91",
+      "gzip_sha256": "8b6219e0932f41724369756500eb6cc1f44c08672230f51348079de3a38f1a2a"
+    },
+    "layers/hiking/area-1.geojson": {
+      "features": 788,
+      "bytes": 1255168,
+      "gzip_bytes": 222727,
+      "sha256": "b4b28f394f8451815e9be1e2dcb3885b103fa8a80a881106f5b8e56a0dc36902",
+      "gzip_sha256": "79224074a7c2cf01c8b6c601ef96fb3ebd7517f8ecbde026096deedc8aa5cb26"
+    },
+    "layers/hiking/area-7.geojson": {
+      "features": 2052,
+      "bytes": 2711615,
+      "gzip_bytes": 440046,
+      "sha256": "e620e36f4c004bd5ddaeb6c5c310f1c4915b30b8828fe449b7fa865391580c12",
+      "gzip_sha256": "6261930846b6227b779f0e1c16099b95ef1ef1a042b32e565e5659610c8ebffa"
+    },
+    "layers/hiking/area-11.geojson": {
+      "features": 461,
+      "bytes": 684835,
+      "gzip_bytes": 169729,
+      "sha256": "77a7d14397c05484b977b79a392966f01b483d60c942c92686433bff71476f8a",
+      "gzip_sha256": "664adbb380ac003aff8ad85ba2aaa4692480182e6f47a200ebd5de412de4400c"
+    },
+    "layers/hiking/area-4.geojson": {
+      "features": 1041,
+      "bytes": 1820079,
+      "gzip_bytes": 333524,
+      "sha256": "1607572cc8b063bdb94f4e987c2bf62f8d4f65b29afcd64dbb7b4200e0295ca4",
+      "gzip_sha256": "8abbac35e87aedb586306aabc573fe87c057349ad5d35de46a07a71b1a8d6131"
+    },
+    "layers/hiking/area-8.geojson": {
+      "features": 805,
+      "bytes": 1120270,
+      "gzip_bytes": 159142,
+      "sha256": "e84ce78c34de816aa6388f2a5b2f93fa7872c31bcd4ff77dad0886385e2ee356",
+      "gzip_sha256": "a33165eaca372a1560adbf57a740ce4c1c5f3d26b76b7e2c739c285d1111e358"
+    },
+    "layers/hiking/area-9.geojson": {
+      "features": 168,
+      "bytes": 226934,
+      "gzip_bytes": 32822,
+      "sha256": "2e3c4e28a25be67e5124634bc2eef75bfbdc946b21218020cf578cc707b04814",
+      "gzip_sha256": "75d157fd9320083ef779e36750e501727c978af75179b13e94a29572c8e17e20"
+    },
+    "layers/hiking/area-3.geojson": {
+      "features": 100,
+      "bytes": 188689,
+      "gzip_bytes": 46854,
+      "sha256": "115f7949aaf458cedd74b941069d1d3f95f9eb6ae6a541088fee7c972429c2dd",
+      "gzip_sha256": "a63d64b0de8b1f234a6ffb371cb9331af5483accc9319978a5252029417e84c2"
+    },
+    "layers/hiking/area-6.geojson": {
+      "features": 403,
+      "bytes": 525188,
+      "gzip_bytes": 95252,
+      "sha256": "5647a5253d71d0dc65e902b7ee60f07b92b77cced4f8a7ba05152a50b56bb29d",
+      "gzip_sha256": "1d58c37ed81847e3421960d4d67c656790ead8a07391eda002dc3226e92f9e29"
+    },
+    "layers/hiking/area-5.geojson": {
+      "features": 2,
+      "bytes": 3657,
+      "gzip_bytes": 1557,
+      "sha256": "386b9341c302129f02f79d0931de38c08dffaaa23c1f913b7ecb50ddd6cf3a04",
+      "gzip_sha256": "3eed76f4460b78bf5c3c2b5c1eab187ddf33c2ad314a6a58cd4400606801c08b"
+    },
+    "layers/mtb/area-14.geojson": {
+      "features": 368,
+      "bytes": 671960,
+      "gzip_bytes": 92459,
+      "sha256": "788bff1e7e9e39a7c0bc9b011515dca0d34240102c1881a307f2437c4e8b93b8",
+      "gzip_sha256": "9b5405b4f9852b2b52670f57c9157ad1b276896ccddb688ed61b62e2036ee8f5"
+    },
+    "layers/mtb/area-4.geojson": {
+      "features": 320,
+      "bytes": 638947,
+      "gzip_bytes": 91531,
+      "sha256": "0890f5bc7f0ac4a3b70b24095dc2913f26f22de4e57d50f1ba58030661d0e097",
+      "gzip_sha256": "2011a2d8621d6ac54894dff371c315df2a4dd4a9aaa90521ce8a4acc13fd75c7"
+    },
+    "layers/mtb/area-1.geojson": {
+      "features": 402,
+      "bytes": 790862,
+      "gzip_bytes": 114559,
+      "sha256": "bde4d1fefa31714b5bf530e23b5c4d0c5347628304a7b6e7576e85f29ab6a5cf",
+      "gzip_sha256": "66d87f34818ee5c06249af0eeb7b9a2763b5416e26ca985786796cabf451e700"
+    },
+    "layers/mtb/area-17.geojson": {
+      "features": 557,
+      "bytes": 1020607,
+      "gzip_bytes": 142237,
+      "sha256": "a17bd34020c4f9589388978c5bee2fdc944d8587b6b91e7c1459adaebf25c3da",
+      "gzip_sha256": "586e3fc3a4a3b7c3236fd5c2a1c3199d6ad24f6807490ae64e25ff2ffadb2057"
+    },
+    "layers/mtb/area-13.geojson": {
+      "features": 1837,
+      "bytes": 2824454,
+      "gzip_bytes": 396866,
+      "sha256": "264b945ae6f18c82d10af47aac98ff9bc168bb120fe25f2839291c5097022cd3",
+      "gzip_sha256": "b13f3b9d5ef1a941feacbb3bebaf12bd7fe1ccfbdebdf4c43e7021510994df7c"
+    },
+    "layers/mtb/area-11.geojson": {
+      "features": 118,
+      "bytes": 204163,
+      "gzip_bytes": 35675,
+      "sha256": "2cd2ce4765ae13f0e4b29873c7519d42c3c02075b476c5ccf75d3a9f13e62561",
+      "gzip_sha256": "ae86dc1d40a19d0f766765411b3f00e14215f153bb79b605d814f1d842c2c123"
+    },
+    "layers/mtb/area-10.geojson": {
+      "features": 1672,
+      "bytes": 2137165,
+      "gzip_bytes": 291360,
+      "sha256": "fe1e6059fb6eacedc33bb4be2b332aaa750b9d0e6887a6bb7a9cc113403303a0",
+      "gzip_sha256": "2e2ff02b7fb3db89c091f6eb620f16d5988bb1a2e69ccd381421879b8285a7b7"
+    },
+    "layers/mtb/area-7.geojson": {
+      "features": 795,
+      "bytes": 1216733,
+      "gzip_bytes": 191537,
+      "sha256": "e68738000752211a9f40da7140fc8ce5aabd4501e385485b6a24c832fd6f892b",
+      "gzip_sha256": "5282759d8f03be3da5cbe3173e1b567a617e0818f3fef5138f3ce5c03e494f2c"
+    },
+    "layers/mtb/area-9.geojson": {
+      "features": 125,
+      "bytes": 288981,
+      "gzip_bytes": 32178,
+      "sha256": "48648176477f7de1d160714440aebb85d2008afb160bf81c5642fbc2f17c6b3a",
+      "gzip_sha256": "a256fb582d6dfbc0da6d1f4782d7c1edddf2e43c37ad0dfce347d98ee67c41fb"
+    },
+    "layers/mtb/area-8.geojson": {
+      "features": 282,
+      "bytes": 574432,
+      "gzip_bytes": 68977,
+      "sha256": "30f2ea3c025c7df6c3bb57531cad487f0ee2f4c55eb2aff5a557efd9a37c75f3",
+      "gzip_sha256": "33f1c7c88ae7eab555192559ed7c4b699ef8ea015024aefa44d87661c1b132fd"
+    },
+    "layers/mtb/area-16.geojson": {
+      "features": 551,
+      "bytes": 894800,
+      "gzip_bytes": 122245,
+      "sha256": "d86e4bf29cb19a63ed031e165b5e4699ccae739b53a61ac761fae56aa6f162e3",
+      "gzip_sha256": "784581ddb6efc715e767d822a65650f8ea554b5fd90217eeacbedde08694c02e"
+    },
+    "layers/mtb/area-3.geojson": {
+      "features": 15,
+      "bytes": 23985,
+      "gzip_bytes": 4944,
+      "sha256": "8ecd231f9286012e64aca3b60a9bb19ecefa637b84d45b6f7ddeaf0a834f2269",
+      "gzip_sha256": "0fb801decea92966397225dbf57a4eac910d746d123a8963b5a644fd07202f49"
+    },
+    "layers/mtb/area-6.geojson": {
+      "features": 279,
+      "bytes": 515595,
+      "gzip_bytes": 75693,
+      "sha256": "375f04711d3ac1814d8e805869b6074ce505a59781a73a4b5458bfc339c4533e",
+      "gzip_sha256": "a61e1799c24c806e4e309e5e54a9a7afa6a481afc2a96d16a2bdc2049844a39c"
+    }
+  },
+  "source": {
+    "file": "israel-and-palestine-261226.osm.pbf",
+    "bytes": 123100844,
+    "sha256": "de3b964ee242c6ff64fbe9928f00c6146d8b401dc92c9755197ef21f4ccb7f4e",
+    "timestamp": "2026-12-26T21:21:21Z",
+    "generator": "osmium/1.16.0",
+    "attribution": "© OpenStreetMap contributors, ODbL 1.0"
+  },
+  "extraction_report_sha256": "f4f3bb215b7e1155f9c880d5f230fca992f9d28ae25ca8586df61a03623fe26c",
+  "issues": {
+    "nested_route_member": 35,
+    "no_direct_ways": 5,
+    "geometry_error": 2,
+    "unassembled_area": 3
+  },
+  "component": "layers",
+  "format": "experimental-store-gzip-1",
+  "packs": [
+    {
+      "bytes": 9001882,
+      "entries": [
+        "layers/area-names/area-0.geojson",
+        "layers/landmarks/area-0.geojson",
+        "layers/protected/area-0.geojson",
+        "layers/accommodation/area-1.geojson",
+        "layers/area-names/area-1.geojson",
+        "layers/cemeteries/area-1.geojson",
+        "layers/culture/area-1.geojson",
+        "layers/cycling/area-1.geojson",
+        "layers/drinking-water/area-1.geojson",
+        "layers/health/area-1.geojson",
+        "layers/hiking/area-1.geojson",
+        "layers/landmarks/area-1.geojson",
+        "layers/leisure/area-1.geojson",
+        "layers/mtb/area-1.geojson",
+        "layers/other-water/area-1.geojson",
+        "layers/protected/area-1.geojson",
+        "layers/public-facilities/area-1.geojson",
+        "layers/retail/area-1.geojson",
+        "layers/road-details/area-1.geojson",
+        "layers/springs/area-1.geojson",
+        "layers/training-area/area-1.geojson",
+        "layers/vehicle/area-1.geojson",
+        "layers/accommodation/area-3.geojson",
+        "layers/area-names/area-3.geojson",
+        "layers/culture/area-3.geojson",
+        "layers/drinking-water/area-3.geojson",
+        "layers/hiking/area-3.geojson",
+        "layers/landmarks/area-3.geojson",
+        "layers/leisure/area-3.geojson",
+        "layers/mtb/area-3.geojson",
+        "layers/other-water/area-3.geojson",
+        "layers/protected/area-3.geojson",
+        "layers/public-facilities/area-3.geojson",
+        "layers/road-details/area-3.geojson",
+        "layers/springs/area-3.geojson",
+        "layers/training-area/area-3.geojson",
+        "layers/vehicle/area-3.geojson",
+        "layers/accommodation/area-4.geojson",
+        "layers/area-names/area-4.geojson",
+        "layers/cemeteries/area-4.geojson",
+        "layers/culture/area-4.geojson",
+        "layers/cycling/area-4.geojson",
+        "layers/drinking-water/area-4.geojson",
+        "layers/health/area-4.geojson",
+        "layers/hiking/area-4.geojson",
+        "layers/landmarks/area-4.geojson",
+        "layers/leisure/area-4.geojson",
+        "layers/mtb/area-4.geojson",
+        "layers/other-water/area-4.geojson",
+        "layers/protected/area-4.geojson",
+        "layers/public-facilities/area-4.geojson",
+        "layers/retail/area-4.geojson",
+        "layers/road-details/area-4.geojson",
+        "layers/springs/area-4.geojson",
+        "layers/training-area/area-4.geojson",
+        "layers/vehicle/area-4.geojson",
+        "layers/accommodation/area-5.geojson",
+        "layers/area-names/area-5.geojson",
+        "layers/culture/area-5.geojson",
+        "layers/cycling/area-5.geojson",
+        "layers/hiking/area-5.geojson",
+        "layers/landmarks/area-5.geojson",
+        "layers/leisure/area-5.geojson",
+        "layers/protected/area-5.geojson",
+        "layers/retail/area-5.geojson",
+        "layers/road-details/area-5.geojson",
+        "layers/accommodation/area-6.geojson",
+        "layers/area-names/area-6.geojson",
+        "layers/cemeteries/area-6.geojson",
+        "layers/culture/area-6.geojson",
+        "layers/cycling/area-6.geojson",
+        "layers/drinking-water/area-6.geojson",
+        "layers/health/area-6.geojson",
+        "layers/hiking/area-6.geojson",
+        "layers/landmarks/area-6.geojson",
+        "layers/leisure/area-6.geojson",
+        "layers/mtb/area-6.geojson",
+        "layers/other-water/area-6.geojson",
+        "layers/protected/area-6.geojson",
+        "layers/public-facilities/area-6.geojson",
+        "layers/retail/area-6.geojson",
+        "layers/road-details/area-6.geojson",
+        "layers/springs/area-6.geojson",
+        "layers/training-area/area-6.geojson",
+        "layers/vehicle/area-6.geojson",
+        "layers/water-towers/area-6.geojson",
+        "layers/accommodation/area-7.geojson",
+        "layers/area-names/area-7.geojson",
+        "layers/cemeteries/area-7.geojson",
+        "layers/culture/area-7.geojson",
+        "layers/cycling/area-7.geojson",
+        "layers/drinking-water/area-7.geojson",
+        "layers/health/area-7.geojson",
+        "layers/hiking/area-7.geojson",
+        "layers/landmarks/area-7.geojson",
+        "layers/leisure/area-7.geojson",
+        "layers/mtb/area-7.geojson",
+        "layers/other-water/area-7.geojson",
+        "layers/protected/area-7.geojson",
+        "layers/public-facilities/area-7.geojson",
+        "layers/retail/area-7.geojson",
+        "layers/road-details/area-7.geojson",
+        "layers/springs/area-7.geojson",
+        "layers/training-area/area-7.geojson",
+        "layers/vehicle/area-7.geojson",
+        "layers/water-towers/area-7.geojson",
+        "layers/accommodation/area-8.geojson",
+        "layers/area-names/area-8.geojson",
+        "layers/cemeteries/area-8.geojson",
+        "layers/culture/area-8.geojson",
+        "layers/cycling/area-8.geojson",
+        "layers/drinking-water/area-8.geojson",
+        "layers/health/area-8.geojson",
+        "layers/hiking/area-8.geojson",
+        "layers/landmarks/area-8.geojson",
+        "layers/leisure/area-8.geojson",
+        "layers/mtb/area-8.geojson",
+        "layers/other-water/area-8.geojson",
+        "layers/protected/area-8.geojson",
+        "layers/public-facilities/area-8.geojson",
+        "layers/retail/area-8.geojson",
+        "layers/road-details/area-8.geojson",
+        "layers/springs/area-8.geojson",
+        "layers/training-area/area-8.geojson",
+        "layers/vehicle/area-8.geojson",
+        "layers/accommodation/area-9.geojson",
+        "layers/area-names/area-9.geojson",
+        "layers/cemeteries/area-9.geojson",
+        "layers/culture/area-9.geojson",
+        "layers/drinking-water/area-9.geojson",
+        "layers/health/area-9.geojson",
+        "layers/hiking/area-9.geojson",
+        "layers/landmarks/area-9.geojson",
+        "layers/leisure/area-9.geojson",
+        "layers/mtb/area-9.geojson",
+        "layers/other-water/area-9.geojson",
+        "layers/protected/area-9.geojson",
+        "layers/public-facilities/area-9.geojson",
+        "layers/retail/area-9.geojson",
+        "layers/road-details/area-9.geojson",
+        "layers/springs/area-9.geojson",
+        "layers/training-area/area-9.geojson",
+        "layers/vehicle/area-9.geojson",
+        "layers/water-towers/area-9.geojson"
+      ],
+      "url": "layers-000.zip",
+      "sha256": "83c6de1001d97f8d1468b83df2e0237ea0dce3afee165ff67555087e4c92ad6e"
+    },
+    {
+      "bytes": 14194715,
+      "entries": [
+        "layers/accommodation/area-10.geojson",
+        "layers/area-names/area-10.geojson",
+        "layers/cemeteries/area-10.geojson",
+        "layers/culture/area-10.geojson",
+        "layers/cycling/area-10.geojson",
+        "layers/drinking-water/area-10.geojson",
+        "layers/health/area-10.geojson",
+        "layers/hiking/area-10.geojson",
+        "layers/landmarks/area-10.geojson",
+        "layers/leisure/area-10.geojson",
+        "layers/mtb/area-10.geojson",
+        "layers/other-water/area-10.geojson",
+        "layers/protected/area-10.geojson",
+        "layers/public-facilities/area-10.geojson",
+        "layers/retail/area-10.geojson",
+        "layers/road-details/area-10.geojson",
+        "layers/springs/area-10.geojson",
+        "layers/training-area/area-10.geojson",
+        "layers/vehicle/area-10.geojson",
+        "layers/water-towers/area-10.geojson",
+        "layers/accommodation/area-11.geojson",
+        "layers/area-names/area-11.geojson",
+        "layers/cemeteries/area-11.geojson",
+        "layers/culture/area-11.geojson",
+        "layers/cycling/area-11.geojson",
+        "layers/drinking-water/area-11.geojson",
+        "layers/health/area-11.geojson",
+        "layers/hiking/area-11.geojson",
+        "layers/landmarks/area-11.geojson",
+        "layers/leisure/area-11.geojson",
+        "layers/mtb/area-11.geojson",
+        "layers/other-water/area-11.geojson",
+        "layers/protected/area-11.geojson",
+        "layers/public-facilities/area-11.geojson",
+        "layers/retail/area-11.geojson",
+        "layers/road-details/area-11.geojson",
+        "layers/springs/area-11.geojson",
+        "layers/training-area/area-11.geojson",
+        "layers/vehicle/area-11.geojson",
+        "layers/water-towers/area-11.geojson"
+      ],
+      "url": "layers-001.zip",
+      "sha256": "1b5b5939d5a36a6f1bac20f9a691e31f34cfc22e6a1fc1ad73d1d862f2ea971f"
+    },
+    {
+      "bytes": 14729261,
+      "entries": [
+        "layers/accommodation/area-13.geojson",
+        "layers/area-names/area-13.geojson",
+        "layers/cemeteries/area-13.geojson",
+        "layers/culture/area-13.geojson",
+        "layers/cycling/area-13.geojson",
+        "layers/drinking-water/area-13.geojson",
+        "layers/health/area-13.geojson",
+        "layers/hiking/area-13.geojson",
+        "layers/landmarks/area-13.geojson",
+        "layers/leisure/area-13.geojson",
+        "layers/mtb/area-13.geojson",
+        "layers/other-water/area-13.geojson",
+        "layers/protected/area-13.geojson",
+        "layers/public-facilities/area-13.geojson",
+        "layers/retail/area-13.geojson",
+        "layers/road-details/area-13.geojson",
+        "layers/springs/area-13.geojson",
+        "layers/training-area/area-13.geojson",
+        "layers/vehicle/area-13.geojson",
+        "layers/water-towers/area-13.geojson",
+        "layers/accommodation/area-14.geojson",
+        "layers/area-names/area-14.geojson",
+        "layers/cemeteries/area-14.geojson",
+        "layers/culture/area-14.geojson",
+        "layers/cycling/area-14.geojson",
+        "layers/drinking-water/area-14.geojson",
+        "layers/health/area-14.geojson",
+        "layers/hiking/area-14.geojson",
+        "layers/landmarks/area-14.geojson",
+        "layers/leisure/area-14.geojson",
+        "layers/mtb/area-14.geojson",
+        "layers/other-water/area-14.geojson",
+        "layers/protected/area-14.geojson",
+        "layers/public-facilities/area-14.geojson",
+        "layers/retail/area-14.geojson",
+        "layers/road-details/area-14.geojson",
+        "layers/springs/area-14.geojson",
+        "layers/training-area/area-14.geojson",
+        "layers/vehicle/area-14.geojson",
+        "layers/water-towers/area-14.geojson",
+        "layers/accommodation/area-16.geojson",
+        "layers/area-names/area-16.geojson",
+        "layers/cemeteries/area-16.geojson",
+        "layers/culture/area-16.geojson",
+        "layers/cycling/area-16.geojson",
+        "layers/drinking-water/area-16.geojson",
+        "layers/health/area-16.geojson",
+        "layers/hiking/area-16.geojson",
+        "layers/landmarks/area-16.geojson",
+        "layers/leisure/area-16.geojson",
+        "layers/mtb/area-16.geojson",
+        "layers/other-water/area-16.geojson",
+        "layers/protected/area-16.geojson",
+        "layers/public-facilities/area-16.geojson",
+        "layers/retail/area-16.geojson",
+        "layers/road-details/area-16.geojson",
+        "layers/springs/area-16.geojson",
+        "layers/training-area/area-16.geojson",
+        "layers/vehicle/area-16.geojson",
+        "layers/water-towers/area-16.geojson",
+        "layers/accommodation/area-17.geojson",
+        "layers/area-names/area-17.geojson",
+        "layers/cemeteries/area-17.geojson",
+        "layers/culture/area-17.geojson",
+        "layers/cycling/area-17.geojson",
+        "layers/drinking-water/area-17.geojson",
+        "layers/health/area-17.geojson",
+        "layers/hiking/area-17.geojson",
+        "layers/landmarks/area-17.geojson",
+        "layers/leisure/area-17.geojson",
+        "layers/mtb/area-17.geojson",
+        "layers/other-water/area-17.geojson",
+        "layers/protected/area-17.geojson",
+        "layers/public-facilities/area-17.geojson",
+        "layers/retail/area-17.geojson",
+        "layers/road-details/area-17.geojson",
+        "layers/springs/area-17.geojson",
+        "layers/training-area/area-17.geojson",
+        "layers/vehicle/area-17.geojson",
+        "layers/water-towers/area-17.geojson"
+      ],
+      "url": "layers-002.zip",
+      "sha256": "c0d1549e1a2a66171b0c7870203a5ef6c337bed7888a31ca71cf4352fc7f3ed0"
+    }
+  ],
+  "cells_sha256": "1d69687af74986826cf897df6ceb03fe8826815986ec1889b6ef5ed6a9e2eb62",
+  "version": "israel-2026-12-v1"
+}

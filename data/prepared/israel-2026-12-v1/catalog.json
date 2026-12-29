@@ -1,0 +1,32 @@
+{
+  "format": "MyMap prepared candidate 1",
+  "region": "israel-and-palestine",
+  "components": {
+    "contours": {
+      "version": "il-cop30-v2",
+      "url": "https://raw.githubusercontent.com/zoharkolberg/mymap-app/b66e45484a83d7c6efbb759f0a8ac8dd2ef6e466/data/il-cop30-v2/il-cop30-v2.json",
+      "sha256": "8a1793c369fef04c18a9e93bc4ba54efe7c08ed5f23a8e8d3512efc48d2937b8",
+      "archive_bytes": 299073129,
+      "archive_sha256": "d028d7aa9d37cfd368b0567a03c93b83860fa68958ee5a4f6f0fbc6551b70eeb"
+    },
+    "routing": {
+      "version": "israel-2026-12-26-v1",
+      "bytes": 57738596,
+      "url": "https://raw.githubusercontent.com/zoharkolberg/mymap-app/b66e45484a83d7c6efbb759f0a8ac8dd2ef6e466/data/routing/israel/israel-2026-12-26-v1.zip",
+      "sha256": "d599d719c996ae7ad8f4ad0c6415f80ce580c2ef9522b66b02d99371eb4161a5"
+    },
+    "basemap": {
+      "version": "israel-2026-12-v1",
+      "url": "basemap/manifest.json",
+      "sha256": "8dbe4a459be6d84cf9e182d5ad65f6a72fa1a16d839511e9fa6969d77b847855",
+      "payload_bytes": 104550400
+    },
+    "layers": {
+      "version": "israel-2026-12-v1",
+      "url": "layers/manifest.json",
+      "sha256": "dfbb253d3133fb200616a6842e0ec9645ef0ed085804a533678a7f043e6e9cca",
+      "payload_bytes": 37925858
+    }
+  },
+  "notice_sha256": "5395ff5836c1b3203f2325ab7107831c6d703e22d2fe10d749d9b0399e50ce4c"
+}

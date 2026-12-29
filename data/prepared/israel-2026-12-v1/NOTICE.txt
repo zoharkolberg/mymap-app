@@ -1,0 +1,11 @@
+MyMap Israel and Palestine — vector basemap and information layers
+© OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+These databases are available under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+Source region: https://download.geofabrik.de/asia/israel-and-palestine.html
+Basemap: Geofabrik Shortbread 1.0, unchanged MBTiles split into ordered parts.
+Layers: selected, classified and clipped OSM features from the Geofabrik PBF.
+Snapshot timestamp and hashes are recorded in the component manifests.
+To reconstruct the basemap, concatenate parts in manifest order and verify SHA-256.
+To access the layer data, extract the ZIPs and decompress each .geojson.gz.
+The separately referenced routing and Copernicus products retain their own notices.
