@@ -1985,19 +1985,7 @@
               20,
               4
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ],
+            "line-opacity": 1,
             "line-gap-width": [
               "interpolate",
               [
@@ -2020,7 +2008,7 @@
               120
             ]
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -3680,21 +3668,9 @@
               20,
               120
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              0.4
-            ]
+            "line-opacity": 0.4
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -5802,21 +5778,9 @@
               20,
               128
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -7328,21 +7292,9 @@
               20,
               120
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -9859,19 +9811,7 @@
           },
           "paint": {
             "line-color": "rgb(237,234,228)",
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              14,
-              0,
-              15,
-              1
-            ],
+            "line-opacity": 1,
             "line-width": [
               "interpolate",
               [
@@ -9894,7 +9834,7 @@
               179
             ]
           },
-          "minzoom": 14,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -10878,21 +10818,9 @@
               20,
               128
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
@@ -12252,21 +12180,9 @@
               20,
               120
             ],
-            "line-opacity": [
-              "interpolate",
-              [
-                "linear"
-              ],
-              [
-                "zoom"
-              ],
-              13,
-              0,
-              14,
-              1
-            ]
+            "line-opacity": 1
           },
-          "minzoom": 13,
+          "minzoom": 12,
           "source": "versatiles-shortbread"
         },
         {
