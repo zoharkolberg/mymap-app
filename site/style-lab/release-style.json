@@ -1994,8 +1994,8 @@
               [
                 "zoom"
               ],
-              12,
-              1,
+              13,
+              2,
               14,
               2,
               16,
@@ -2008,7 +2008,7 @@
               120
             ]
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -3655,8 +3655,8 @@
               [
                 "zoom"
               ],
-              12,
-              1,
+              13,
+              2,
               14,
               2,
               16,
@@ -3670,7 +3670,7 @@
             ],
             "line-opacity": 0.4
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -5765,8 +5765,8 @@
               [
                 "zoom"
               ],
-              12,
-              2,
+              13,
+              3,
               14,
               3,
               16,
@@ -5780,7 +5780,7 @@
             ],
             "line-opacity": 1
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -7279,8 +7279,8 @@
               [
                 "zoom"
               ],
-              12,
-              1,
+              13,
+              2,
               14,
               2,
               16,
@@ -7294,7 +7294,7 @@
             ],
             "line-opacity": 1
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -9820,8 +9820,8 @@
               [
                 "zoom"
               ],
-              12,
-              3,
+              13,
+              4,
               14,
               4,
               16,
@@ -9834,7 +9834,7 @@
               179
             ]
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -10805,8 +10805,8 @@
               [
                 "zoom"
               ],
-              12,
-              2,
+              13,
+              3,
               14,
               3,
               16,
@@ -10820,7 +10820,7 @@
             ],
             "line-opacity": 1
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
@@ -12167,8 +12167,8 @@
               [
                 "zoom"
               ],
-              12,
-              1,
+              13,
+              2,
               14,
               2,
               16,
@@ -12182,7 +12182,7 @@
             ],
             "line-opacity": 1
           },
-          "minzoom": 12,
+          "minzoom": 13,
           "source": "versatiles-shortbread"
         },
         {
